@@ -1,11 +1,13 @@
 {
- "numero": 65,
+ "numero": 66,
  "socle": 1,
  "notes": [
-  "Garde royal à la lance, porte de prison",
-  "Chèche du désert : touche O pour le relever",
-  "Des mouettes en 3D volent au-dessus de la baie, dans le menu du jeu",
-  "Rose des sables"
+  "Réveil à chaque connexion : allongé, on ouvre les yeux",
+  "Chat : la plaque du grade devant chaque pseudo",
+  "S'asseoir sur les dalles et les escaliers",
+  "Pont-levis : on peut bâtir tout contre",
+  "Armure et vêtements ne se mélangent plus, pas de blessures en créatif",
+  "Nouvelle musique de chargement"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -485,8 +487,8 @@
    "taille": 6377
   },
   "app/assets/js/scripts/home.js": {
-   "sha256": "017da825116201d067d0e3dd11cb834b4751919cda4c25fef03b58440b19db80",
-   "taille": 19848
+   "sha256": "0848c4f3c9e9dc5d302bd353864f33dcf51831813047ad6306729c414383b072",
+   "taille": 21052
   },
   "app/assets/js/scripts/landing.js": {
    "sha256": "414c73bbc33b2be377736a3479d875f92d5e3c756270ebb92efc3e6855f97ee4",
@@ -588,9 +590,9 @@
    "sha256": "db8e3ff0ec9ef9318b892ccc4e78c0cd78fcdd23d9ab90af16d47600bfb2be7a",
    "taille": 18073599
   },
-  "app/assets/mods/intro-1.5.0.jar": {
-   "sha256": "41ce438590b49e3a339aa82663ffbbde646130d92d2690621de0f64e45f7c82c",
-   "taille": 20363994
+  "app/assets/mods/intro-1.6.0.jar": {
+   "sha256": "77d6badc0b435cc30939dc985f748520d9cd2e91247ba3bd880a5bb8bb8718e7",
+   "taille": 19863049
   },
   "app/assets/mods/kingdomcats-1.0.0.jar": {
    "sha256": "e33f7fd971e84bcb9b6302d0661437ebbf6394ae47c469f6ebb1775a65e01fbd",
@@ -600,21 +602,21 @@
    "sha256": "697dc203e98f8e0e24d9f9197dd5132d303a65e5f430078d89c5bfd45e598fc3",
    "taille": 70866
   },
-  "app/assets/mods/medecine-1.0.0.jar": {
-   "sha256": "7800a318d3a12c8aa9d3164e89fac9e542396ea39e9b509c30c755ff5a118cb2",
-   "taille": 102281
+  "app/assets/mods/medecine-1.0.1.jar": {
+   "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
+   "taille": 108378
   },
-  "app/assets/mods/objets-1.8.2.jar": {
-   "sha256": "c484c71fed66ef8c5ab1041075869b62a3a724a7366f8be9c6df496c20f33993",
-   "taille": 9815223
+  "app/assets/mods/objets-1.9.0.jar": {
+   "sha256": "9afe4659ae221caad325521eb7d00c76d72e44eb1deb361cfdc5f877bffaadce",
+   "taille": 9820038
   },
   "app/assets/mods/paysage-1.0.0.jar": {
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
    "taille": 2246589
   },
-  "app/assets/mods/registre-1.5.2.jar": {
-   "sha256": "bfa4b81e80ea7f984ead516ea62f59117d8e0473d3299edc593cbf0ed29f8de2",
-   "taille": 1261882
+  "app/assets/mods/registre-1.6.0.jar": {
+   "sha256": "38efc70d7247683e3437e0c6dcbb7a670cc406f47599dbd268b847b959b59da4",
+   "taille": 1270887
   },
   "app/assets/mods/royaume-1.9.0.jar": {
    "sha256": "dff1e272d9845c53afcebe5dc3af057431b70080ee0493f7c08159d24161cd1b",
@@ -681,7 +683,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "316cd4a760d96691d11945c8b0146328d6d1b39c5d4ebc9c613b115a20be0bfd",
+   "sha256": "f68eb85f0f013cbee0a6eecfa46129e12da1aca631247afdc7fc58cca1b149e7",
    "taille": 29
   },
   "app/waiting.ejs": {

@@ -214,14 +214,28 @@ const montrerMaj = (titre, texte = '', bouton = '', notes = []) => {
     cadreMaj.hidden = false
 }
 const poids = o => o < 1e6 ? `${Math.max(1, Math.round(o / 1e3))} Ko` : `${Math.round(o / 1e6)} Mo`
+// La liste en ligne est toute petite : on l'annonce dès qu'elle arrive. Le poids se calcule ensuite (toutes les empreintes à relire).
+const SOURCE_MAJ = 'https://raw.githubusercontent.com/Almesio/colored-city-launcher/main/maj.json'
+let verification = null
+async function annoncerMaj() {
+    try {
+        const m = await (await fetch(`${SOURCE_MAJ}?t=${Date.now()}`, { cache: 'no-store', signal: AbortSignal.timeout(8000) })).json()
+        let refusee = 0
+        try { refusee = JSON.parse(fs.readFileSync(path.join(process.env.APPDATA || require('os').homedir(), '.fabriclauncher', 'maj', 'etat.json'), 'utf8')).refusee } catch { /* aucune mise à jour refusée */ }
+        if (majEnCours || !cadreMaj.hidden || !Number.isInteger(m.numero) || !Number.isInteger(numero) || m.numero <= numero || m.numero === refusee) return
+        montrerMaj('Mise à jour disponible', '', 'Mettre à jour', (Array.isArray(m.notes) ? m.notes : []).map(String).slice(0, 6))
+    } catch (err) { console.warn('Annonce de mise à jour impossible', err) }
+}
 async function chercherMaj(demande) {
     if (majEnCours) return
     if (demande) { el('homeVersions').hidden = true; montrerMaj('Recherche…') }
     try {
-        const m = await canal.invoke('maj-verifier')
+        verification = canal.invoke('maj-verifier')
+        const m = await verification
         if (majEnCours) return
         if (m?.launcher) montrerMaj('Nouveau launcher', 'Cette mise à jour demande de télécharger le nouveau launcher. Demande-le sur le serveur.', '', m.notes)
         else if (m) montrerMaj('Mise à jour disponible', '', `Mettre à jour, ${poids(m.taille)}`, m.notes)
+        else if (!demande) cadreMaj.hidden = true
         else if (demande) { montrerMaj('Tout est à jour', `Tu as la version ${numero}.`); setTimeout(() => { if (cadreMaj.querySelector('b').textContent === 'Tout est à jour') cadreMaj.hidden = true }, 4000) }
     } catch (err) {
         console.warn('Mise à jour introuvable', err)
@@ -239,6 +253,7 @@ async function installerMaj() {
     jauge.style.width = '0'
     cadreMaj.dataset.cours = ''
     montrerMaj('Mise à jour en cours', '0 %')
+    try { await verification } catch { /* l'installation dira ce qui ne va pas */ }
     const avance = (_, v) => {
         jauge.style.width = `${v * 100}%`
         cadreMaj.querySelector('p').textContent = `${Math.round(v * 100)} %`
@@ -256,7 +271,8 @@ async function installerMaj() {
         await canal.invoke('maj-verifier').catch(() => {})
     } finally { canal.removeListener('maj-avance', avance) }
 }
-setTimeout(() => chercherMaj(false), 4000)
+annoncerMaj()
+chercherMaj(false)
 setInterval(() => { if (!running() && cadreMaj.hidden) chercherMaj(false) }, 15 * 60000)
 el('homeVersions').querySelector('b').textContent = `Fabric ${MC}`
 
