@@ -1,12 +1,8 @@
 {
- "numero": 56,
+ "numero": 57,
  "socle": 1,
  "notes": [
-  "Nouveau châtelet à pont-levis, porte de 3 blocs",
-  "La herse se referme seule au bout de 4 secondes",
-  "Église, château et banque sur la carte",
-  "Tenue de barde",
-  "Plus de notifications de succès"
+  "Zones musicales : chaque lieu a sa musique, chaque bâtiment aussi"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -597,9 +593,9 @@
    "sha256": "7800a318d3a12c8aa9d3164e89fac9e542396ea39e9b509c30c755ff5a118cb2",
    "taille": 102281
   },
-  "app/assets/mods/objets-1.7.0.jar": {
-   "sha256": "660bf265b17bd1cf1436325b74de02926a7d2f5ebddd4a8cff9b0211dc16f1a6",
-   "taille": 9608870
+  "app/assets/mods/objets-1.8.0.jar": {
+   "sha256": "b441e3234159fc02dee284cb6c31d7c24e6f0893096140d9f89fe241ca4923c1",
+   "taille": 9814109
   },
   "app/assets/mods/paysage-1.0.0.jar": {
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
@@ -666,7 +662,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "7e712303b2cbc9799dd3c9c8c6042ded5258917871c7195dd67702978c5f5973",
+   "sha256": "07631be0c5e1e8d4523b8c76e397f20a3fcd6b31393abb49364579b4994c52f3",
    "taille": 29
   },
   "app/waiting.ejs": {
