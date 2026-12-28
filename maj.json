@@ -1,13 +1,12 @@
 {
- "numero": 74,
+ "numero": 75,
  "socle": 1,
  "notes": [
-  "Couteau de chasseur : plus de viande et de peau sur le gibier",
+  "Menu du jeu : les nouvelles mouettes, les mêmes que dans le monde",
+  "Couteau de chasseur",
   "Réparé : impossible de rejoindre un monde (Butchery)",
   "Les mouettes arrivent au bord de l'eau",
-  "Porte de prison et garde royal retravaillés",
-  "Pont-levis : plus de fentes au bout du pont ni au pied de la tour",
-  "Butchery, la boucherie"
+  "Porte de prison et garde royal retravaillés"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -566,9 +565,9 @@
    "sha256": "b5cc8f381d05c63a196c1b40522b8eaca6f2fc5d84f8b425fd13efa1cd27840b",
    "taille": 12271229
   },
-  "app/assets/mods/coloredcity-1.7.0.jar": {
-   "sha256": "d59883c40e78899af49e7ad16b2d3a071f9291e987e78ac6b7273b2a3529e714",
-   "taille": 6296863
+  "app/assets/mods/coloredcity-1.8.0.jar": {
+   "sha256": "2a43b89e150f4475abeac990cd156046818802c0ca3dc5f5c162ffffe738807a",
+   "taille": 6318177
   },
   "app/assets/mods/cosmtericx-1.0.0.jar": {
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
@@ -691,7 +690,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "09838ff34d7e9da9848f8927454c117c4c9556ab19195294bfb7d31ba82b2e0f",
+   "sha256": "150f17dfb44b8021b0d9a90bbf15a2492b4be9ed9a6a3c150791cf70ac111aa4",
    "taille": 29
   },
   "app/waiting.ejs": {
