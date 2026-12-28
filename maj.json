@@ -1,7 +1,9 @@
 {
- "numero": 62,
+ "numero": 63,
  "socle": 1,
  "notes": [
+  "Rose des sables : la musique du souk, avec cinq airs orientaux",
+  "Étoiles vierges à graver avec les musiques du serveur",
   "Pont-levis : les blocs de lumière ne gênent plus, et on peut forcer la pose",
   "Zones musicales : on les entend même avec le curseur Musique à zéro"
  ],
@@ -618,6 +620,10 @@
    "sha256": "c7b1c0485ea4067d55c7001ad729a0570d627dac303aab770b0e03ebff8f2d88",
    "taille": 2438059
   },
+  "app/assets/mods/souk-1.0.0.jar": {
+   "sha256": "838ee55aa394ae32156b033a485b751ffc2e84542c0c7fa012d2ebf20a86e9c5",
+   "taille": 4258024
+  },
   "app/assets/mods/telescope-1.0.0.jar": {
    "sha256": "b034cfaf700b31aa6bdf0266f31f7ff539b1cc580bbb05ad9e0b2d8f013f8c70",
    "taille": 753463
@@ -671,7 +677,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "203e04623a2c9055e7bc666e759b11b893503eccb16c3dd70f88804838a2a9ef",
+   "sha256": "31a720ba88c3c139aaea7e2b27b27ecfe1f75d3426175f8fbab584905e631bfa",
    "taille": 29
   },
   "app/waiting.ejs": {
