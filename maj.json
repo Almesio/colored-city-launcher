@@ -1,12 +1,10 @@
 {
- "numero": 60,
+ "numero": 61,
  "socle": 1,
  "notes": [
+  "Zones musicales : on les entend même avec le curseur Musique à zéro",
   "Comète corrompue : nouvelle explosion et ciel envahi par le sculk",
-  "Bibliothèques magiques plus calmes, sans halo",
-  "Nouveau boss final : Le Glas des Profondeurs",
-  "Télescope des astronomes",
-  "Zones musicales : chaque lieu a sa musique, chaque bâtiment aussi"
+  "Nouveau boss final : Le Glas des Profondeurs"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -601,9 +599,9 @@
    "sha256": "7800a318d3a12c8aa9d3164e89fac9e542396ea39e9b509c30c755ff5a118cb2",
    "taille": 102281
   },
-  "app/assets/mods/objets-1.8.0.jar": {
-   "sha256": "b441e3234159fc02dee284cb6c31d7c24e6f0893096140d9f89fe241ca4923c1",
-   "taille": 9814109
+  "app/assets/mods/objets-1.8.1.jar": {
+   "sha256": "d617eba4e7675c465d132c575ad655f981cab0deff76691c11f34c75046b3148",
+   "taille": 9814470
   },
   "app/assets/mods/paysage-1.0.0.jar": {
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
@@ -674,7 +672,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "2750f725160dfa7621a78ac4891fa5a1ac96dfdb94a7788c29ed1c320b59ceb2",
+   "sha256": "c5e248dcf94084ceb01b7623a2c0fd4e2eb6294f2980613a6f0b57c3650ae0d6",
    "taille": 29
   },
   "app/waiting.ejs": {
