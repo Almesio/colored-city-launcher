@@ -1,9 +1,10 @@
 {
- "numero": 54,
+ "numero": 55,
  "socle": 1,
  "notes": [
   "Châtelet à pont-levis pour le château",
-  "Nouveau boss : le Roi des Fanges",
+  "Nouveau boss : le Roi des Fanges, en français",
+  "Nouveaux meubles : Another Furniture",
   "Boutons du boss dans le menu F6"
  ],
  "fichiers": {
@@ -468,8 +469,8 @@
    "taille": 1778
   },
   "app/assets/js/optimisations.js": {
-   "sha256": "b1edb6aa3c9c783e2ddf5595e5a7b33251d438aebc103b7a0e3f8cee91433508",
-   "taille": 8215
+   "sha256": "1228ab2652b9377ba1db921ea51e4d26586e4dbab31ca9cab11d9f6846ebfb65",
+   "taille": 8266
   },
   "app/assets/js/preloader.js": {
    "sha256": "ae9aba3561e4e67d1234f6f5522e449837a277248d610be7ad38059347be6496",
@@ -571,9 +572,9 @@
    "sha256": "b8ebbe478048ad149c5c10f0992e10080181294ebba369f360afa008d249bea0",
    "taille": 1386932
   },
-  "app/assets/mods/fanges-1.0.1.jar": {
-   "sha256": "b330a27cb48e52ffffca5e7b5ff63c1fe869bdaf3acd184dd1ac1a4c34288b14",
-   "taille": 6472407
+  "app/assets/mods/fanges-1.0.2.jar": {
+   "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
+   "taille": 6460053
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -664,7 +665,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "f3ff0e3106580807e506802aaeb8be664710a63db90dbe6f560ba8287911d70d",
+   "sha256": "24e51d0c5f3aefe3a2e364bd7d3dfb22d44176a618a6ad84177587137b014591",
    "taille": 29
   },
   "app/waiting.ejs": {

@@ -1,0 +1,144 @@
+// Mods d'optimisation, en plus de Sodium : récupérés sur Modrinth (site officiel) au premier lancement.
+// Rien n'est jamais bloquant. Un mod incompatible avec ceux déjà présents n'est pas installé, et si le jeu plante
+// au premier essai, tout ce qui vient d'être ajouté est désactivé au lancement suivant.
+const fs = require('fs'), path = require('path')
+const AdmZip = require('adm-zip')
+const { matches, versions, newestFirst, fetchVersion, write, web } = require('./shaders')
+
+const OPTIMISATIONS = [
+    'lithium', // calculs du jeu : créatures, blocs, physique
+    'ferrite-core', // mémoire
+    'modernfix', // temps de chargement et mémoire
+    'entityculling', // ne dessine pas ce qui est caché derrière les murs
+    'scalablelux', // calcul de la lumière
+    'krypton' // réseau
+]
+const SEMAINE = 7 * 24 * 3600 * 1000
+/** Toujours fournis par le launcher, dans leur version la plus récente. */
+const FOURNIS = /^(fabricloader|fabric|fabric-api|fabric-api-base|fabric-[\w-]+-v\d+|java|mixinextras)$/
+
+/** Identifiants et versions d'un mod et de ceux qu'il embarque. */
+function contenu(data) {
+    const zip = new AdmZip(data), main = JSON.parse(zip.readAsText('fabric.mod.json').replace(/[\r\n\t]/g, ' '))
+    const ids = { [main.id]: main.version }
+    for (const id of Array.isArray(main.provides) ? main.provides : []) ids[id] = main.version
+    for (const { file } of main.jars || []) {
+        try { Object.assign(ids, contenu(zip.readFile(file)).ids) } catch { /* bibliothèque sans fiche */ }
+    }
+    return { main, ids }
+}
+
+const heurte = (a, b) => Object.entries(a.main.breaks || {}).some(([id, range]) => id in b.ids && matches(b.ids[id], range))
+
+/** Raison de ne pas installer ce mod, ou null. */
+function refus(mod, presents, mc) {
+    const ids = Object.assign({ minecraft: mc }, ...presents.map(p => p.ids), mod.ids)
+    for (const [id, range] of Object.entries(mod.main.depends || {})) {
+        if (FOURNIS.test(id)) continue
+        if (!(id in ids)) return `il manque ${id}`
+        if (!matches(ids[id], range)) return `${id} ${ids[id]} ne convient pas`
+    }
+    const gene = presents.find(p => heurte(mod, p) || heurte(p, mod))
+    return gene ? `incompatible avec ${gene.main.id}` : null
+}
+
+/** Le premier essai s'est-il bien passé ? true, false, ou null si on ne sait pas encore. */
+function bilan(instance, debut) {
+    const rapports = path.join(instance, 'crash-reports'), journal = path.join(instance, 'logs', 'latest.log')
+    if (fs.existsSync(rapports) && fs.readdirSync(rapports).some(f => f.endsWith('.txt') && fs.statSync(path.join(rapports, f)).mtimeMs >= debut)) return false
+    if (!fs.existsSync(journal) || fs.statSync(journal).mtimeMs < debut) return null
+    const texte = fs.readFileSync(journal, 'utf8')
+    if (/Incompatible mods found|Mixin apply .*failed|Mixin transformation of .* failed|Could not execute entrypoint|Failed to start Minecraft/i.test(texte)) return false
+    return /Sound engine started/.test(texte) ? true : null
+}
+
+/** Mods de contenu : leur auteur demande qu'ils soient téléchargés depuis Modrinth et non fournis avec le launcher. */
+const CONTENU = {
+    titre: 'Armures', liste: ['geckolib', 'cloth-config', 'fantasy_armor'], // les deux premiers servent au troisième
+    versions: { fantasy_armor: '1.3.1' } // la même que sur le serveur, si elle est encore en ligne
+}
+exports.contenu = options => exports.install({ ...options, ...CONTENU })
+
+/** Continuity relie les textures entre elles (herbe, vitres, planches…). Sans lui, le mod « paysage » marche quand même, en plus simple. */
+const TEXTURES = { titre: 'Textures connectées', liste: ['continuity'], versions: { continuity: '3.0.0+1.21' } }
+exports.textures = options => exports.install({ ...options, ...TEXTURES })
+
+/** Meubles et chevaux : aussi sur le serveur, donc dans la même version. Les deux premiers servent aux suivants ; Dusty Decorations a aussi besoin de geckolib (CONTENU). */
+const MOBILIER = {
+    titre: 'Meubles et chevaux', liste: ['resourceful-lib', 'forge-config-api-port', 'handcrafted', 'dusty-decorations', 'icys-better-horses', 'another-furniture'], attente: 0,
+    versions: { handcrafted: '4.0.3', 'dusty-decorations': '2.3.2', 'icys-better-horses': '2.5.0', 'another-furniture': '4.0.2' }
+}
+exports.mobilier = options => exports.install({ ...options, ...MOBILIER })
+
+/** Effective (eau, cascades, lucioles) ne change que l'image : à part, pour qu'un souci d'affichage n'enlève pas les meubles. */
+const AMBIANCE = { titre: 'Ambiance', liste: ['effective'], versions: { effective: '2.4.8' }, attente: 0 }
+exports.ambiance = options => exports.install({ ...options, ...AMBIANCE })
+
+exports.install = async function ({ instance, stateFile, mc, say = () => {}, net = web, pause = 2500, titre = 'Optimisation du jeu', liste: MODS = OPTIMISATIONS, versions: voulues = {}, attente = SEMAINE }) {
+    let state = {}
+    try { state = JSON.parse(fs.readFileSync(stateFile, 'utf8')) } catch { /* première fois */ }
+    if (state.mc !== mc) state = { mc }
+    state.fichiers ||= {}
+    state.absents ||= {}
+    const mods = path.join(instance, 'mods'), remember = () => write(stateFile, JSON.stringify(state, null, 4))
+    fs.mkdirSync(mods, { recursive: true })
+
+    if (state.essai) {
+        const ok = bilan(instance, state.essai.debut)
+        if (ok === false) {
+            for (const name of state.essai.fichiers) {
+                const file = path.join(mods, name)
+                if (fs.existsSync(file)) fs.renameSync(file, file + '.disabled')
+            }
+            console.warn('Le jeu a planté au premier essai, mods désactivés :', state.essai.fichiers)
+            state.arret = true
+            say(`Plantage détecté : ${titre.toLowerCase()} mis de côté`)
+            await new Promise(resolve => setTimeout(resolve, pause))
+        }
+        if (ok === null) state.essai.debut = Date.now()
+        else delete state.essai
+        remember()
+    }
+    if (state.arret) return []
+
+    const present = name => fs.existsSync(path.join(mods, name)) || fs.existsSync(path.join(mods, name + '.disabled'))
+    // dossier du jeu vidé : on repart de zéro ; un seul mod supprimé à la main n'est pas remis
+    const connus = Object.values(state.fichiers)
+    if (connus.length && !connus.some(present)) state.fichiers = {}
+    const manquants = MODS.filter(slug => !state.fichiers[slug] && !(Date.now() < state.absents[slug]))
+    if (!manquants.length) return []
+
+    const presents = []
+    for (const jar of fs.readdirSync(mods).filter(f => f.endsWith('.jar'))) {
+        try { presents.push(contenu(fs.readFileSync(path.join(mods, jar)))) } catch { /* pas un mod Fabric */ }
+    }
+    const ajoutes = []
+    for (const slug of manquants) {
+        say(`${titre} (${MODS.indexOf(slug) + 1} sur ${MODS.length})`)
+        try {
+            let raison = 'pas de version pour ce Minecraft'
+            const voulue = v => !!voulues[slug] && v.version_number.includes(voulues[slug])
+            const sorties = newestFirst(await versions(net, slug, 'fabric', mc)).filter(v => v.version_type === 'release' || voulue(v))
+            for (const version of [...sorties.filter(voulue), ...sorties.filter(v => !voulue(v))].slice(0, 3)) {
+                const { name, data } = await fetchVersion(net, version)
+                const mod = contenu(data)
+                if (presents.some(p => mod.main.id in p.ids)) { raison = 'déjà installé'; break }
+                raison = refus(mod, presents, mc)
+                if (raison) continue
+                write(path.join(mods, name), data)
+                presents.push(mod)
+                state.fichiers[slug] = name
+                delete state.absents[slug]
+                ajoutes.push(name)
+                break
+            }
+            if (raison) {
+                state.absents[slug] = Date.now() + (raison === 'déjà installé' ? SEMAINE : attente)
+                console.info(`${titre} : ${slug} non installée : ${raison}`)
+            }
+        } catch (err) { console.warn(`${titre} : ${slug} remise au prochain lancement`, err) }
+    }
+    if (ajoutes.length) state.essai = { debut: Date.now(), fichiers: [...(state.essai?.fichiers || []), ...ajoutes] }
+    remember()
+    return ajoutes
+}
