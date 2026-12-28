@@ -1,15 +1,15 @@
 {
- "numero": 68,
+ "numero": 69,
  "socle": 1,
  "notes": [
+  "Butchery, de Jmods (modrinth.com/mod/butchery) : dépecer et découper les animaux",
   "Garde royal et porte de prison entièrement refaits",
   "Un grand ciel étoilé toutes les nuits",
   "Le ciel garde les failles de la comète",
   "Télescope en français, avec de nouveaux astres à observer",
   "Réveil à chaque connexion : allongé, on ouvre les yeux",
   "Chat : la plaque du grade devant chaque pseudo",
-  "S'asseoir sur les dalles et les escaliers",
-  "Pont-levis : on peut bâtir tout contre"
+  "S'asseoir sur les dalles et les escaliers"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -564,6 +564,10 @@
    "sha256": "b5e41780acefb943aeb91a339824d19866c0d1b7551f87ee1772db68df66c28d",
    "taille": 1028873
   },
+  "app/assets/mods/butchery-4.9.0.jar": {
+   "sha256": "9bc5f069ec21cdc6620cb4bd2815c1f525bd2eae99874bf1b6d453879088d00e",
+   "taille": 12434957
+  },
   "app/assets/mods/coloredcity-1.7.0.jar": {
    "sha256": "d59883c40e78899af49e7ad16b2d3a071f9291e987e78ac6b7273b2a3529e714",
    "taille": 6296863
@@ -685,7 +689,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "9ef35d83c5ff0d2d0090b423d80c05c088d2a71c45dcef4fae1a147d4e27cbff",
+   "sha256": "e8e9fd5d9e656d365e227fcd23cb590ad4665df84edc2b15b6fd0497dd43a603",
    "taille": 29
   },
   "app/waiting.ejs": {
