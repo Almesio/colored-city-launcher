@@ -1,7 +1,8 @@
 {
- "numero": 70,
+ "numero": 71,
  "socle": 1,
  "notes": [
+  "Le ciel garde les failles de la comète, même après une répétition",
   "Pont-levis : plus de fentes au bout du pont ni au pied de la tour",
   "Butchery, la boucherie",
   "Garde royal et porte de prison entièrement refaits",
@@ -548,9 +549,9 @@
    "sha256": "dfb8fbe60ef2abec32565e9e80c49fcdab7d5a98d2fe0b263c916cec2ada79ad",
    "taille": 3412
   },
-  "app/assets/mods/ambiance-1.8.0.jar": {
-   "sha256": "9dd14f3584a1cf2b8f8cc56b2fe1e0ede2e6f1e75d62f293085189403c93fa86",
-   "taille": 5786599
+  "app/assets/mods/ambiance-1.8.1.jar": {
+   "sha256": "97b352739407f3ab47cb0a558a2e0c983a1c1eb81a5fbe59ad255c6d7584536c",
+   "taille": 5786647
   },
   "app/assets/mods/annonces-1.0.0.jar": {
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
@@ -685,7 +686,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "9dc50f8a866403271ebc5e3c90ba872ef43eb6dd0306c1883c7c753eb3c3f203",
+   "sha256": "c1ba0cf8fd2933223461ca48d440a961949a48f190dd15d53c23517462ccdeb2",
    "taille": 29
   },
   "app/waiting.ejs": {
