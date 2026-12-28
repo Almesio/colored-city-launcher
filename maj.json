@@ -1,7 +1,10 @@
 {
- "numero": 66,
+ "numero": 67,
  "socle": 1,
  "notes": [
+  "Un grand ciel étoilé toutes les nuits",
+  "Le ciel garde les failles de la comète",
+  "Télescope en français, avec de nouveaux astres à observer",
   "Réveil à chaque connexion : allongé, on ouvre les yeux",
   "Chat : la plaque du grade devant chaque pseudo",
   "S'asseoir sur les dalles et les escaliers",
@@ -550,9 +553,9 @@
    "sha256": "dfb8fbe60ef2abec32565e9e80c49fcdab7d5a98d2fe0b263c916cec2ada79ad",
    "taille": 3412
   },
-  "app/assets/mods/ambiance-1.6.0.jar": {
-   "sha256": "027decf8e10db0afc227b896bf5f26dc8feb616e21cb2df8b466e11c026e4d1e",
-   "taille": 5526692
+  "app/assets/mods/ambiance-1.8.0.jar": {
+   "sha256": "9dd14f3584a1cf2b8f8cc56b2fe1e0ede2e6f1e75d62f293085189403c93fa86",
+   "taille": 5786599
   },
   "app/assets/mods/annonces-1.0.0.jar": {
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
@@ -598,9 +601,9 @@
    "sha256": "e33f7fd971e84bcb9b6302d0661437ebbf6394ae47c469f6ebb1775a65e01fbd",
    "taille": 239621
   },
-  "app/assets/mods/maitre-1.6.0.jar": {
-   "sha256": "697dc203e98f8e0e24d9f9197dd5132d303a65e5f430078d89c5bfd45e598fc3",
-   "taille": 70866
+  "app/assets/mods/maitre-1.8.0.jar": {
+   "sha256": "a7a2ce25aa5f41fa9ac1275dd2088efa7ce4c9f9aa231e9fd711c369570f5650",
+   "taille": 71555
   },
   "app/assets/mods/medecine-1.0.1.jar": {
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
@@ -630,9 +633,9 @@
    "sha256": "838ee55aa394ae32156b033a485b751ffc2e84542c0c7fa012d2ebf20a86e9c5",
    "taille": 4258024
   },
-  "app/assets/mods/telescope-1.0.0.jar": {
-   "sha256": "b034cfaf700b31aa6bdf0266f31f7ff539b1cc580bbb05ad9e0b2d8f013f8c70",
-   "taille": 753463
+  "app/assets/mods/telescope-1.0.1.jar": {
+   "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
+   "taille": 749582
   },
   "app/assets/sons/glitch1.ogg": {
    "sha256": "52b0594a9802de57cc33626901bffa79a7b0aae4fc126a335f40a9c350a0f2be",
@@ -683,7 +686,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "f68eb85f0f013cbee0a6eecfa46129e12da1aca631247afdc7fc58cca1b149e7",
+   "sha256": "3641df09f46195ca44fb2c4e395e63ce5fb1a538db83d7556a3c6d2a86240522",
    "taille": 29
   },
   "app/waiting.ejs": {
