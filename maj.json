@@ -1,7 +1,8 @@
 {
- "numero": 77,
+ "numero": 78,
  "socle": 1,
  "notes": [
+  "Clés de prison : associe une clé à chaque porte, et range-les sur un trousseau",
   "Gibier : dépecer sur place, ou emporter la bête entière au boucher",
   "Dépeçage : les bêtes abattues se couchent au sol, à dépecer au couteau de chasseur",
   "Menu du jeu : les nouvelles mouettes, les mêmes que dans le monde",
@@ -575,9 +576,9 @@
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
    "taille": 46682
   },
-  "app/assets/mods/cour-1.2.0.jar": {
-   "sha256": "888f6a73f8e5d3e08c1b5b539c8d5439860935dc3b618664f1f180be33e03471",
-   "taille": 336250
+  "app/assets/mods/cour-1.3.0.jar": {
+   "sha256": "6db91298bd5caf5d9e7164b82af02b4793dedbe4791262d0ad7b0118942b2fc6",
+   "taille": 487022
   },
   "app/assets/mods/depecage-1.1.0.jar": {
    "sha256": "e8f81c2dd790697d600aa027e077a9671747a20b1a43230fd13957590534f30e",
@@ -696,7 +697,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "8b1ab6748c4de934c2205ed4a77e0d737299ceedf7e0574226ac0011d0d04767",
+   "sha256": "b6ec79c8e389a9fcfb55979164ec5c9a685a9fb89766a145c08aadc08cc3703a",
    "taille": 29
   },
   "app/waiting.ejs": {
