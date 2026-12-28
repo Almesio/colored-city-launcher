@@ -1,16 +1,15 @@
 {
- "numero": 67,
+ "numero": 68,
  "socle": 1,
  "notes": [
+  "Garde royal et porte de prison entièrement refaits",
   "Un grand ciel étoilé toutes les nuits",
   "Le ciel garde les failles de la comète",
   "Télescope en français, avec de nouveaux astres à observer",
   "Réveil à chaque connexion : allongé, on ouvre les yeux",
   "Chat : la plaque du grade devant chaque pseudo",
   "S'asseoir sur les dalles et les escaliers",
-  "Pont-levis : on peut bâtir tout contre",
-  "Armure et vêtements ne se mélangent plus, pas de blessures en créatif",
-  "Nouvelle musique de chargement"
+  "Pont-levis : on peut bâtir tout contre"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -573,9 +572,9 @@
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
    "taille": 46682
   },
-  "app/assets/mods/cour-1.0.0.jar": {
-   "sha256": "de4decdb4963a4d720c3ab743e49a430713304a21b6ee111f21a7dca35ed32f4",
-   "taille": 839549
+  "app/assets/mods/cour-1.1.0.jar": {
+   "sha256": "07d1ed9705111b760984f3ae4aca1c91d2b6acdc477add4c7e2f26ad161e998e",
+   "taille": 851702
   },
   "app/assets/mods/entreprise-1.3.0.jar": {
    "sha256": "b8ebbe478048ad149c5c10f0992e10080181294ebba369f360afa008d249bea0",
@@ -686,7 +685,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "3641df09f46195ca44fb2c4e395e63ce5fb1a538db83d7556a3c6d2a86240522",
+   "sha256": "9ef35d83c5ff0d2d0090b423d80c05c088d2a71c45dcef4fae1a147d4e27cbff",
    "taille": 29
   },
   "app/waiting.ejs": {
