@@ -1,7 +1,9 @@
 {
- "numero": 57,
+ "numero": 58,
  "socle": 1,
  "notes": [
+  "Télescope des astronomes : on regarde dedans, on grossit à la molette",
+  "La nuit, huit astres à découvrir dans le ciel",
   "Zones musicales : chaque lieu a sa musique, chaque bâtiment aussi"
  ],
  "fichiers": {
@@ -613,6 +615,10 @@
    "sha256": "c7b1c0485ea4067d55c7001ad729a0570d627dac303aab770b0e03ebff8f2d88",
    "taille": 2438059
   },
+  "app/assets/mods/telescope-1.0.0.jar": {
+   "sha256": "b034cfaf700b31aa6bdf0266f31f7ff539b1cc580bbb05ad9e0b2d8f013f8c70",
+   "taille": 753463
+  },
   "app/assets/sons/glitch1.ogg": {
    "sha256": "52b0594a9802de57cc33626901bffa79a7b0aae4fc126a335f40a9c350a0f2be",
    "taille": 6216
@@ -662,7 +668,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "07631be0c5e1e8d4523b8c76e397f20a3fcd6b31393abb49364579b4994c52f3",
+   "sha256": "adec8dce7b4da4b9846788e15edddbc0a03af5c6f198deb82399f4203320ea6f",
    "taille": 29
   },
   "app/waiting.ejs": {
