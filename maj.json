@@ -1,7 +1,8 @@
 {
- "numero": 75,
+ "numero": 76,
  "socle": 1,
  "notes": [
+  "Dépeçage : les bêtes abattues se couchent au sol, à dépecer au couteau de chasseur",
   "Menu du jeu : les nouvelles mouettes, les mêmes que dans le monde",
   "Couteau de chasseur",
   "Réparé : impossible de rejoindre un monde (Butchery)",
@@ -577,6 +578,10 @@
    "sha256": "888f6a73f8e5d3e08c1b5b539c8d5439860935dc3b618664f1f180be33e03471",
    "taille": 336250
   },
+  "app/assets/mods/depecage-1.0.0.jar": {
+   "sha256": "a03201a0e750b4e14e7e9fc96feae676f1907ee7ebf7b19e0e71db7d112b8d98",
+   "taille": 57245
+  },
   "app/assets/mods/entreprise-1.3.0.jar": {
    "sha256": "b8ebbe478048ad149c5c10f0992e10080181294ebba369f360afa008d249bea0",
    "taille": 1386932
@@ -690,7 +695,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "150f17dfb44b8021b0d9a90bbf15a2492b4be9ed9a6a3c150791cf70ac111aa4",
+   "sha256": "a95068e05fdc2870a84d148cb3dab38f4d9b2b9fe45ff1d8aca6b564de7f4bb4",
    "taille": 29
   },
   "app/waiting.ejs": {
