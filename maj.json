@@ -1,8 +1,10 @@
 {
- "numero": 53,
+ "numero": 54,
  "socle": 1,
  "notes": [
-  "Mises à jour automatiques"
+  "Châtelet à pont-levis pour le château",
+  "Nouveau boss : le Roi des Fanges",
+  "Boutons du boss dans le menu F6"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -482,8 +484,8 @@
    "taille": 6377
   },
   "app/assets/js/scripts/home.js": {
-   "sha256": "dba4c48213f07e51d431a16d192102b8e37474c8fbe7d07a0d81a19f7439ce81",
-   "taille": 19744
+   "sha256": "017da825116201d067d0e3dd11cb834b4751919cda4c25fef03b58440b19db80",
+   "taille": 19848
   },
   "app/assets/js/scripts/landing.js": {
    "sha256": "414c73bbc33b2be377736a3479d875f92d5e3c756270ebb92efc3e6855f97ee4",
@@ -569,6 +571,10 @@
    "sha256": "b8ebbe478048ad149c5c10f0992e10080181294ebba369f360afa008d249bea0",
    "taille": 1386932
   },
+  "app/assets/mods/fanges-1.0.1.jar": {
+   "sha256": "b330a27cb48e52ffffca5e7b5ff63c1fe869bdaf3acd184dd1ac1a4c34288b14",
+   "taille": 6472407
+  },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
    "taille": 577935
@@ -581,17 +587,17 @@
    "sha256": "e33f7fd971e84bcb9b6302d0661437ebbf6394ae47c469f6ebb1775a65e01fbd",
    "taille": 239621
   },
-  "app/assets/mods/maitre-1.4.0.jar": {
-   "sha256": "643a98c029b1b2eaa7214f53bc7a592867a9a66ee056ced85e42a7b6e3c020bd",
-   "taille": 70547
+  "app/assets/mods/maitre-1.5.0.jar": {
+   "sha256": "6a7030ac0fd6daac4ff05cb5c6f6ed0058b47275d4ed04068443e70f91a47e9e",
+   "taille": 70783
   },
   "app/assets/mods/medecine-1.0.0.jar": {
    "sha256": "7800a318d3a12c8aa9d3164e89fac9e542396ea39e9b509c30c755ff5a118cb2",
    "taille": 102281
   },
-  "app/assets/mods/objets-1.5.0.jar": {
-   "sha256": "6f6d72533a612a90312e3251779804031b51cb7f1f175f97bf940d60b4b56ba1",
-   "taille": 6374475
+  "app/assets/mods/objets-1.6.0.jar": {
+   "sha256": "b53dc6ff3d0d63443c7a6556b2d8c25d6c5e2f3543673ceb72322b397d74b08f",
+   "taille": 8955660
   },
   "app/assets/mods/paysage-1.0.0.jar": {
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
@@ -658,7 +664,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "4a92520aae92b0c61b161331ee69bbdf7cd01005d172809c16fc8ea5153e73fa",
+   "sha256": "f3ff0e3106580807e506802aaeb8be664710a63db90dbe6f560ba8287911d70d",
    "taille": 29
   },
   "app/waiting.ejs": {
