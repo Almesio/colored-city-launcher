@@ -1,11 +1,12 @@
 {
- "numero": 71,
+ "numero": 72,
  "socle": 1,
  "notes": [
+  "Les mouettes arrivent au bord de l'eau",
+  "Porte de prison et garde royal retravaillés",
   "Le ciel garde les failles de la comète, même après une répétition",
   "Pont-levis : plus de fentes au bout du pont ni au pied de la tour",
   "Butchery, la boucherie",
-  "Garde royal et porte de prison entièrement refaits",
   "Un grand ciel étoilé toutes les nuits"
  ],
  "fichiers": {
@@ -573,9 +574,9 @@
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
    "taille": 46682
   },
-  "app/assets/mods/cour-1.1.0.jar": {
-   "sha256": "07d1ed9705111b760984f3ae4aca1c91d2b6acdc477add4c7e2f26ad161e998e",
-   "taille": 851702
+  "app/assets/mods/cour-1.2.0.jar": {
+   "sha256": "888f6a73f8e5d3e08c1b5b539c8d5439860935dc3b618664f1f180be33e03471",
+   "taille": 336250
   },
   "app/assets/mods/entreprise-1.3.0.jar": {
    "sha256": "b8ebbe478048ad149c5c10f0992e10080181294ebba369f360afa008d249bea0",
@@ -584,6 +585,10 @@
   "app/assets/mods/fanges-1.0.2.jar": {
    "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
    "taille": 6460053
+  },
+  "app/assets/mods/faune-1.0.0.jar": {
+   "sha256": "dd216e187e99f48ac3dd4954e4cbab5f4443240b8b5735245871c939cfec6ebf",
+   "taille": 178156
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -686,7 +691,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "c1ba0cf8fd2933223461ca48d440a961949a48f190dd15d53c23517462ccdeb2",
+   "sha256": "7e4ec3025dc249736a065bc64629e6e3370bbd15fa22569b526163dce4583f77",
    "taille": 29
   },
   "app/waiting.ejs": {
