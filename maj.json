@@ -1,7 +1,9 @@
 {
- "numero": 59,
+ "numero": 60,
  "socle": 1,
  "notes": [
+  "Comète corrompue : nouvelle explosion et ciel envahi par le sculk",
+  "Bibliothèques magiques plus calmes, sans halo",
   "Nouveau boss final : Le Glas des Profondeurs",
   "Télescope des astronomes",
   "Zones musicales : chaque lieu a sa musique, chaque bâtiment aussi"
@@ -547,9 +549,9 @@
    "sha256": "dfb8fbe60ef2abec32565e9e80c49fcdab7d5a98d2fe0b263c916cec2ada79ad",
    "taille": 3412
   },
-  "app/assets/mods/ambiance-1.3.0.jar": {
-   "sha256": "75ad4d41e60b07e8515f5372661197ef3f26533a786e6d8dd385ed3f781566b1",
-   "taille": 5965432
+  "app/assets/mods/ambiance-1.6.0.jar": {
+   "sha256": "027decf8e10db0afc227b896bf5f26dc8feb616e21cb2df8b466e11c026e4d1e",
+   "taille": 5526692
   },
   "app/assets/mods/annonces-1.0.0.jar": {
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
@@ -672,7 +674,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "6f29f68c33e63289cf8a3ba53c889d00e446ecc6318d1ebc46f8d4812da915c3",
+   "sha256": "2750f725160dfa7621a78ac4891fa5a1ac96dfdb94a7788c29ed1c320b59ceb2",
    "taille": 29
   },
   "app/waiting.ejs": {
