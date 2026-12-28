@@ -1,0 +1,673 @@
+{
+ "numero": 53,
+ "socle": 1,
+ "notes": [
+  "Mises à jour automatiques"
+ ],
+ "fichiers": {
+  "app/app.ejs": {
+   "sha256": "5f374c3743675612256df4ac4338a2acf659c81c05f3473b28830aba16423ed4",
+   "taille": 1682
+  },
+  "app/assets/css/launcher.css": {
+   "sha256": "7cb756fe3e876b8d9c9a6bcab40b9a8740e554d736a37e4858c81be63e52c7f3",
+   "taille": 115940
+  },
+  "app/assets/fonts/Avenir-Black.ttf": {
+   "sha256": "db5e29260265d42bea38068c5eb4aad3b1a4c5e83b64fbe6f775ff0ae94f5f5a",
+   "taille": 91016
+  },
+  "app/assets/fonts/Avenir-BlackOblique.ttf": {
+   "sha256": "a9b5e353baf4b508e3223bb72cf92a6d1cf719fb41de7be764cc00fca282004c",
+   "taille": 84604
+  },
+  "app/assets/fonts/Avenir-Book.ttf": {
+   "sha256": "8c9ade950b5b74a8a946b9357198c90788e3bf78d35ab499a0772dea434c712d",
+   "taille": 143212
+  },
+  "app/assets/fonts/Avenir-BookOblique.ttf": {
+   "sha256": "3cb264c6aca13343c7629e4de662eb1d7dcb9d690bfc8777b7bb7b6a51edc60d",
+   "taille": 150804
+  },
+  "app/assets/fonts/Avenir-Heavy.ttf": {
+   "sha256": "be18f57c6dd615cfe3b2f03c712a83b2e42777b59a2b11d929c8e639aa2c1e2f",
+   "taille": 134548
+  },
+  "app/assets/fonts/Avenir-HeavyOblique.ttf": {
+   "sha256": "f0946b824b75f5d544a2183da5805a0e92eea79f00118a132f34c878f1e6766e",
+   "taille": 60008
+  },
+  "app/assets/fonts/Avenir-Light.ttf": {
+   "sha256": "6f844114969b0166930c9c968a27543106895c33ad5d6f60ee497de1d131f62e",
+   "taille": 85100
+  },
+  "app/assets/fonts/Avenir-LightOblique.ttf": {
+   "sha256": "d60b73911ae704ce8e3998db5db964b1dfcd792ca91096b653744c44d21c68ed",
+   "taille": 73936
+  },
+  "app/assets/fonts/Avenir-Medium.ttf": {
+   "sha256": "26e31f522b726fb1c41ebbd9ad7495f1591eb45da11239235eed5ef72ceeab9a",
+   "taille": 138892
+  },
+  "app/assets/fonts/Avenir-MediumOblique.ttf": {
+   "sha256": "baab6911582df48b4fecd8edbd4eab4f7060d3ed788b7754bbf6ca3e256fac5e",
+   "taille": 129120
+  },
+  "app/assets/fonts/Avenir-Oblique.ttf": {
+   "sha256": "2f446a6b66847bbdd1dc907317cad933c1e6b7efdcd0c09b5003b8b22128388b",
+   "taille": 67580
+  },
+  "app/assets/fonts/Avenir-Roman.ttf": {
+   "sha256": "dafa4fa91f71c94f73a228b8bacf03bc9bb50f5285a72396eff5cf2b2e39a915",
+   "taille": 101228
+  },
+  "app/assets/fonts/LICENCE-jacquard-12.txt": {
+   "sha256": "dea0ea45c7835a51c20d24b9ef2ac03f5beec858995f5eda085540f1f7c713b7",
+   "taille": 4397
+  },
+  "app/assets/fonts/LICENCE-jersey-15.txt": {
+   "sha256": "436d5836064cec796c7ddde6fb4faeabdb6f2f17443a24a30d0c38b75d13f922",
+   "taille": 4395
+  },
+  "app/assets/fonts/inter-LICENSE.txt": {
+   "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+   "taille": 4377
+  },
+  "app/assets/fonts/inter.woff2": {
+   "sha256": "a2e46a1e7f9840d0f73f82010cb9acc0dd4e625de19e29b5b0ecf7ad14d27750",
+   "taille": 46628
+  },
+  "app/assets/fonts/jacquard12.ttf": {
+   "sha256": "b1560583565a37f3d3a25cf2572df3efd2d773ecdcbb459dcd7ea0398cb840d1",
+   "taille": 118448
+  },
+  "app/assets/fonts/jersey15.ttf": {
+   "sha256": "dbe00479d62bb3b9fcf0d28f88a021ffc4bd7b01d6ad5c6f74b5fa371bb210ed",
+   "taille": 104236
+  },
+  "app/assets/fonts/ringbearer.ttf": {
+   "sha256": "c280207c4855c19aacbff604539e730cc827883f0134bcf1d88deb8fdd6f6480",
+   "taille": 107280
+  },
+  "app/assets/images/LoadingSeal.png": {
+   "sha256": "2fcceba7d2faa72af7c6662621a19a093e33e9773fcc146237052054145eb306",
+   "taille": 299926
+  },
+  "app/assets/images/LoadingText.png": {
+   "sha256": "400b0d18affa41fc8676498d364bdd6082335fcafe138a7bed979a6ea688df44",
+   "taille": 245109
+  },
+  "app/assets/images/SealCircle.ico": {
+   "sha256": "1392b20f08e86c755adcf1597887f339180f4f8d8ee0ae714550150b41580d23",
+   "taille": 72407
+  },
+  "app/assets/images/SealCircle.png": {
+   "sha256": "af70a55348e4e204976fb8c9de58a8327abeb0eb82b869975dfaf65e8d2d3de4",
+   "taille": 40758
+  },
+  "app/assets/images/backgrounds/0.jpg": {
+   "sha256": "7112b52dcf42d58652f750d4d78bcddef41896184bc53b5f64402b71365ac59f",
+   "taille": 379825
+  },
+  "app/assets/images/chateau.jpg": {
+   "sha256": "da810a07f181bcf39c823db69fa99e408278ecf79caae197aea7896478159d70",
+   "taille": 339056
+  },
+  "app/assets/images/coloredcity.png": {
+   "sha256": "46213f9e1f724915180c90620387b999a703decac824bec4602eee2c8901dc1b",
+   "taille": 602982
+  },
+  "app/assets/images/icons/arrow.svg": {
+   "sha256": "9133766af837fbc9125001427e8db90daf18e1f05cc012a7fa3b74b3723473f8",
+   "taille": 298
+  },
+  "app/assets/images/icons/discord.svg": {
+   "sha256": "ebdfc5fc881373fbc30afcd1e4fbe5944db7ec15077514561eedd1fbf6d2e7fb",
+   "taille": 1194
+  },
+  "app/assets/images/icons/instagram.svg": {
+   "sha256": "dbb2007309b3a83209dbd6188dc4d27c7be2f1ebcb710a51c175ec7b53988d1a",
+   "taille": 1866
+  },
+  "app/assets/images/icons/link.svg": {
+   "sha256": "8efd1e1dbb51ce7c7a7db9c16543580f190bff6c54928471bb2f6b099d2e7fdb",
+   "taille": 875
+  },
+  "app/assets/images/icons/lock.svg": {
+   "sha256": "4ff04a4e7660072efacb2a1f9cb315b0d634f8f1534660e3ec0428c86ff5e02a",
+   "taille": 756
+  },
+  "app/assets/images/icons/microsoft.svg": {
+   "sha256": "0ef42acf6abb43726fe08e0021bcc080c1f04962cdc8fbc05f7da9d3f02e0590",
+   "taille": 303
+  },
+  "app/assets/images/icons/mojang.svg": {
+   "sha256": "ad927752d7fdd82c244ae19efd8075976a5f78ba007aca2ee9c4d11e0f377a41",
+   "taille": 664
+  },
+  "app/assets/images/icons/news.svg": {
+   "sha256": "e90572a877b202c8f96b134b7a40eb0b6d2cee57cdae8bf919defd2f257decdf",
+   "taille": 959
+  },
+  "app/assets/images/icons/profile.svg": {
+   "sha256": "5484b85714cb3e0c9a530a66b72e5b6034df0e60f2c133cc6f27ac24fa770fb6",
+   "taille": 602
+  },
+  "app/assets/images/icons/settings.svg": {
+   "sha256": "c61eb79856fd6f2e70f37ab28ddf648ece3ab503d99b4834956f93bac6dd920c",
+   "taille": 1280
+  },
+  "app/assets/images/icons/sevenstar.svg": {
+   "sha256": "42a0c0a464d3840777c688a4ae46d6074ae31ebff6cbe5e0dff107de94324132",
+   "taille": 809
+  },
+  "app/assets/images/icons/sevenstar_circle.svg": {
+   "sha256": "2b21ddd982a9df59a47f4131a1f0c1f75b35b8b4a11129a0be47a26eb8c4b598",
+   "taille": 932
+  },
+  "app/assets/images/icons/sevenstar_circle_extended.svg": {
+   "sha256": "6c05cbe0bfce1a162c8b535955b4cc9d1435cd3220ca257856c3bebd25abe576",
+   "taille": 822
+  },
+  "app/assets/images/icons/sevenstar_circle_hole.svg": {
+   "sha256": "a5bf99a5d78dd72648e14feac62e72b3f01c1c81eb3eb70143322d2a8eef4ef2",
+   "taille": 1018
+  },
+  "app/assets/images/icons/sevenstar_circle_hole_extended.svg": {
+   "sha256": "2490a6db64784b137d50113fe5586d3ca9673809f02badf141c56c0a218123d8",
+   "taille": 907
+  },
+  "app/assets/images/icons/sevenstar_extended.svg": {
+   "sha256": "1a7d94081a612833323e12dc5e77802e2ac8b46ff994b77f4b5bfd3364a71e61",
+   "taille": 700
+  },
+  "app/assets/images/icons/x.svg": {
+   "sha256": "9e52b6f6b71be2e3bda34c68d49e0aaf0c35436dad1aa367bba74bfb7c29eace",
+   "taille": 243
+  },
+  "app/assets/images/icons/youtube.svg": {
+   "sha256": "294a91f7d0b6f4d1de06210c2dbe5b558d468c9dd27cd9821e8cfbf4f3ec7e4e",
+   "taille": 654
+  },
+  "app/assets/images/minecraft.icns": {
+   "sha256": "463d530bd918d8cb094d8e306476f4882405727d573521c4ed7490d881d036a5",
+   "taille": 120723
+  },
+  "app/assets/images/ui/avis.png": {
+   "sha256": "d8050fdf5814d0f27f9fd1a64882d08869bd52db8e4b181e59184a186eaea613",
+   "taille": 2557
+  },
+  "app/assets/images/ui/bouton-sur.png": {
+   "sha256": "8e7d75680a1408cd8ebcb06145637d5791e0718f7f2b48365ae74bf813509e4a",
+   "taille": 267
+  },
+  "app/assets/images/ui/bouton.png": {
+   "sha256": "b7116b8c939b7f45c53e13546ebbfb6562e6008a1712a473cd72c0c3d0ab6564",
+   "taille": 262
+  },
+  "app/assets/images/ui/cadre.png": {
+   "sha256": "df86e306417b2ad6c3c3767821760ee2b14ecfd8fa52107df7ffaeb72ad22f99",
+   "taille": 605
+  },
+  "app/assets/images/ui/champ-sur.png": {
+   "sha256": "625c3f426a84b39c6501c10bb57152ee5eec424caace226a0e4e1796d1f316ab",
+   "taille": 162
+  },
+  "app/assets/images/ui/champ.png": {
+   "sha256": "bd9f5e3b71ff4068fa2388b6601527e70e8570253caee6a092593fa31e3a0f48",
+   "taille": 162
+  },
+  "app/assets/images/ui/chat-cor.png": {
+   "sha256": "bc3d51aa4cb9f7cab15c752a867bbf29be06e5532b0f83b1f364e29877bec403",
+   "taille": 217
+  },
+  "app/assets/images/ui/chat.png": {
+   "sha256": "8a1fc2efeaa5cb010e9504fbabe64da33ae4d6208e0903398bc630d45d26f033",
+   "taille": 217
+  },
+  "app/assets/images/ui/cor-avis.png": {
+   "sha256": "40f1e1ab7f4442dd043c108b40ee89f409cd7c15d6fc0440ba843bd4de8a5f19",
+   "taille": 1143
+  },
+  "app/assets/images/ui/cor-mur.png": {
+   "sha256": "529a2ad20c3ec6dc7538496b7bbaf2fa46e8d8433900845ffe9d7a74240505fe",
+   "taille": 20707
+  },
+  "app/assets/images/ui/cor-plaque.png": {
+   "sha256": "9529f84cdc7e1ce72361f654a4e1f5ce1297287601ab234a42386365d861e68a",
+   "taille": 1950
+  },
+  "app/assets/images/ui/elfe-cor.png": {
+   "sha256": "d2b2acb55e662b35c717a5f64c445064c7e4a7c61efabf734441723a74bd1a59",
+   "taille": 58298
+  },
+  "app/assets/images/ui/elfe.png": {
+   "sha256": "c84de63893a16869cd8bc006e86e8552eedb77c06d575437b534dfbeef02085f",
+   "taille": 356147
+  },
+  "app/assets/images/ui/fond-baie.jpg": {
+   "sha256": "7112b52dcf42d58652f750d4d78bcddef41896184bc53b5f64402b71365ac59f",
+   "taille": 379825
+  },
+  "app/assets/images/ui/fond-cathedrale.jpg": {
+   "sha256": "12254e510af0520edb1cd2e873a5b8244dc23b7ffbeb9b62a2f7412081beb5ad",
+   "taille": 620179
+  },
+  "app/assets/images/ui/fond-foret.jpg": {
+   "sha256": "94673def2cb0d45c31cebf0078c2c0bf0d9418ee3bd46b63e29eb865c00a09a7",
+   "taille": 563859
+  },
+  "app/assets/images/ui/fond-palais.jpg": {
+   "sha256": "23f23a9531735d2ecf60d610e7a60246fff422b24f99777ee3ca702ee95faef5",
+   "taille": 430777
+  },
+  "app/assets/images/ui/gobelin-cor.png": {
+   "sha256": "a071d9bddc87fe26eb7752e9a5f8a7d83b97eb56e815fb1723b359ee4afd0413",
+   "taille": 55719
+  },
+  "app/assets/images/ui/gobelin.png": {
+   "sha256": "3b319c946f34e865263b8ace4ed125a4941ef39dbc103bf57bb984ac1711e0a3",
+   "taille": 366527
+  },
+  "app/assets/images/ui/grimpeur-cor.png": {
+   "sha256": "eaa3966995381e1fe2729139c0585e005ce1c7ac457f604c2d9c76cffbb1bd5a",
+   "taille": 35650
+  },
+  "app/assets/images/ui/grimpeur.png": {
+   "sha256": "7af2c3ac3e98b5d19ead20b167da52f7fc2822b6ae45babec05df92d1c4135ff",
+   "taille": 239063
+  },
+  "app/assets/images/ui/ic-accueil.png": {
+   "sha256": "92b1af64eb191764a442cc01f16ae885c42af9b9b834a03fddfce27f930e7c5a",
+   "taille": 143
+  },
+  "app/assets/images/ui/ic-actu.png": {
+   "sha256": "9ff293cd165ad2fc6e5124780aca8f09cced1182731c952ac1dc3fafecabd319",
+   "taille": 158
+  },
+  "app/assets/images/ui/ic-agrandir.png": {
+   "sha256": "7348ed962682cc5ace5677eac0fa784828a1f833a096dd86d04b2d8983441714",
+   "taille": 117
+  },
+  "app/assets/images/ui/ic-compte.png": {
+   "sha256": "8fcba04a0569f4855333d19d37a0ef4878ad67380a5d07b2e0e5a98474533aa7",
+   "taille": 130
+  },
+  "app/assets/images/ui/ic-fermer.png": {
+   "sha256": "5580840cbbe32d2bdc8b073090f20262a1ec4a34b29dd6da12a6bc405ccaf546",
+   "taille": 123
+  },
+  "app/assets/images/ui/ic-jour.png": {
+   "sha256": "2786fd8d6fc6e6564aaedf728a430fdb267e17400583ecb05b8c54695658439a",
+   "taille": 138
+  },
+  "app/assets/images/ui/ic-mods.png": {
+   "sha256": "9398a6bf55fdd22a901e6a4f22151295ac04dd52ee894117fa679f6d85fd7dc3",
+   "taille": 156
+  },
+  "app/assets/images/ui/ic-muet.png": {
+   "sha256": "abae1fe5884f59ca8006eafcf68c6af936f3a7fd7e51877628dc5c495a53bf36",
+   "taille": 141
+  },
+  "app/assets/images/ui/ic-nuit.png": {
+   "sha256": "b3bba93595ff7b698be7530bfe34770f796f33303edcd85b70b7ca055c141361",
+   "taille": 147
+  },
+  "app/assets/images/ui/ic-options.png": {
+   "sha256": "37710966bef8926d393af4288b7bb8150184e49836e24801c1995bd6c8f1058f",
+   "taille": 159
+  },
+  "app/assets/images/ui/ic-reduire.png": {
+   "sha256": "31d2d00fc96f7f10c26b60adb2125de127fa61e579fe5143b8e32f8f353a96ef",
+   "taille": 87
+  },
+  "app/assets/images/ui/ic-serveur.png": {
+   "sha256": "5532fa6c40c318151e0e5a8dad1bcdf6e93ed34e345a442a31eeac43805303a4",
+   "taille": 139
+  },
+  "app/assets/images/ui/ic-son.png": {
+   "sha256": "2afad8ba02e02dd34eb9bad62632ada7c5e4f4e8a1a3cd344bfa6d9a5f5664e5",
+   "taille": 132
+  },
+  "app/assets/images/ui/jouer-off.png": {
+   "sha256": "d2f92e0ae318e11537cfb14e4043432826f8457fdabfa96c4fe4db5f522aa1a1",
+   "taille": 408
+  },
+  "app/assets/images/ui/jouer-sur.png": {
+   "sha256": "2eb152be13af223b918042934d3894daa73502f05ddf9ee2f27fd5b327649512",
+   "taille": 466
+  },
+  "app/assets/images/ui/jouer.png": {
+   "sha256": "764762c355516c429c48653ce4b8f04d07238a739682954ba54d4abb645b8f7b",
+   "taille": 465
+  },
+  "app/assets/images/ui/lanterne.png": {
+   "sha256": "1323e56b7432faab928b9315104e55c7aea1efd57149b692e95a56275813ff5e",
+   "taille": 239
+  },
+  "app/assets/images/ui/logo.png": {
+   "sha256": "46213f9e1f724915180c90620387b999a703decac824bec4602eee2c8901dc1b",
+   "taille": 602982
+  },
+  "app/assets/images/ui/marchand-cor.png": {
+   "sha256": "23df1d42256d45cc6670b4989faffc51a98fe4889a407c4aa587c92d3c773f33",
+   "taille": 47899
+  },
+  "app/assets/images/ui/marchand.png": {
+   "sha256": "d4cf98d497f6807180b4340213e3638ebef7285cf291eb1d6dcd818571317570",
+   "taille": 325438
+  },
+  "app/assets/images/ui/mot-jouer.png": {
+   "sha256": "e7d07fdbdc3a5bfdec23769257656417c114a587305671ab14a8e01bf03e38dc",
+   "taille": 881
+  },
+  "app/assets/images/ui/oiseaux.png": {
+   "sha256": "a46383dc6bdcc1a0dd1aa8f13cff5c3ebc5beb6e1a2ef3b16cc54fae9cdd8a6b",
+   "taille": 138
+  },
+  "app/assets/images/ui/pan0_0.png": {
+   "sha256": "84971caf5369a2f8348a6ea49e9147a9edeb8ebf231a265db6d364c3b1b27659",
+   "taille": 739
+  },
+  "app/assets/images/ui/pan0_1.png": {
+   "sha256": "028e643bc6061e7abb2213646bf53082e6d69cccde27bd2ef60d4f2543d19ed4",
+   "taille": 762
+  },
+  "app/assets/images/ui/pan0_2.png": {
+   "sha256": "028e643bc6061e7abb2213646bf53082e6d69cccde27bd2ef60d4f2543d19ed4",
+   "taille": 762
+  },
+  "app/assets/images/ui/pan1_0.png": {
+   "sha256": "fef9fd4542d329767845eae0ca28789192a59b8c82742ec1b0d74a3479f92291",
+   "taille": 770
+  },
+  "app/assets/images/ui/pan1_1.png": {
+   "sha256": "382598004fcf95f314c5b8ee0b57fd735756dbf30be6dd8c3a1d54e2776bb36b",
+   "taille": 795
+  },
+  "app/assets/images/ui/pan1_2.png": {
+   "sha256": "382598004fcf95f314c5b8ee0b57fd735756dbf30be6dd8c3a1d54e2776bb36b",
+   "taille": 795
+  },
+  "app/assets/images/ui/pan2_0.png": {
+   "sha256": "ea39b4e85c5296cdc90d6abbedc0ab321c58f75072059624b642dfadbbb6d784",
+   "taille": 770
+  },
+  "app/assets/images/ui/pan2_1.png": {
+   "sha256": "4c292bc75db116522bd719a918507ea72947ae2d1b386185d38f52fb667c01c9",
+   "taille": 795
+  },
+  "app/assets/images/ui/pan2_2.png": {
+   "sha256": "4c292bc75db116522bd719a918507ea72947ae2d1b386185d38f52fb667c01c9",
+   "taille": 795
+  },
+  "app/assets/images/ui/pan3_0.png": {
+   "sha256": "06d8675dd82bbac04f72cb7bda38e556efd23ca87c39f61c0cd931f1166c1e7a",
+   "taille": 786
+  },
+  "app/assets/images/ui/pan3_1.png": {
+   "sha256": "e7e36d7945d6685c8e182cc457055ff36393152f33e478eed7877c565dd7c9f1",
+   "taille": 793
+  },
+  "app/assets/images/ui/pan3_2.png": {
+   "sha256": "e7e36d7945d6685c8e182cc457055ff36393152f33e478eed7877c565dd7c9f1",
+   "taille": 793
+  },
+  "app/assets/images/ui/post.png": {
+   "sha256": "da634a90312b7bd3285881dd8d7794c44cb4ec3dd7103a3bc66b03d35f9713a7",
+   "taille": 997
+  },
+  "app/assets/images/ui/poteau.png": {
+   "sha256": "544f492c45655e5b5032a621b505e89d44b1b962a7474388c21e0b0ffe9e7686",
+   "taille": 1158
+  },
+  "app/assets/images/ui/rempart.png": {
+   "sha256": "24207c672725af782a8fc89e74a7264be7a363b0371f07280aae40f6bb13326c",
+   "taille": 4744
+  },
+  "app/assets/js/authmanager.js": {
+   "sha256": "cb393d823a571c5c3f0e4104ee893bf24d12571249f0b8d686daf298457fc943",
+   "taille": 16680
+  },
+  "app/assets/js/configmanager.js": {
+   "sha256": "a1039dd97e678e1f1e8aaa1eab882c87b337434eafc9c7b1ac2bd1db2cda5d7c",
+   "taille": 24452
+  },
+  "app/assets/js/discordwrapper.js": {
+   "sha256": "b5fb328ea5caf36f75001b4af4468cdb1da5655e9638f772877ea0b0cc8e4635",
+   "taille": 1515
+  },
+  "app/assets/js/distromanager.js": {
+   "sha256": "0d4915ec107b4d5b3374ace390a7c044296d11555aa07ebac39db8bf6aedf730",
+   "taille": 908
+  },
+  "app/assets/js/dropinmodutil.js": {
+   "sha256": "cd3f84bb65c80cb4bc9a9ad2e0b5daaf7ac32def788cd7cc94244d491a992066",
+   "taille": 7284
+  },
+  "app/assets/js/fabricdistro.js": {
+   "sha256": "f5f47e79207b5de32c7f7e91bf742b25c6a175debf779eefa8cb8ecc8a3f745b",
+   "taille": 2889
+  },
+  "app/assets/js/ipcconstants.js": {
+   "sha256": "a6b313300e9faa391257710a8b7e013764ce0215423e3860e7969322217c464a",
+   "taille": 995
+  },
+  "app/assets/js/isdev.js": {
+   "sha256": "fefdbe3e23d353d890ed273dceb8e5e8c8074003b70eca0d7796f286ad2892d0",
+   "taille": 251
+  },
+  "app/assets/js/langloader.js": {
+   "sha256": "6890ccf34c4d18f27e1ac56daa13fd6e29acea7ff29e19d9af4d1f918f9f0cf0",
+   "taille": 1130
+  },
+  "app/assets/js/launchersettings.js": {
+   "sha256": "12d2bb079878150926db033045e915cab3eb5cb14c934d4a1587f10548bc8b3e",
+   "taille": 1778
+  },
+  "app/assets/js/optimisations.js": {
+   "sha256": "b1edb6aa3c9c783e2ddf5595e5a7b33251d438aebc103b7a0e3f8cee91433508",
+   "taille": 8215
+  },
+  "app/assets/js/preloader.js": {
+   "sha256": "ae9aba3561e4e67d1234f6f5522e449837a277248d610be7ad38059347be6496",
+   "taille": 2041
+  },
+  "app/assets/js/processbuilder.js": {
+   "sha256": "054cc0b355884985798c5c9094029475586bceb05e84e0b4e966da40abd04888",
+   "taille": 34669
+  },
+  "app/assets/js/scripts/glitch.js": {
+   "sha256": "ed06b2fc36604e2468228e83f0d8d850a0e2488398dd409239baa3f259210d0e",
+   "taille": 6377
+  },
+  "app/assets/js/scripts/home.js": {
+   "sha256": "dba4c48213f07e51d431a16d192102b8e37474c8fbe7d07a0d81a19f7439ce81",
+   "taille": 19744
+  },
+  "app/assets/js/scripts/landing.js": {
+   "sha256": "414c73bbc33b2be377736a3479d875f92d5e3c756270ebb92efc3e6855f97ee4",
+   "taille": 35773
+  },
+  "app/assets/js/scripts/login.js": {
+   "sha256": "73135a4dd30f93ab1c26df683e3ee1664d2419fd13aeea68e605b4e62e442d59",
+   "taille": 7299
+  },
+  "app/assets/js/scripts/loginOptions.js": {
+   "sha256": "f90c32639a454284007b96adc8f310dd77f7f303ae22ce4724a0f34ea776ca59",
+   "taille": 1635
+  },
+  "app/assets/js/scripts/overlay.js": {
+   "sha256": "661273683786b46304988c92efe8e021b4f1a56d060fa3e8250889062ecd024b",
+   "taille": 12053
+  },
+  "app/assets/js/scripts/settings.js": {
+   "sha256": "300a846e660339f2710d78ede1955f57c0818101761d909ee4f96f754c28c494",
+   "taille": 58975
+  },
+  "app/assets/js/scripts/uibinder.js": {
+   "sha256": "c27cf08310cc3283875ed1a6563beaffaea215fe90e7ffa0e3cc706c46ea7818",
+   "taille": 16112
+  },
+  "app/assets/js/scripts/uicore.js": {
+   "sha256": "8341495c5cb6e468024fb5bc2811663d035e4bdf5f581c3c88979985198a3259",
+   "taille": 8586
+  },
+  "app/assets/js/scripts/welcome.js": {
+   "sha256": "311c7d3c2b72f953d096625b06bbf863e89e37e8b99b9a44b9e51e92591f3a1f",
+   "taille": 337
+  },
+  "app/assets/js/serverstatus.js": {
+   "sha256": "a3c9faafebe14baa404d1fa9b6edac321ed4189c02444f4e7ab1f8808cfbec15",
+   "taille": 1978
+  },
+  "app/assets/js/shaders.js": {
+   "sha256": "089e2e2559099eb25aff0354defbfae9c6b67d7ca7c364975ba2e00fd23a2614",
+   "taille": 6688
+  },
+  "app/assets/lang/_custom.toml": {
+   "sha256": "cb1f5c165ffec5f15a2c46ea62bd80ae278b13909f5c8f53aaf0e10dd79b8008",
+   "taille": 693
+  },
+  "app/assets/lang/en_US.toml": {
+   "sha256": "1400e45c6f9854f6f3ed0a91d1b0ed769a333eb9b931256a159ff5800faecc6d",
+   "taille": 15563
+  },
+  "app/assets/lang/fr_FR.toml": {
+   "sha256": "ccca01ef793b75bdf0217c89741b94eb461be13ee9630db10b79853cd17de910",
+   "taille": 9721
+  },
+  "app/assets/mods/abysses-1.1.0.jar": {
+   "sha256": "bdc2fe7ea99098f70084f19ce6b501c519a77534e55cfecc7b73fae78a331765",
+   "taille": 7907536
+  },
+  "app/assets/mods/accord-1.0.0.jar": {
+   "sha256": "dfb8fbe60ef2abec32565e9e80c49fcdab7d5a98d2fe0b263c916cec2ada79ad",
+   "taille": 3412
+  },
+  "app/assets/mods/ambiance-1.3.0.jar": {
+   "sha256": "75ad4d41e60b07e8515f5372661197ef3f26533a786e6d8dd385ed3f781566b1",
+   "taille": 5965432
+  },
+  "app/assets/mods/annonces-1.0.0.jar": {
+   "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
+   "taille": 113445
+  },
+  "app/assets/mods/banque-2.5.0.jar": {
+   "sha256": "b5e41780acefb943aeb91a339824d19866c0d1b7551f87ee1772db68df66c28d",
+   "taille": 1028873
+  },
+  "app/assets/mods/coloredcity-1.6.0.jar": {
+   "sha256": "aa486c7800893196c35421ae5a847c15afd0e873b79fd5cf87bafa4040ebd50d",
+   "taille": 6186145
+  },
+  "app/assets/mods/cosmtericx-1.0.0.jar": {
+   "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
+   "taille": 46682
+  },
+  "app/assets/mods/entreprise-1.3.0.jar": {
+   "sha256": "b8ebbe478048ad149c5c10f0992e10080181294ebba369f360afa008d249bea0",
+   "taille": 1386932
+  },
+  "app/assets/mods/feux-1.1.1.jar": {
+   "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
+   "taille": 577935
+  },
+  "app/assets/mods/intro-1.5.0.jar": {
+   "sha256": "41ce438590b49e3a339aa82663ffbbde646130d92d2690621de0f64e45f7c82c",
+   "taille": 20363994
+  },
+  "app/assets/mods/kingdomcats-1.0.0.jar": {
+   "sha256": "e33f7fd971e84bcb9b6302d0661437ebbf6394ae47c469f6ebb1775a65e01fbd",
+   "taille": 239621
+  },
+  "app/assets/mods/maitre-1.4.0.jar": {
+   "sha256": "643a98c029b1b2eaa7214f53bc7a592867a9a66ee056ced85e42a7b6e3c020bd",
+   "taille": 70547
+  },
+  "app/assets/mods/medecine-1.0.0.jar": {
+   "sha256": "7800a318d3a12c8aa9d3164e89fac9e542396ea39e9b509c30c755ff5a118cb2",
+   "taille": 102281
+  },
+  "app/assets/mods/objets-1.5.0.jar": {
+   "sha256": "6f6d72533a612a90312e3251779804031b51cb7f1f175f97bf940d60b4b56ba1",
+   "taille": 6374475
+  },
+  "app/assets/mods/paysage-1.0.0.jar": {
+   "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
+   "taille": 2246589
+  },
+  "app/assets/mods/registre-1.5.0.jar": {
+   "sha256": "2f27bf20def8a9344a291de0361e8b2baa990900198ae59b6d86536cab132642",
+   "taille": 1262583
+  },
+  "app/assets/mods/royaume-1.8.0.jar": {
+   "sha256": "9ca4b56ba4ba9f2fb68ef6d5fc0a4a37296d6b20d014f5a1e92ba910870beeda",
+   "taille": 6380524
+  },
+  "app/assets/mods/rpa-1.6.1.jar": {
+   "sha256": "c7b1c0485ea4067d55c7001ad729a0570d627dac303aab770b0e03ebff8f2d88",
+   "taille": 2438059
+  },
+  "app/assets/sons/glitch1.ogg": {
+   "sha256": "52b0594a9802de57cc33626901bffa79a7b0aae4fc126a335f40a9c350a0f2be",
+   "taille": 6216
+  },
+  "app/assets/sons/glitch2.ogg": {
+   "sha256": "51038311e2c32cc7286c3d2f92dbd22361fbde226d002969452514607da63be1",
+   "taille": 7202
+  },
+  "app/assets/sons/glitch3.ogg": {
+   "sha256": "eea4782efe64748ae0d2526d470602cc57af18384deeb9b6cb785d660f948207",
+   "taille": 9041
+  },
+  "app/assets/sons/glitch4.ogg": {
+   "sha256": "f186e966ab4e831315e7149bcfee81d23c3b33cb843e8f96848deea6817d3bf8",
+   "taille": 5367
+  },
+  "app/assets/sons/murmure.ogg": {
+   "sha256": "dc390b4768e91fbbcfe323c500b7fbf2f02fec9ee5cdff20a4b8d2be99c762e4",
+   "taille": 14243
+  },
+  "app/frame.ejs": {
+   "sha256": "f443dad18434628321f2502d6c3a3d4ce29652d93ffa7c17185f7c6dd238f2e7",
+   "taille": 2124
+  },
+  "app/home.ejs": {
+   "sha256": "9fc7d784ee6cb89509c155c16e1db36c58b028bf4efb0850aefee9ea6ff63fa8",
+   "taille": 4030
+  },
+  "app/landing.ejs": {
+   "sha256": "6b183f2d00df634b3ad6b807d36bc7dabf1eabea6eb59280438b97b1c9380156",
+   "taille": 17561
+  },
+  "app/login.ejs": {
+   "sha256": "813690bd2722bb0eab03add4db9d8a1930349d4c20b57c5294a8517a4dd4f734",
+   "taille": 3879
+  },
+  "app/loginOptions.ejs": {
+   "sha256": "2b96cc7501f9aeea56da396be6712211288934115934974bc826bb9cb2982bb2",
+   "taille": 2313
+  },
+  "app/overlay.ejs": {
+   "sha256": "5ed42427494eb1e066a5124a01cb71b4c3fc3381c5817e8f4f4bde76bc21ef4c",
+   "taille": 2194
+  },
+  "app/settings.ejs": {
+   "sha256": "c3bed5653c78760ac50dd109d611d057d91f73e9c0309c227f1107c7421dec1e",
+   "taille": 33252
+  },
+  "app/version.json": {
+   "sha256": "4a92520aae92b0c61b161331ee69bbdf7cd01005d172809c16fc8ea5153e73fa",
+   "taille": 29
+  },
+  "app/waiting.ejs": {
+   "sha256": "ee65ab105b613e9f3195d439c3f4e24b78c8b27a5d640f52d0181b0c718bcf1a",
+   "taille": 252
+  },
+  "app/welcome.ejs": {
+   "sha256": "6b3ecf200b90c7864ba98346fb3597af63a5766921ea9cd90e8705a8f93e1ea2",
+   "taille": 1128
+  }
+ }
+}
