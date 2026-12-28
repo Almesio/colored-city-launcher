@@ -1,11 +1,12 @@
 {
- "numero": 55,
+ "numero": 56,
  "socle": 1,
  "notes": [
-  "Châtelet à pont-levis pour le château",
-  "Nouveau boss : le Roi des Fanges, en français",
-  "Nouveaux meubles : Another Furniture",
-  "Boutons du boss dans le menu F6"
+  "Nouveau châtelet à pont-levis, porte de 3 blocs",
+  "La herse se referme seule au bout de 4 secondes",
+  "Église, château et banque sur la carte",
+  "Tenue de barde",
+  "Plus de notifications de succès"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -596,21 +597,21 @@
    "sha256": "7800a318d3a12c8aa9d3164e89fac9e542396ea39e9b509c30c755ff5a118cb2",
    "taille": 102281
   },
-  "app/assets/mods/objets-1.6.0.jar": {
-   "sha256": "b53dc6ff3d0d63443c7a6556b2d8c25d6c5e2f3543673ceb72322b397d74b08f",
-   "taille": 8955660
+  "app/assets/mods/objets-1.7.0.jar": {
+   "sha256": "660bf265b17bd1cf1436325b74de02926a7d2f5ebddd4a8cff9b0211dc16f1a6",
+   "taille": 9608870
   },
   "app/assets/mods/paysage-1.0.0.jar": {
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
    "taille": 2246589
   },
-  "app/assets/mods/registre-1.5.0.jar": {
-   "sha256": "2f27bf20def8a9344a291de0361e8b2baa990900198ae59b6d86536cab132642",
-   "taille": 1262583
+  "app/assets/mods/registre-1.5.1.jar": {
+   "sha256": "fb0b5b1c05c032296e220a987cf814ee79d5311859aba3d5734ba8b495b38bd4",
+   "taille": 1262617
   },
-  "app/assets/mods/royaume-1.8.0.jar": {
-   "sha256": "9ca4b56ba4ba9f2fb68ef6d5fc0a4a37296d6b20d014f5a1e92ba910870beeda",
-   "taille": 6380524
+  "app/assets/mods/royaume-1.9.0.jar": {
+   "sha256": "dff1e272d9845c53afcebe5dc3af057431b70080ee0493f7c08159d24161cd1b",
+   "taille": 6388152
   },
   "app/assets/mods/rpa-1.6.1.jar": {
    "sha256": "c7b1c0485ea4067d55c7001ad729a0570d627dac303aab770b0e03ebff8f2d88",
@@ -665,7 +666,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "24e51d0c5f3aefe3a2e364bd7d3dfb22d44176a618a6ad84177587137b014591",
+   "sha256": "7e712303b2cbc9799dd3c9c8c6042ded5258917871c7195dd67702978c5f5973",
    "taille": 29
   },
   "app/waiting.ejs": {
