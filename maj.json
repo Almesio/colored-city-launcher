@@ -1,10 +1,11 @@
 {
- "numero": 64,
+ "numero": 65,
  "socle": 1,
  "notes": [
+  "Garde royal à la lance, porte de prison",
+  "Chèche du désert : touche O pour le relever",
   "Des mouettes en 3D volent au-dessus de la baie, dans le menu du jeu",
-  "Rose des sables",
-  "Pont-levis : on peut forcer la pose"
+  "Rose des sables"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -567,6 +568,10 @@
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
    "taille": 46682
   },
+  "app/assets/mods/cour-1.0.0.jar": {
+   "sha256": "de4decdb4963a4d720c3ab743e49a430713304a21b6ee111f21a7dca35ed32f4",
+   "taille": 839549
+  },
   "app/assets/mods/entreprise-1.3.0.jar": {
    "sha256": "b8ebbe478048ad149c5c10f0992e10080181294ebba369f360afa008d249bea0",
    "taille": 1386932
@@ -607,9 +612,9 @@
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
    "taille": 2246589
   },
-  "app/assets/mods/registre-1.5.1.jar": {
-   "sha256": "fb0b5b1c05c032296e220a987cf814ee79d5311859aba3d5734ba8b495b38bd4",
-   "taille": 1262617
+  "app/assets/mods/registre-1.5.2.jar": {
+   "sha256": "bfa4b81e80ea7f984ead516ea62f59117d8e0473d3299edc593cbf0ed29f8de2",
+   "taille": 1261882
   },
   "app/assets/mods/royaume-1.9.0.jar": {
    "sha256": "dff1e272d9845c53afcebe5dc3af057431b70080ee0493f7c08159d24161cd1b",
@@ -676,7 +681,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "1e535b9186e7dc00399f14b167333bbfe9f9981a1e7e99cbd01683a14b60ff08",
+   "sha256": "316cd4a760d96691d11945c8b0146328d6d1b39c5d4ebc9c613b115a20be0bfd",
    "taille": 29
   },
   "app/waiting.ejs": {
