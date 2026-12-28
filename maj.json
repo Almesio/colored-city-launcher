@@ -1,10 +1,9 @@
 {
- "numero": 61,
+ "numero": 62,
  "socle": 1,
  "notes": [
-  "Zones musicales : on les entend même avec le curseur Musique à zéro",
-  "Comète corrompue : nouvelle explosion et ciel envahi par le sculk",
-  "Nouveau boss final : Le Glas des Profondeurs"
+  "Pont-levis : les blocs de lumière ne gênent plus, et on peut forcer la pose",
+  "Zones musicales : on les entend même avec le curseur Musique à zéro"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -599,9 +598,9 @@
    "sha256": "7800a318d3a12c8aa9d3164e89fac9e542396ea39e9b509c30c755ff5a118cb2",
    "taille": 102281
   },
-  "app/assets/mods/objets-1.8.1.jar": {
-   "sha256": "d617eba4e7675c465d132c575ad655f981cab0deff76691c11f34c75046b3148",
-   "taille": 9814470
+  "app/assets/mods/objets-1.8.2.jar": {
+   "sha256": "c484c71fed66ef8c5ab1041075869b62a3a724a7366f8be9c6df496c20f33993",
+   "taille": 9815223
   },
   "app/assets/mods/paysage-1.0.0.jar": {
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
@@ -672,7 +671,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "c5e248dcf94084ceb01b7623a2c0fd4e2eb6294f2980613a6f0b57c3650ae0d6",
+   "sha256": "203e04623a2c9055e7bc666e759b11b893503eccb16c3dd70f88804838a2a9ef",
    "taille": 29
   },
   "app/waiting.ejs": {
