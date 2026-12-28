@@ -1,11 +1,10 @@
 {
- "numero": 63,
+ "numero": 64,
  "socle": 1,
  "notes": [
-  "Rose des sables : la musique du souk, avec cinq airs orientaux",
-  "Étoiles vierges à graver avec les musiques du serveur",
-  "Pont-levis : les blocs de lumière ne gênent plus, et on peut forcer la pose",
-  "Zones musicales : on les entend même avec le curseur Musique à zéro"
+  "Des mouettes en 3D volent au-dessus de la baie, dans le menu du jeu",
+  "Rose des sables",
+  "Pont-levis : on peut forcer la pose"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -560,9 +559,9 @@
    "sha256": "b5e41780acefb943aeb91a339824d19866c0d1b7551f87ee1772db68df66c28d",
    "taille": 1028873
   },
-  "app/assets/mods/coloredcity-1.6.0.jar": {
-   "sha256": "aa486c7800893196c35421ae5a847c15afd0e873b79fd5cf87bafa4040ebd50d",
-   "taille": 6186145
+  "app/assets/mods/coloredcity-1.7.0.jar": {
+   "sha256": "d59883c40e78899af49e7ad16b2d3a071f9291e987e78ac6b7273b2a3529e714",
+   "taille": 6296863
   },
   "app/assets/mods/cosmtericx-1.0.0.jar": {
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
@@ -677,7 +676,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "31a720ba88c3c139aaea7e2b27b27ecfe1f75d3426175f8fbab584905e631bfa",
+   "sha256": "1e535b9186e7dc00399f14b167333bbfe9f9981a1e7e99cbd01683a14b60ff08",
    "taille": 29
   },
   "app/waiting.ejs": {
