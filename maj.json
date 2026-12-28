@@ -1,7 +1,8 @@
 {
- "numero": 73,
+ "numero": 74,
  "socle": 1,
  "notes": [
+  "Couteau de chasseur : plus de viande et de peau sur le gibier",
   "Réparé : impossible de rejoindre un monde (Butchery)",
   "Les mouettes arrivent au bord de l'eau",
   "Porte de prison et garde royal retravaillés",
@@ -585,9 +586,9 @@
    "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
    "taille": 6460053
   },
-  "app/assets/mods/faune-1.0.0.jar": {
-   "sha256": "dd216e187e99f48ac3dd4954e4cbab5f4443240b8b5735245871c939cfec6ebf",
-   "taille": 178156
+  "app/assets/mods/faune-1.1.0.jar": {
+   "sha256": "f4dd7f2b95fc3c459c16b980491b19d844f689925eee720f19c2d6c704603fa7",
+   "taille": 275615
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -690,7 +691,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "c98f589419dc512bc31ec90aa79e98f023d2c0f9291f0612a7621a5fdcca9730",
+   "sha256": "09838ff34d7e9da9848f8927454c117c4c9556ab19195294bfb7d31ba82b2e0f",
    "taille": 29
   },
   "app/waiting.ejs": {
