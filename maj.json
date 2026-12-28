@@ -1,15 +1,11 @@
 {
- "numero": 69,
+ "numero": 70,
  "socle": 1,
  "notes": [
-  "Butchery, de Jmods (modrinth.com/mod/butchery) : dépecer et découper les animaux",
+  "Pont-levis : plus de fentes au bout du pont ni au pied de la tour",
+  "Butchery, la boucherie",
   "Garde royal et porte de prison entièrement refaits",
-  "Un grand ciel étoilé toutes les nuits",
-  "Le ciel garde les failles de la comète",
-  "Télescope en français, avec de nouveaux astres à observer",
-  "Réveil à chaque connexion : allongé, on ouvre les yeux",
-  "Chat : la plaque du grade devant chaque pseudo",
-  "S'asseoir sur les dalles et les escaliers"
+  "Un grand ciel étoilé toutes les nuits"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -612,9 +608,9 @@
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
    "taille": 108378
   },
-  "app/assets/mods/objets-1.9.0.jar": {
-   "sha256": "9afe4659ae221caad325521eb7d00c76d72e44eb1deb361cfdc5f877bffaadce",
-   "taille": 9820038
+  "app/assets/mods/objets-1.9.1.jar": {
+   "sha256": "d6595de46ed887dc2298cce55297d8ca06ab735cfc41c7a2b980c60547209e25",
+   "taille": 9819311
   },
   "app/assets/mods/paysage-1.0.0.jar": {
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
@@ -689,7 +685,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "e8e9fd5d9e656d365e227fcd23cb590ad4665df84edc2b15b6fd0497dd43a603",
+   "sha256": "9dc50f8a866403271ebc5e3c90ba872ef43eb6dd0306c1883c7c753eb3c3f203",
    "taille": 29
   },
   "app/waiting.ejs": {
