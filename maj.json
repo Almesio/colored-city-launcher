@@ -1,7 +1,9 @@
 {
- "numero": 111,
+ "numero": 112,
  "socle": 1,
  "notes": [
+  "Sable et argile : ils se récoltent à la pelle sans trouer la carte, et reviennent tout seuls",
+  "Briquetier : toutes les interfaces redessinées",
   "Clochette du château : un visiteur sonne, la garde et le roi sont prévenus",
   "Menu X, « Mes factures » : retrouve tout ce que tu n'as pas encore payé",
   "Danser ou faire un geste en marchant ; on l'arrête avec le menu X",
@@ -560,9 +562,9 @@
    "sha256": "a813d593458fcb8dcd0f1df085993be84d6a49a08311b79e801e19d7eb20ef2f",
    "taille": 1028871
   },
-  "app/assets/mods/briquetier-1.0.2.jar": {
-   "sha256": "b695bf3590b1aa4bb163255eb3bdcd6a1cd7b1145e1d562230bca631c525fc92",
-   "taille": 2072991
+  "app/assets/mods/briquetier-1.1.0.jar": {
+   "sha256": "1dd58e5d1fcd6c9cf019a123471537162020a926fe56d596a50d70687f88fdd0",
+   "taille": 2088456
   },
   "app/assets/mods/butchery-4.9.1.jar": {
    "sha256": "b5cc8f381d05c63a196c1b40522b8eaca6f2fc5d84f8b425fd13efa1cd27840b",
@@ -721,7 +723,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "909cf47a3dd400d440455c678e5f47dbb96ec9b68d64356f9cd0119402232444",
+   "sha256": "a03b0813adc316cebf496cd00c97880d5d0c72ce93a62a798d90fa0075678a47",
    "taille": 30
   },
   "app/waiting.ejs": {
