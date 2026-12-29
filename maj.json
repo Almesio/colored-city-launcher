@@ -1,7 +1,8 @@
 {
- "numero": 123,
+ "numero": 124,
  "socle": 1,
  "notes": [
+  "Menu : plus de traînées ni de lueur blanche après avoir réduit la fenêtre",
   "Essential : invite tes amis dans ton monde, bouton « Inviter des amis » dans le menu Échap",
   "Lettres : nouvelle interface, une feuille pour le royaume et une pour la cité",
   "Lettres : on écrit au prénom et au nom du personnage, plus au pseudo",
@@ -568,9 +569,9 @@
    "sha256": "b5cc8f381d05c63a196c1b40522b8eaca6f2fc5d84f8b425fd13efa1cd27840b",
    "taille": 12271229
   },
-  "app/assets/mods/coloredcity-1.11.0.jar": {
-   "sha256": "58de50ef2615b18e10085d2de23e3d4745e9ce65eda52afd279202c937d09493",
-   "taille": 6485551
+  "app/assets/mods/coloredcity-1.11.1.jar": {
+   "sha256": "7f60766aee1adbc2bf6b947d8b7b8f2ba72d8a52efa2534e118d75c7b0bf1866",
+   "taille": 6485691
   },
   "app/assets/mods/cosmtericx-1.0.0.jar": {
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
@@ -721,7 +722,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "9c4901e576760382dd95b8af9cd5fa0e2cda8b183d70450ca7269696e7f72604",
+   "sha256": "55749fa447355972851905899b1e0acc2bd6d992df7e05834fe599b35e4fa40f",
    "taille": 30
   },
   "app/waiting.ejs": {
