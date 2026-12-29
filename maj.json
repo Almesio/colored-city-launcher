@@ -1,8 +1,8 @@
 {
- "numero": 85,
+ "numero": 86,
  "socle": 1,
  "notes": [
-  "Menu du jeu : enseigne médiévale à gauche, orientale à droite",
+  "Menu du jeu : un vrai fondu entre le côté médiéval et le côté oriental",
   "Créatif : un rayon Animaux, et les objets 3D rangés par parties",
   "S'asseoir : le message est en français"
  ],
@@ -563,9 +563,9 @@
    "sha256": "b5cc8f381d05c63a196c1b40522b8eaca6f2fc5d84f8b425fd13efa1cd27840b",
    "taille": 12271229
   },
-  "app/assets/mods/coloredcity-1.10.0.jar": {
-   "sha256": "fdb63ffd4fa03570672c5e2aa5b65c7ac08a649ad18af1287d6b97df31ecee66",
-   "taille": 6325448
+  "app/assets/mods/coloredcity-1.10.1.jar": {
+   "sha256": "7dd0aebfe8ecb3e5563676c1003d3339e0180a44d3eeaba5787cf18e7f913cde",
+   "taille": 6339079
   },
   "app/assets/mods/cosmtericx-1.0.0.jar": {
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
@@ -696,7 +696,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "f155b31a994dcb44bb802e14f3ed3bddcf7c5b13e9e5590c0e08f94fb93248ee",
+   "sha256": "3986956b852bea1f68f0ef4802fdb2d897eb61b1852d654670752295d5485ede",
    "taille": 29
   },
   "app/waiting.ejs": {
