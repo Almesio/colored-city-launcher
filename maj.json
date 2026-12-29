@@ -1,13 +1,11 @@
 {
- "numero": 90,
+ "numero": 91,
  "socle": 1,
  "notes": [
-  "Nouvel animal : la baleine, au large, qui souffle, chante et bondit",
-  "Un nouveau Noisetin : Châtaigne, le bourru moustachu",
-  "Harpe enchantée : cordes de lumière, cristal et runes",
-  "Panier à baies redessiné, plus simple",
-  "Créatif : on peut de nouveau prendre les objets 3D",
-  "Menu du jeu : un vrai fondu entre le côté médiéval et le côté oriental"
+  "Menu des gestes et des danses : touche U",
+  "À deux : se serrer la main, se checker, tope là, câlin, valse...",
+  "Saluts, émotions et postures : s'asseoir, prier, monter la garde...",
+  "Six danses, avec leur musique (à couper dans le menu si besoin)"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -598,6 +596,10 @@
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
    "taille": 577935
   },
+  "app/assets/mods/gestes-1.0.0.jar": {
+   "sha256": "43614cd3cb01393e62e7f2f2172bef7f1e4d38022935eaf7816c28dfcfb3d212",
+   "taille": 801137
+  },
   "app/assets/mods/glas-1.0.0.jar": {
    "sha256": "db8e3ff0ec9ef9318b892ccc4e78c0cd78fcdd23d9ab90af16d47600bfb2be7a",
    "taille": 18073599
@@ -703,7 +705,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "25fea721d8deb381ab3229d677b62f2116c40527fc8f73c86786e2a2cea3b318",
+   "sha256": "9baac0036dd33e16c8b78118fdbd3d860ace4d7b267ad9a80aa6664885580af2",
    "taille": 29
   },
   "app/waiting.ejs": {
