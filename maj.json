@@ -1,10 +1,11 @@
 {
- "numero": 98,
+ "numero": 99,
  "socle": 1,
  "notes": [
-  "Lettre de l'école de magie : un sceau à briser et un rouleau enchanté",
-  "Accepter la fait s'envoler, refuser la fait brûler",
-  "Hibou messager : la lettre au bec dans son style"
+  "Roue d'interaction, touche X : inventaire, animations, tenue, carte",
+  "La roue change selon ton rôle : garde, médecin, entreprise",
+  "Menu du jeu : une baleine dans la baie",
+  "Porte de la salle d'armes : il faut vraiment la clé"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -563,17 +564,17 @@
    "sha256": "b5cc8f381d05c63a196c1b40522b8eaca6f2fc5d84f8b425fd13efa1cd27840b",
    "taille": 12271229
   },
-  "app/assets/mods/coloredcity-1.10.1.jar": {
-   "sha256": "7dd0aebfe8ecb3e5563676c1003d3339e0180a44d3eeaba5787cf18e7f913cde",
-   "taille": 6339079
+  "app/assets/mods/coloredcity-1.11.0.jar": {
+   "sha256": "58de50ef2615b18e10085d2de23e3d4745e9ce65eda52afd279202c937d09493",
+   "taille": 6485551
   },
   "app/assets/mods/cosmtericx-1.0.0.jar": {
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
    "taille": 46682
   },
-  "app/assets/mods/cour-1.8.0.jar": {
-   "sha256": "14bbb19d13d71faa155f2c54d12a59e1f738c0fe94c529aa340d99f90d2c70ef",
-   "taille": 5126406
+  "app/assets/mods/cour-1.8.1.jar": {
+   "sha256": "04369c88abebf8096ce3e2a6cddbcd1761212d090e12c4212a663318400f50ee",
+   "taille": 5129048
   },
   "app/assets/mods/depecage-1.2.0.jar": {
    "sha256": "87c00cc488384c3a33462017cbf18bb9c5dceffa730210e37384544b2403d0e9",
@@ -638,6 +639,10 @@
   "app/assets/mods/registre-1.7.0.jar": {
    "sha256": "0361fdb6d25b17410b18a1488563b82c03bbe1c4551d7d03db86e36492e3ab77",
    "taille": 1275374
+  },
+  "app/assets/mods/roue-1.0.0.jar": {
+   "sha256": "415fb9683ebe150a306db9835c957f1a2e433d0e069d02e98d91ad694d50c6f6",
+   "taille": 91870
   },
   "app/assets/mods/royaume-1.10.1.jar": {
    "sha256": "63476f1c75cd526dce786f8dbfb71eb480a8825ab6afa8794e5d1b8d6c824017",
@@ -708,7 +713,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "0aaa223dcb353b44d9c53b9fea983af19d84f7885797cf4eedc4eba190ae88ee",
+   "sha256": "404e3c17094685cb6853836db280fb09cd3f681129d3c1352132636fe0b72d43",
    "taille": 29
   },
   "app/waiting.ejs": {
