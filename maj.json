@@ -1,7 +1,9 @@
 {
- "numero": 91,
+ "numero": 92,
  "socle": 1,
  "notes": [
+  "Les failles du ciel empirent à chaque secousse",
+  "Arc final : le ciel peut aspirer tous les joueurs",
   "Menu des gestes et des danses : touche U",
   "À deux : se serrer la main, se checker, tope là, câlin, valse...",
   "Saluts, émotions et postures : s'asseoir, prier, monter la garde...",
@@ -548,9 +550,9 @@
    "sha256": "dfb8fbe60ef2abec32565e9e80c49fcdab7d5a98d2fe0b263c916cec2ada79ad",
    "taille": 3412
   },
-  "app/assets/mods/ambiance-1.8.1.jar": {
-   "sha256": "97b352739407f3ab47cb0a558a2e0c983a1c1eb81a5fbe59ad255c6d7584536c",
-   "taille": 5786647
+  "app/assets/mods/ambiance-1.9.0.jar": {
+   "sha256": "c93b94a9e209b8b683e5d21fa97781d87b147f6c20ef0757f6958ee2de906110",
+   "taille": 6880405
   },
   "app/assets/mods/annonces-1.0.0.jar": {
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
@@ -616,9 +618,9 @@
    "sha256": "d4922663fb08f5067140f110ac90b252ce9fec4c1b375127368ef9a67be08d78",
    "taille": 471307
   },
-  "app/assets/mods/maitre-1.8.0.jar": {
-   "sha256": "a7a2ce25aa5f41fa9ac1275dd2088efa7ce4c9f9aa231e9fd711c369570f5650",
-   "taille": 71555
+  "app/assets/mods/maitre-1.9.0.jar": {
+   "sha256": "d94e76eee46db58ded742b115cbd2e2b6fcf6254b6b684d93de0f4f1cdaa5591",
+   "taille": 73004
   },
   "app/assets/mods/medecine-1.0.1.jar": {
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
@@ -705,7 +707,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "9baac0036dd33e16c8b78118fdbd3d860ace4d7b267ad9a80aa6664885580af2",
+   "sha256": "2a6fe95e1808e460c5cf8d8abda32241d8a814a022bbe184afa9faa48ae40905",
    "taille": 29
   },
   "app/waiting.ejs": {
