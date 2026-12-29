@@ -1,14 +1,10 @@
 {
- "numero": 95,
+ "numero": 96,
  "socle": 1,
  "notes": [
-  "Aspiration : la tête ne reste plus penchée après la panique",
-  "Gestes et danses (touche U) : les musiques sont retirées",
-  "Huppe messagère : écris une lettre, cachette-la, elle l'apporte",
-  "Nouvel animal : le hibou, qui dort le jour et veille la nuit",
-  "Une coquille de noix à voile, pour les Noisetins",
-  "Huit nouveaux gestes de Noisetin : salto, bouder, se cacher...",
-  "Panier : un menu pour choisir où vont les baies"
+  "École de magie : un hibou ou une huppe vous apporte une lettre",
+  "Accepter, refuser ou répondre plus tard, sous 2 jours",
+  "Menu du maître du jeu : un onglet École pour inviter les joueurs"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -583,6 +579,10 @@
    "sha256": "87c00cc488384c3a33462017cbf18bb9c5dceffa730210e37384544b2403d0e9",
    "taille": 67206
   },
+  "app/assets/mods/ecole-1.0.0.jar": {
+   "sha256": "f5baa411ea8a1de4a0629f58f30a2f96a3ab9e4e7bcb36a4fbb2e1acb670262c",
+   "taille": 190765
+  },
   "app/assets/mods/entreprise-1.3.0.jar": {
    "sha256": "b8ebbe478048ad149c5c10f0992e10080181294ebba369f360afa008d249bea0",
    "taille": 1386932
@@ -619,9 +619,9 @@
    "sha256": "d4922663fb08f5067140f110ac90b252ce9fec4c1b375127368ef9a67be08d78",
    "taille": 471307
   },
-  "app/assets/mods/maitre-1.9.0.jar": {
-   "sha256": "d94e76eee46db58ded742b115cbd2e2b6fcf6254b6b684d93de0f4f1cdaa5591",
-   "taille": 73004
+  "app/assets/mods/maitre-1.10.0.jar": {
+   "sha256": "88f5a39617b91d578fedb54190be92e1bb40a6f0474d6d53526a778127ceaddb",
+   "taille": 77688
   },
   "app/assets/mods/medecine-1.0.1.jar": {
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
@@ -708,7 +708,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "31af772deee5a600e70db6e0cd46da66d8e0b8007c421054e268c6eedf0e6126",
+   "sha256": "807c6aa573ca79c1df2c024873a1a6428310579d45af982643f93ccb3eeb9a24",
    "taille": 29
   },
   "app/waiting.ejs": {
