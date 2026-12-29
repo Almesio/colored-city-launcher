@@ -1,13 +1,13 @@
 {
- "numero": 92,
+ "numero": 93,
  "socle": 1,
  "notes": [
-  "Les failles du ciel empirent à chaque secousse",
-  "Arc final : le ciel peut aspirer tous les joueurs",
-  "Menu des gestes et des danses : touche U",
-  "À deux : se serrer la main, se checker, tope là, câlin, valse...",
-  "Saluts, émotions et postures : s'asseoir, prier, monter la garde...",
-  "Six danses, avec leur musique (à couper dans le menu si besoin)"
+  "Huppe messagère : écris une lettre, cachette-la, elle l'apporte",
+  "Nouvel animal : le hibou, qui dort le jour et veille la nuit",
+  "Une coquille de noix à voile, pour les Noisetins",
+  "Huit nouveaux gestes de Noisetin : salto, bouder, se cacher...",
+  "Panier : un menu pour choisir où vont les baies",
+  "La harpe retrouve son style d'avant"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -574,9 +574,9 @@
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
    "taille": 46682
   },
-  "app/assets/mods/cour-1.7.0.jar": {
-   "sha256": "a85d27de9352599d9c50df1bfa03e1eeb47f120d1632ec56cebd48bbcaddef8c",
-   "taille": 4077910
+  "app/assets/mods/cour-1.8.0.jar": {
+   "sha256": "14bbb19d13d71faa155f2c54d12a59e1f738c0fe94c529aa340d99f90d2c70ef",
+   "taille": 5126406
   },
   "app/assets/mods/depecage-1.2.0.jar": {
    "sha256": "87c00cc488384c3a33462017cbf18bb9c5dceffa730210e37384544b2403d0e9",
@@ -590,9 +590,9 @@
    "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
    "taille": 6460053
   },
-  "app/assets/mods/faune-1.2.0.jar": {
-   "sha256": "1c37efa60719adade3a46952a8ddf99114610d6171a7cc44bce7831a116e429b",
-   "taille": 602987
+  "app/assets/mods/faune-1.3.0.jar": {
+   "sha256": "5e2ec05c489af7624a18e7b14b8e10134791aa62b96cedc37ff1012c352f26fd",
+   "taille": 809508
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -707,7 +707,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "2a6fe95e1808e460c5cf8d8abda32241d8a814a022bbe184afa9faa48ae40905",
+   "sha256": "dc2b4582080535e31f4e9dad6157c2c696ed6f237ba26c33c9037821a03dc3a9",
    "taille": 29
   },
   "app/waiting.ejs": {
