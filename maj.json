@@ -1,10 +1,12 @@
 {
- "numero": 86,
+ "numero": 87,
  "socle": 1,
  "notes": [
-  "Menu du jeu : un vrai fondu entre le côté médiéval et le côté oriental",
-  "Créatif : un rayon Animaux, et les objets 3D rangés par parties",
-  "S'asseoir : le message est en français"
+  "Herse du souk et mini-ascenseur entièrement refaits",
+  "Porte de la salle d'armes : avec clé, et sas à deux portes",
+  "Harpe à jouer, et panier à baies",
+  "Noisetin : un nouveau style, champignon",
+  "Clés et trousseau : on voit la main, et tout est en français"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -571,9 +573,9 @@
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
    "taille": 46682
   },
-  "app/assets/mods/cour-1.5.0.jar": {
-   "sha256": "cb5a35b169f4dd074f6dc4a486fb515ded34697f9b3fbb79c4c7369168abcce7",
-   "taille": 733937
+  "app/assets/mods/cour-1.6.0.jar": {
+   "sha256": "8df13d1cd0ec0f159113ed97ab51feb7952c7338019760c8cb76c9e7eb7d1458",
+   "taille": 3711622
   },
   "app/assets/mods/depecage-1.2.0.jar": {
    "sha256": "87c00cc488384c3a33462017cbf18bb9c5dceffa730210e37384544b2403d0e9",
@@ -639,9 +641,9 @@
    "sha256": "c7b1c0485ea4067d55c7001ad729a0570d627dac303aab770b0e03ebff8f2d88",
    "taille": 2438059
   },
-  "app/assets/mods/souk-1.1.0.jar": {
-   "sha256": "9af50dea2cdd7d70248e5a729aa55e14559872a2202e432215aa4d7633dcdbb1",
-   "taille": 4326789
+  "app/assets/mods/souk-1.2.0.jar": {
+   "sha256": "75768f8a057c8c880c4f3a894a9fcf9e5f5eaf695a32e82894e04fcd79204082",
+   "taille": 4951785
   },
   "app/assets/mods/telescope-1.0.1.jar": {
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
@@ -696,7 +698,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "3986956b852bea1f68f0ef4802fdb2d897eb61b1852d654670752295d5485ede",
+   "sha256": "a52350cd88acfad748442556df6b482459bad2fcab832a00de86f5607addd5e9",
    "taille": 29
   },
   "app/waiting.ejs": {
