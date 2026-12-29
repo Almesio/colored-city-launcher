@@ -1,7 +1,8 @@
 {
- "numero": 107,
+ "numero": 108,
  "socle": 1,
  "notes": [
+  "Briques : elles ne viennent plus que du métier de briquetier",
   "Création : chaque monde a ses visages, ses coiffures, ses barbes et ses prénoms",
   "Cité du désert : 10 tenues, turbans, voiles, calottes et henné"
  ],
@@ -558,9 +559,9 @@
    "sha256": "b5e41780acefb943aeb91a339824d19866c0d1b7551f87ee1772db68df66c28d",
    "taille": 1028873
   },
-  "app/assets/mods/briquetier-1.0.0.jar": {
-   "sha256": "0a2ba5dbd68ce4586ef67d026aa84fb4d94626d7641e5cf853983ad27621726d",
-   "taille": 2069003
+  "app/assets/mods/briquetier-1.0.1.jar": {
+   "sha256": "939683ca602ded50175ca26415d70763d5602832e3dd716c670ec36782588f37",
+   "taille": 2071947
   },
   "app/assets/mods/butchery-4.9.1.jar": {
    "sha256": "b5cc8f381d05c63a196c1b40522b8eaca6f2fc5d84f8b425fd13efa1cd27840b",
@@ -719,7 +720,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "5eae04fd2a473f29df5b64de8cb06dd0673a9cc5ef33c41e279cdff41144e838",
+   "sha256": "dcd22dfe791ee194f9e69b4d747561caa6352cbfa77378529f0a9f0de30b8b51",
    "taille": 30
   },
   "app/waiting.ejs": {
