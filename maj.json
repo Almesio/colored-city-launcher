@@ -1,13 +1,11 @@
 {
- "numero": 122,
+ "numero": 123,
  "socle": 1,
  "notes": [
-  "Sable et argile creusés : un fond lisse, un bord bien net et une terre plus foncée",
-  "Briquetier : il faut une hotte pour récolter le sable et l'argile",
-  "Hotte : elle porte aussi le sable, et on voit ce qu'il y a dedans une fois posée",
-  "Courrier : appelle ton oiseau avec le menu X, le hibou au royaume, la huppe au désert",
-  "Lettres : écris le pseudo et ton message, sans papier",
-  "Joueur absent : sa lettre lui est apportée quand il revient"
+  "Essential : invite tes amis dans ton monde, bouton « Inviter des amis » dans le menu Échap",
+  "Lettres : nouvelle interface, une feuille pour le royaume et une pour la cité",
+  "Lettres : on écrit au prénom et au nom du personnage, plus au pseudo",
+  "La tête ne reste plus penchée après une animation"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -471,8 +469,8 @@
    "taille": 1778
   },
   "app/assets/js/optimisations.js": {
-   "sha256": "1228ab2652b9377ba1db921ea51e4d26586e4dbab31ca9cab11d9f6846ebfb65",
-   "taille": 8266
+   "sha256": "410135611659b0a95ae52cd9dee268cd30ecc24a926fff926a526bac67ad82ff",
+   "taille": 9549
   },
   "app/assets/js/preloader.js": {
    "sha256": "ae9aba3561e4e67d1234f6f5522e449837a277248d610be7ad38059347be6496",
@@ -487,8 +485,8 @@
    "taille": 6377
   },
   "app/assets/js/scripts/home.js": {
-   "sha256": "6308ffb3b0ecb8b94f35518b4b032638ef757216298485596d80ee577fab2323",
-   "taille": 25772
+   "sha256": "567072683c754156256be47b07c092a2a1bf8674743cd53b2f65a8794c8e0dd3",
+   "taille": 25780
   },
   "app/assets/js/scripts/landing.js": {
    "sha256": "414c73bbc33b2be377736a3479d875f92d5e3c756270ebb92efc3e6855f97ee4",
@@ -602,9 +600,9 @@
    "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
    "taille": 6460053
   },
-  "app/assets/mods/faune-1.6.0.jar": {
-   "sha256": "0a983f09eef8cede5f0d78c2449a60f8822ad5b4234d50a08820ff8686452f2b",
-   "taille": 1314541
+  "app/assets/mods/faune-1.7.0.jar": {
+   "sha256": "157e31a6af956a4f5b5144c209dc361733324af639b1bf5500ccdf2f7640f9e9",
+   "taille": 1333501
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -646,17 +644,17 @@
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
    "taille": 2246589
   },
-  "app/assets/mods/registre-1.9.2.jar": {
-   "sha256": "6a85d9acf378d4761ef2669ec401517a78ac63ba9bac46d30e050e85f4ab81c2",
-   "taille": 1550120
+  "app/assets/mods/registre-1.9.3.jar": {
+   "sha256": "4bf40716e4f376a200763692e7624a2d554bae6a5bfb39f68cb6b76e4fd8e483",
+   "taille": 1550207
   },
-  "app/assets/mods/roue-1.3.0.jar": {
-   "sha256": "4e1b7c45c7f83679a153b9490a861f6741f2f7d9a01767b897e5d548580d91e4",
-   "taille": 103700
+  "app/assets/mods/roue-1.4.0.jar": {
+   "sha256": "9708d557a48fe1b8dfaea3169423a8e8736ef6740ee031ae444d10ba603ab08d",
+   "taille": 105088
   },
-  "app/assets/mods/royaume-1.10.1.jar": {
-   "sha256": "63476f1c75cd526dce786f8dbfb71eb480a8825ab6afa8794e5d1b8d6c824017",
-   "taille": 6389555
+  "app/assets/mods/royaume-1.11.0.jar": {
+   "sha256": "777179b09f9f3cf38b772cffc96ea0460d513b4b4c561ea31cc3f01669d20fbe",
+   "taille": 6391023
   },
   "app/assets/mods/rpa-1.6.1.jar": {
    "sha256": "c7b1c0485ea4067d55c7001ad729a0570d627dac303aab770b0e03ebff8f2d88",
@@ -723,7 +721,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "03f4298c23f447a84272c97d056de453ef08d06fdc1eb22f2b64b45d0910ec16",
+   "sha256": "9c4901e576760382dd95b8af9cd5fa0e2cda8b183d70450ca7269696e7f72604",
    "taille": 30
   },
   "app/waiting.ejs": {

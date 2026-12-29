@@ -74,6 +74,24 @@ exports.mobilier = options => exports.install({ ...options, ...MOBILIER })
 const AMBIANCE = { titre: 'Ambiance', liste: ['effective'], versions: { effective: '2.4.8' }, attente: 0 }
 exports.ambiance = options => exports.install({ ...options, ...AMBIANCE })
 
+/** Essential : ouvrir son monde à ses amis, sans serveur. À part, pour qu'un souci n'enlève rien d'autre. */
+const AMIS = { titre: 'Jouer entre amis', liste: ['essential'], attente: 0 }
+exports.amis = async options => {
+    const ajoutes = await exports.install({ ...options, ...AMIS })
+    if (fs.readdirSync(path.join(options.instance, 'mods')).some(f => /^essential[-_ ].*\.jar$/i.test(f))) reglerEssential(options.instance)
+    return ajoutes
+}
+
+/** Ses touches C, I, G et R sont déjà celles du zoom, des gestes, de l'itinéraire… ; ses boutons tomberaient sur l'enseigne du menu. Écrit une seule fois : le joueur peut tout changer ensuite. */
+function reglerEssential(instance) {
+    const file = path.join(instance, 'options.txt')
+    const text = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : 'version:3955\n'
+    const libres = ['ZOOM', 'SCREENSHOT_MANAGER', 'MENU_ACCESS', 'EMOTE_WHEEL'].map(n => `key_keybind.name.${n}:`).filter(k => !text.includes(k))
+    if (libres.length) fs.writeFileSync(file, text.replace(/\r?\n?$/, '\n') + libres.map(k => `${k}key.keyboard.unknown\n`).join(''))
+    const config = path.join(instance, 'essential', 'config.toml')
+    if (!fs.existsSync(config)) write(config, '[general.experience]\nessential_menu_layout = 2\n')
+}
+
 exports.install = async function ({ instance, stateFile, mc, say = () => {}, net = web, pause = 2500, titre = 'Optimisation du jeu', liste: MODS = OPTIMISATIONS, versions: voulues = {}, attente = SEMAINE }) {
     let state = {}
     try { state = JSON.parse(fs.readFileSync(stateFile, 'utf8')) } catch { /* première fois */ }
