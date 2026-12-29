@@ -1,13 +1,13 @@
 {
- "numero": 93,
+ "numero": 94,
  "socle": 1,
  "notes": [
+  "Gestes et danses (touche U) : les musiques sont retirées",
   "Huppe messagère : écris une lettre, cachette-la, elle l'apporte",
   "Nouvel animal : le hibou, qui dort le jour et veille la nuit",
   "Une coquille de noix à voile, pour les Noisetins",
   "Huit nouveaux gestes de Noisetin : salto, bouder, se cacher...",
-  "Panier : un menu pour choisir où vont les baies",
-  "La harpe retrouve son style d'avant"
+  "Panier : un menu pour choisir où vont les baies"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -598,9 +598,9 @@
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
    "taille": 577935
   },
-  "app/assets/mods/gestes-1.0.0.jar": {
-   "sha256": "43614cd3cb01393e62e7f2f2172bef7f1e4d38022935eaf7816c28dfcfb3d212",
-   "taille": 801137
+  "app/assets/mods/gestes-1.0.1.jar": {
+   "sha256": "8ba4b98a29ee55c18840b12daa93240adaabaad25896cfa6722c3bb6612c3eb3",
+   "taille": 87340
   },
   "app/assets/mods/glas-1.0.0.jar": {
    "sha256": "db8e3ff0ec9ef9318b892ccc4e78c0cd78fcdd23d9ab90af16d47600bfb2be7a",
@@ -707,7 +707,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "dc2b4582080535e31f4e9dad6157c2c696ed6f237ba26c33c9037821a03dc3a9",
+   "sha256": "a9dbfa070f73265fa35f69ab539fce79faf5193f84ec9582075cc841c2d2051f",
    "taille": 29
   },
   "app/waiting.ejs": {
