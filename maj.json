@@ -1,8 +1,8 @@
 {
- "numero": 121,
+ "numero": 122,
  "socle": 1,
  "notes": [
-  "Sable et argile creusés : des creux lisses, aux bords arrondis",
+  "Sable et argile creusés : un fond lisse, un bord bien net et une terre plus foncée",
   "Briquetier : il faut une hotte pour récolter le sable et l'argile",
   "Hotte : elle porte aussi le sable, et on voit ce qu'il y a dedans une fois posée",
   "Courrier : appelle ton oiseau avec le menu X, le hibou au royaume, la huppe au désert",
@@ -562,9 +562,9 @@
    "sha256": "a813d593458fcb8dcd0f1df085993be84d6a49a08311b79e801e19d7eb20ef2f",
    "taille": 1028871
   },
-  "app/assets/mods/briquetier-1.2.2.jar": {
-   "sha256": "792bbc21bb0f30cd205eaa2a82853a5858436a39daef61c96834d046b48af891",
-   "taille": 2093567
+  "app/assets/mods/briquetier-1.2.3.jar": {
+   "sha256": "c1f96c7a0f9ebc4a641c79300e21108eadc8fc3970e63ae9aebf2ae53419cc26",
+   "taille": 2093634
   },
   "app/assets/mods/butchery-4.9.1.jar": {
    "sha256": "b5cc8f381d05c63a196c1b40522b8eaca6f2fc5d84f8b425fd13efa1cd27840b",
@@ -723,7 +723,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "29b1269c1776ae68396916e05956fa901a242d0f4517f1ff3fbcb91277ab0438",
+   "sha256": "03f4298c23f447a84272c97d056de453ef08d06fdc1eb22f2b64b45d0910ec16",
    "taille": 30
   },
   "app/waiting.ejs": {
