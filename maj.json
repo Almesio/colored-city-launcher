@@ -1,7 +1,8 @@
 {
- "numero": 79,
+ "numero": 80,
  "socle": 1,
  "notes": [
+  "Gibier : porter la bête sur les épaules ou à la main, la donner ou l'accrocher",
   "Les longues listes de nouveautés défilent, le bouton reste visible",
   "Clés de prison et trousseau",
   "Gibier à dépecer ou à emporter au boucher"
@@ -575,9 +576,9 @@
    "sha256": "6db91298bd5caf5d9e7164b82af02b4793dedbe4791262d0ad7b0118942b2fc6",
    "taille": 487022
   },
-  "app/assets/mods/depecage-1.1.0.jar": {
-   "sha256": "e8f81c2dd790697d600aa027e077a9671747a20b1a43230fd13957590534f30e",
-   "taille": 58954
+  "app/assets/mods/depecage-1.2.0.jar": {
+   "sha256": "87c00cc488384c3a33462017cbf18bb9c5dceffa730210e37384544b2403d0e9",
+   "taille": 67206
   },
   "app/assets/mods/entreprise-1.3.0.jar": {
    "sha256": "b8ebbe478048ad149c5c10f0992e10080181294ebba369f360afa008d249bea0",
@@ -692,7 +693,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "079a8dcd434c9b76e31e7ac01b82f579c6f33df46055e0a96b62810359f4a3a9",
+   "sha256": "e1d77f88f88059813aafe4258a0af0f8b6c32aee2a5af476ba5e037faf8a2d54",
    "taille": 29
   },
   "app/waiting.ejs": {
