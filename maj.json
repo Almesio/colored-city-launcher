@@ -1,12 +1,10 @@
 {
- "numero": 87,
+ "numero": 88,
  "socle": 1,
  "notes": [
-  "Herse du souk et mini-ascenseur entièrement refaits",
-  "Porte de la salle d'armes : avec clé, et sas à deux portes",
-  "Harpe à jouer, et panier à baies",
-  "Noisetin : un nouveau style, champignon",
-  "Clés et trousseau : on voit la main, et tout est en français"
+  "Magie : choisissez votre spécialité avec la touche K",
+  "Première voie ouverte : le Feu et ses quatre attaques",
+  "Givre, Foudre et Néant arrivent bientôt"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -645,6 +643,10 @@
    "sha256": "75768f8a057c8c880c4f3a894a9fcf9e5f5eaf695a32e82894e04fcd79204082",
    "taille": 4951785
   },
+  "app/assets/mods/specialites-1.0.0.jar": {
+   "sha256": "2db79eb1391531954a35dd691bd94739d3c8c8087e167e8a482e928297056ae0",
+   "taille": 590621
+  },
   "app/assets/mods/telescope-1.0.1.jar": {
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
    "taille": 749582
@@ -698,7 +700,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "a52350cd88acfad748442556df6b482459bad2fcab832a00de86f5607addd5e9",
+   "sha256": "ccb9d7a18530c8140dc98614f555d8e04af57d1388e9f1524854836f882865f0",
    "taille": 29
   },
   "app/waiting.ejs": {
