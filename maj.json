@@ -1,10 +1,11 @@
 {
- "numero": 108,
+ "numero": 109,
  "socle": 1,
  "notes": [
-  "Briques : elles ne viennent plus que du métier de briquetier",
-  "Création : chaque monde a ses visages, ses coiffures, ses barbes et ses prénoms",
-  "Cité du désert : 10 tenues, turbans, voiles, calottes et henné"
+  "Menu X, « Mes factures » : retrouve tout ce que tu n'as pas encore payé",
+  "Danser ou faire un geste en marchant ; on l'arrête avec le menu X",
+  "Clochette du château : un visiteur sonne, la garde et le roi sont prévenus",
+  "Banque : l'alerte de braquage s'arrête au bout de 15 secondes"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -555,9 +556,9 @@
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
    "taille": 113445
   },
-  "app/assets/mods/banque-2.5.0.jar": {
-   "sha256": "b5e41780acefb943aeb91a339824d19866c0d1b7551f87ee1772db68df66c28d",
-   "taille": 1028873
+  "app/assets/mods/banque-2.5.1.jar": {
+   "sha256": "a813d593458fcb8dcd0f1df085993be84d6a49a08311b79e801e19d7eb20ef2f",
+   "taille": 1028871
   },
   "app/assets/mods/briquetier-1.0.1.jar": {
    "sha256": "939683ca602ded50175ca26415d70763d5602832e3dd716c670ec36782588f37",
@@ -587,9 +588,9 @@
    "sha256": "0268efe3d9b826a1b46ae734d0d3cabb79c5285337c53b81b7a660f7ab3a4ed8",
    "taille": 228300
   },
-  "app/assets/mods/entreprise-1.3.0.jar": {
-   "sha256": "b8ebbe478048ad149c5c10f0992e10080181294ebba369f360afa008d249bea0",
-   "taille": 1386932
+  "app/assets/mods/entreprise-1.4.0.jar": {
+   "sha256": "dae376435022d188aa3ce8cf62908efca23a9fbf8beed77ffee1f6a1639c42e5",
+   "taille": 1394932
   },
   "app/assets/mods/essai-1.0.0.jar": {
    "sha256": "6bc5916b787b3de7baf70305aca7c10d1b8d2ce97bab3b06507368fd4e3566b8",
@@ -607,9 +608,9 @@
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
    "taille": 577935
   },
-  "app/assets/mods/gestes-1.0.1.jar": {
-   "sha256": "8ba4b98a29ee55c18840b12daa93240adaabaad25896cfa6722c3bb6612c3eb3",
-   "taille": 87340
+  "app/assets/mods/gestes-1.1.0.jar": {
+   "sha256": "6b6e9c0dad1c3478676e2bb35371db8ed5924d1d34933b887e4cc4f3255857b1",
+   "taille": 89306
   },
   "app/assets/mods/glas-1.0.0.jar": {
    "sha256": "db8e3ff0ec9ef9318b892ccc4e78c0cd78fcdd23d9ab90af16d47600bfb2be7a",
@@ -627,29 +628,29 @@
    "sha256": "d4922663fb08f5067140f110ac90b252ce9fec4c1b375127368ef9a67be08d78",
    "taille": 471307
   },
-  "app/assets/mods/maitre-1.10.0.jar": {
-   "sha256": "88f5a39617b91d578fedb54190be92e1bb40a6f0474d6d53526a778127ceaddb",
-   "taille": 77688
+  "app/assets/mods/maitre-1.11.0.jar": {
+   "sha256": "30a321ed9823e24934ace97562bee8f054de77fed86496dd2ae6e153ba5a0ca8",
+   "taille": 77392
   },
   "app/assets/mods/medecine-1.0.1.jar": {
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
    "taille": 108378
   },
-  "app/assets/mods/objets-1.11.0.jar": {
-   "sha256": "455a62e64635cb07dcc29bbb1392d997f355578e7549871dfe97116cdc1e4663",
-   "taille": 9880305
+  "app/assets/mods/objets-1.12.0.jar": {
+   "sha256": "a2fb6f7335587400a187a052fdba4179a9168d84f9ab0a076522c341f41360a8",
+   "taille": 9912399
   },
   "app/assets/mods/paysage-1.0.0.jar": {
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
    "taille": 2246589
   },
-  "app/assets/mods/registre-1.9.0.jar": {
-   "sha256": "c2882009ad499cad009e2964ce34bdcf92f32951a0713b8955d1b5646cb6b274",
-   "taille": 1544797
+  "app/assets/mods/registre-1.9.1.jar": {
+   "sha256": "21ed3f2c68df99013712f918c15569dbd8ec4837f8da55b6aa28a1a28667343a",
+   "taille": 1544830
   },
-  "app/assets/mods/roue-1.1.0.jar": {
-   "sha256": "7104fa6ae6d8177d69b2adfccb45f4925dc4e1212122456d55d63cb22813628a",
-   "taille": 99689
+  "app/assets/mods/roue-1.2.0.jar": {
+   "sha256": "86931e7fe2c713f2fea484dc7134f6659ba95e5394d75c55125ade827f041216",
+   "taille": 101885
   },
   "app/assets/mods/royaume-1.10.1.jar": {
    "sha256": "63476f1c75cd526dce786f8dbfb71eb480a8825ab6afa8794e5d1b8d6c824017",
@@ -720,7 +721,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "dcd22dfe791ee194f9e69b4d747561caa6352cbfa77378529f0a9f0de30b8b51",
+   "sha256": "f757389c6cb920304382e60f000fbd1230d090bbd7a5f9f3068a451501ffc119",
    "taille": 30
   },
   "app/waiting.ejs": {
