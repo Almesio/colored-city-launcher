@@ -1,7 +1,8 @@
 {
- "numero": 94,
+ "numero": 95,
  "socle": 1,
  "notes": [
+  "Aspiration : la tête ne reste plus penchée après la panique",
   "Gestes et danses (touche U) : les musiques sont retirées",
   "Huppe messagère : écris une lettre, cachette-la, elle l'apporte",
   "Nouvel animal : le hibou, qui dort le jour et veille la nuit",
@@ -550,9 +551,9 @@
    "sha256": "dfb8fbe60ef2abec32565e9e80c49fcdab7d5a98d2fe0b263c916cec2ada79ad",
    "taille": 3412
   },
-  "app/assets/mods/ambiance-1.9.0.jar": {
-   "sha256": "c93b94a9e209b8b683e5d21fa97781d87b147f6c20ef0757f6958ee2de906110",
-   "taille": 6880405
+  "app/assets/mods/ambiance-1.9.1.jar": {
+   "sha256": "4a8ba0b6b5dcdb3c6d1500ced5609d24804ee77427ed8a8f420d66fd1367d166",
+   "taille": 6880756
   },
   "app/assets/mods/annonces-1.0.0.jar": {
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
@@ -707,7 +708,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "a9dbfa070f73265fa35f69ab539fce79faf5193f84ec9582075cc841c2d2051f",
+   "sha256": "31af772deee5a600e70db6e0cd46da66d8e0b8007c421054e268c6eedf0e6126",
    "taille": 29
   },
   "app/waiting.ejs": {
