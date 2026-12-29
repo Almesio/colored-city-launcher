@@ -1,9 +1,9 @@
 {
- "numero": 106,
+ "numero": 107,
  "socle": 1,
  "notes": [
-  "Roue X des Noisetins : leurs gestes à eux, et grimper sur la tête d'un joueur",
-  "Porte de la salle d'armes : elle ne se referme plus sans la clé"
+  "Création : chaque monde a ses visages, ses coiffures, ses barbes et ses prénoms",
+  "Cité du désert : 10 tenues, turbans, voiles, calottes et henné"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -634,17 +634,17 @@
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
    "taille": 108378
   },
-  "app/assets/mods/objets-1.10.1.jar": {
-   "sha256": "7994126d32efe6c976b69a0f546ceeb46ee858d253328c0e8ff508b008a8673c",
-   "taille": 9825774
+  "app/assets/mods/objets-1.11.0.jar": {
+   "sha256": "455a62e64635cb07dcc29bbb1392d997f355578e7549871dfe97116cdc1e4663",
+   "taille": 9880305
   },
   "app/assets/mods/paysage-1.0.0.jar": {
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
    "taille": 2246589
   },
-  "app/assets/mods/registre-1.8.0.jar": {
-   "sha256": "c42a8a01233e394e41a090d625e1a62e355a2ead665a72d365ce74cdfd9dbacb",
-   "taille": 1539698
+  "app/assets/mods/registre-1.9.0.jar": {
+   "sha256": "c2882009ad499cad009e2964ce34bdcf92f32951a0713b8955d1b5646cb6b274",
+   "taille": 1544797
   },
   "app/assets/mods/roue-1.1.0.jar": {
    "sha256": "7104fa6ae6d8177d69b2adfccb45f4925dc4e1212122456d55d63cb22813628a",
@@ -719,7 +719,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "e3584b52a7bc96dfbc8d381694f8b4f50529678f614cfaac881683181ead44d1",
+   "sha256": "5eae04fd2a473f29df5b64de8cb06dd0673a9cc5ef33c41e279cdff41144e838",
    "taille": 30
   },
   "app/waiting.ejs": {
