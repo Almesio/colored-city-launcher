@@ -1,10 +1,10 @@
 {
- "numero": 117,
+ "numero": 118,
  "socle": 1,
  "notes": [
+  "Pelle médiévale : fer, bois et cuir, dans le style du luth",
   "Briquetier : il faut une hotte pour récolter le sable et l'argile",
   "Hotte : elle porte aussi le sable, et on voit ce qu'il y a dedans une fois posée",
-  "Pelle refaite : une vraie pelle médiévale, toute simple",
   "Zones vivantes : papillons et petits oiseaux qui animent un lieu",
   "Filet à papillons : attrape-les, ou crée une zone",
   "Arrivées et départs : une carte avec le visage du joueur, à la place de la ligne jaune",
@@ -603,9 +603,9 @@
    "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
    "taille": 6460053
   },
-  "app/assets/mods/faune-1.5.1.jar": {
-   "sha256": "169ca71876c93cffa7657672599c5a68ba5e9295cfa6d272320b41b163864a7f",
-   "taille": 1257136
+  "app/assets/mods/faune-1.5.2.jar": {
+   "sha256": "9b45d12d15b6db62f2ae29573605e1f90fd41c7c812471c067c7d6698bf1b99d",
+   "taille": 1288572
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -724,7 +724,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "442eed8853cb906c75ff4c94d7ccd9a67e4f32fb6dc83829c2b0c442bf3f6ebe",
+   "sha256": "7d2da43c7b0c97725db20d1cac58174137bbcf7a440a46f41eddb57c8199691f",
    "taille": 30
   },
   "app/waiting.ejs": {
