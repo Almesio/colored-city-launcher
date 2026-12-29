@@ -1,10 +1,9 @@
 {
- "numero": 88,
+ "numero": 89,
  "socle": 1,
  "notes": [
-  "Magie : choisissez votre spécialité avec la touche K",
-  "Première voie ouverte : le Feu et ses quatre attaques",
-  "Givre, Foudre et Néant arrivent bientôt"
+  "Créatif : on peut de nouveau prendre les objets 3D",
+  "Menu du jeu : un vrai fondu entre le côté médiéval et le côté oriental"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -631,9 +630,9 @@
    "sha256": "0361fdb6d25b17410b18a1488563b82c03bbe1c4551d7d03db86e36492e3ab77",
    "taille": 1275374
   },
-  "app/assets/mods/royaume-1.10.0.jar": {
-   "sha256": "548731f74c0121ea62a4baa57e7900c8dc683b22f9a4602a6b420c657418a22f",
-   "taille": 6389441
+  "app/assets/mods/royaume-1.10.1.jar": {
+   "sha256": "63476f1c75cd526dce786f8dbfb71eb480a8825ab6afa8794e5d1b8d6c824017",
+   "taille": 6389555
   },
   "app/assets/mods/rpa-1.6.1.jar": {
    "sha256": "c7b1c0485ea4067d55c7001ad729a0570d627dac303aab770b0e03ebff8f2d88",
@@ -700,7 +699,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "ccb9d7a18530c8140dc98614f555d8e04af57d1388e9f1524854836f882865f0",
+   "sha256": "eac219d27d3345151979bb97d79e8549f15284901a042a720aaae3ce77acf3e6",
    "taille": 29
   },
   "app/waiting.ejs": {
