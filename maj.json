@@ -1,7 +1,11 @@
 {
- "numero": 89,
+ "numero": 90,
  "socle": 1,
  "notes": [
+  "Nouvel animal : la baleine, au large, qui souffle, chante et bondit",
+  "Un nouveau Noisetin : Châtaigne, le bourru moustachu",
+  "Harpe enchantée : cordes de lumière, cristal et runes",
+  "Panier à baies redessiné, plus simple",
   "Créatif : on peut de nouveau prendre les objets 3D",
   "Menu du jeu : un vrai fondu entre le côté médiéval et le côté oriental"
  ],
@@ -570,9 +574,9 @@
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
    "taille": 46682
   },
-  "app/assets/mods/cour-1.6.0.jar": {
-   "sha256": "8df13d1cd0ec0f159113ed97ab51feb7952c7338019760c8cb76c9e7eb7d1458",
-   "taille": 3711622
+  "app/assets/mods/cour-1.7.0.jar": {
+   "sha256": "a85d27de9352599d9c50df1bfa03e1eeb47f120d1632ec56cebd48bbcaddef8c",
+   "taille": 4077910
   },
   "app/assets/mods/depecage-1.2.0.jar": {
    "sha256": "87c00cc488384c3a33462017cbf18bb9c5dceffa730210e37384544b2403d0e9",
@@ -586,9 +590,9 @@
    "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
    "taille": 6460053
   },
-  "app/assets/mods/faune-1.1.0.jar": {
-   "sha256": "f4dd7f2b95fc3c459c16b980491b19d844f689925eee720f19c2d6c704603fa7",
-   "taille": 275615
+  "app/assets/mods/faune-1.2.0.jar": {
+   "sha256": "1c37efa60719adade3a46952a8ddf99114610d6171a7cc44bce7831a116e429b",
+   "taille": 602987
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -699,7 +703,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "eac219d27d3345151979bb97d79e8549f15284901a042a720aaae3ce77acf3e6",
+   "sha256": "25fea721d8deb381ab3229d677b62f2116c40527fc8f73c86786e2a2cea3b318",
    "taille": 29
   },
   "app/waiting.ejs": {
