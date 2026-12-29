@@ -1,8 +1,8 @@
 {
- "numero": 128,
+ "numero": 129,
  "socle": 1,
  "notes": [
-  "Sceptre de la Sainte Dinde : clic droit pour bénir les joueurs autour de toi",
+  "Sceptre de la Sainte Dinde plus long : clic droit, et la Dinde apparaît en grand dans son halo",
   "Gestion des mises à jour améliorée"
  ],
  "fichiers": {
@@ -578,9 +578,9 @@
    "sha256": "028f240c5cc9d7867509ecb6ca7d8cd3fede6daaaceaadab38b99cdb4016de86",
    "taille": 5173390
   },
-  "app/assets/mods/culte-1.0.0.jar": {
-   "sha256": "eb422ac944691a62e50fc4c6ef4fa506d890aaa9e49ed890fa520f3ad2b08b35",
-   "taille": 333212
+  "app/assets/mods/culte-1.1.0.jar": {
+   "sha256": "63fdcc609bec65116098608ff3249c09bd9ee8da2eed79042a86f9f48f1993f0",
+   "taille": 717948
   },
   "app/assets/mods/depecage-1.2.0.jar": {
    "sha256": "87c00cc488384c3a33462017cbf18bb9c5dceffa730210e37384544b2403d0e9",
@@ -723,7 +723,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "3df03eebc97a41be3be4b00f829adf942921c3f258db812eee6afa8d954b8111",
+   "sha256": "a1b4cfe53d3da8fc7785ac3bb59edf98de413634f33540c1cd3641939f3465eb",
    "taille": 30
   },
   "app/waiting.ejs": {
