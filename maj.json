@@ -1,13 +1,13 @@
 {
- "numero": 103,
+ "numero": 104,
  "socle": 1,
  "notes": [
+  "Monsieur Baie refait : nouveau chapeau, nouvelle peinture, panier plein de baies",
   "Nouveau : Monsieur Baie, le marchand qui achète tes baies",
   "Harpe refaite dans le style du luth, avec un cristal magique",
   "Aspiration : à l'abri sous un toit, c'est le sol qui s'ouvre et avale le joueur",
   "Création du personnage : enfant, adolescent, adulte ou personne âgée",
-  "Choix du lieu d'arrivée : royaume médiéval ou cité du désert",
-  "Plus de profession à la création"
+  "Choix du lieu d'arrivée : royaume médiéval ou cité du désert"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -574,9 +574,9 @@
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
    "taille": 46682
   },
-  "app/assets/mods/cour-1.9.0.jar": {
-   "sha256": "49603dcf8d9c93dd8bfe2d85315a9d03f24c4575c1f7fe110faf7bf543d930da",
-   "taille": 5194625
+  "app/assets/mods/cour-1.9.1.jar": {
+   "sha256": "90f9b036c48bc926783a7d1034a5e720ccc0e583c80e287a0fac76567edadfdd",
+   "taille": 5182367
   },
   "app/assets/mods/depecage-1.2.0.jar": {
    "sha256": "87c00cc488384c3a33462017cbf18bb9c5dceffa730210e37384544b2403d0e9",
@@ -715,7 +715,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "dcda081b4ae181dcd063b2836b94325e7057db4cf68a2e94d5f1946303471e44",
+   "sha256": "8616798cef129bdadc2707c42f06c5953e651c6d185f37d2997e68322d874c2a",
    "taille": 30
   },
   "app/waiting.ejs": {
