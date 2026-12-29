@@ -1,13 +1,9 @@
 {
- "numero": 113,
+ "numero": 114,
  "socle": 1,
  "notes": [
-  "Briquetier : interfaces dans le style de la création de personnage",
-  "Sable et argile : ils se récoltent à la pelle sans trouer la carte, et reviennent tout seuls",
-  "Clochette du château : un visiteur sonne, la garde et le roi sont prévenus",
-  "Menu X, « Mes factures » : retrouve tout ce que tu n'as pas encore payé",
-  "Danser ou faire un geste en marchant ; on l'arrête avec le menu X",
-  "Banque : l'alerte de braquage s'arrête au bout de 15 secondes"
+  "Arrivées et départs : une carte avec le visage du joueur, à la place de la ligne jaune",
+  "Création : nouvelles images pour le royaume médiéval et la cité du désert"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -646,9 +642,9 @@
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
    "taille": 2246589
   },
-  "app/assets/mods/registre-1.9.1.jar": {
-   "sha256": "21ed3f2c68df99013712f918c15569dbd8ec4837f8da55b6aa28a1a28667343a",
-   "taille": 1544830
+  "app/assets/mods/registre-1.9.2.jar": {
+   "sha256": "6a85d9acf378d4761ef2669ec401517a78ac63ba9bac46d30e050e85f4ab81c2",
+   "taille": 1550120
   },
   "app/assets/mods/roue-1.2.0.jar": {
    "sha256": "86931e7fe2c713f2fea484dc7134f6659ba95e5394d75c55125ade827f041216",
@@ -723,7 +719,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "d8bd9062ad20028807b7614274d4e00befce14b64b9846ec937ba98c80235bd6",
+   "sha256": "bea89e9e62176088f16b9590111c795d078cc342b7c89137aea83e332f9ab020",
    "taille": 30
   },
   "app/waiting.ejs": {
