@@ -1,10 +1,10 @@
 {
- "numero": 115,
+ "numero": 116,
  "socle": 1,
  "notes": [
+  "Pelle refaite : une vraie pelle médiévale, toute simple",
   "Zones vivantes : papillons et petits oiseaux qui animent un lieu",
   "Filet à papillons : attrape-les, ou crée une zone",
-  "Nouvelle pelle en bois sculpté et fer",
   "Arrivées et départs : une carte avec le visage du joueur, à la place de la ligne jaune",
   "Création : nouvelles images pour le royaume médiéval et la cité du désert"
  ],
@@ -601,9 +601,9 @@
    "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
    "taille": 6460053
   },
-  "app/assets/mods/faune-1.5.0.jar": {
-   "sha256": "67a973977326727d33fc2f5a44d6df0627b5e0cccbe677bdcccd4961603bfafd",
-   "taille": 1299069
+  "app/assets/mods/faune-1.5.1.jar": {
+   "sha256": "169ca71876c93cffa7657672599c5a68ba5e9295cfa6d272320b41b163864a7f",
+   "taille": 1257136
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -722,7 +722,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "e750ae953594aa1e53c97ed55fa9b2f89fa4e88fdacdeed64a39c7698df55562",
+   "sha256": "bc60231c8ee1beb3cf247145aaa34690d8d380b718541fb3b5339ca85d0c86ae",
    "taille": 30
   },
   "app/waiting.ejs": {
