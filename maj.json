@@ -1,15 +1,11 @@
 {
- "numero": 83,
+ "numero": 84,
  "socle": 1,
  "notes": [
-  "Magie : bâton d'apprenti, 8 sorts à apprendre en traçant leur glyphe, grimoire et roue des sorts",
-  "Herse du souk : étoiles de cèdre, laiton et zellige, avec sa roue",
-  "Mini-ascenseur : 1 bloc de large, 3 de haut",
-  "Trousseau de clés : son propre écran, clés à nommer, et de nouvelles clés en 3D",
-  "Gibier : porter la bête sur les épaules ou à la main, la donner ou l'accrocher",
-  "Les longues listes de nouveautés défilent, le bouton reste visible",
-  "Clés de prison et trousseau",
-  "Gibier à dépecer ou à emporter au boucher"
+  "Menu du jeu : la cité médiévale face à la cité orientale",
+  "Personnage : homme ou femme, et sa taille",
+  "Personnage : seulement des humains",
+  "Magie : 8 sorts à apprendre en traçant leur glyphe"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -568,9 +564,9 @@
    "sha256": "b5cc8f381d05c63a196c1b40522b8eaca6f2fc5d84f8b425fd13efa1cd27840b",
    "taille": 12271229
   },
-  "app/assets/mods/coloredcity-1.8.0.jar": {
-   "sha256": "2a43b89e150f4475abeac990cd156046818802c0ca3dc5f5c162ffffe738807a",
-   "taille": 6318177
+  "app/assets/mods/coloredcity-1.9.0.jar": {
+   "sha256": "0fc9f8f3e9b79657ca5c83966d141bb330b5f950ef66383f2b6122a6758998d6",
+   "taille": 6399089
   },
   "app/assets/mods/cosmtericx-1.0.0.jar": {
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
@@ -632,9 +628,9 @@
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
    "taille": 2246589
   },
-  "app/assets/mods/registre-1.6.0.jar": {
-   "sha256": "38efc70d7247683e3437e0c6dcbb7a670cc406f47599dbd268b847b959b59da4",
-   "taille": 1270887
+  "app/assets/mods/registre-1.7.0.jar": {
+   "sha256": "0361fdb6d25b17410b18a1488563b82c03bbe1c4551d7d03db86e36492e3ab77",
+   "taille": 1275374
   },
   "app/assets/mods/royaume-1.9.0.jar": {
    "sha256": "dff1e272d9845c53afcebe5dc3af057431b70080ee0493f7c08159d24161cd1b",
@@ -701,7 +697,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "b514909ca224bb0fd002523e0755e230716b64f1fe5a6ef04d74849abc44af38",
+   "sha256": "7a6dbbacedda3c38d3ead74b41a3f2dcc769b03505e8910fa0f7361ff747c3c6",
    "taille": 29
   },
   "app/waiting.ejs": {
