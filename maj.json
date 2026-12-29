@@ -1,7 +1,8 @@
 {
- "numero": 82,
+ "numero": 83,
  "socle": 1,
  "notes": [
+  "Magie : bâton d'apprenti, 8 sorts à apprendre en traçant leur glyphe, grimoire et roue des sorts",
   "Herse du souk : étoiles de cèdre, laiton et zellige, avec sa roue",
   "Mini-ascenseur : 1 bloc de large, 3 de haut",
   "Trousseau de clés : son propre écran, clés à nommer, et de nouvelles clés en 3D",
@@ -611,6 +612,10 @@
    "sha256": "e33f7fd971e84bcb9b6302d0661437ebbf6394ae47c469f6ebb1775a65e01fbd",
    "taille": 239621
   },
+  "app/assets/mods/magie-1.0.0.jar": {
+   "sha256": "d4922663fb08f5067140f110ac90b252ce9fec4c1b375127368ef9a67be08d78",
+   "taille": 471307
+  },
   "app/assets/mods/maitre-1.8.0.jar": {
    "sha256": "a7a2ce25aa5f41fa9ac1275dd2088efa7ce4c9f9aa231e9fd711c369570f5650",
    "taille": 71555
@@ -696,7 +701,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "29c3e08eaf7b1e3b50ff963e301ee6136bc7241381f56fbc30d9a51d7d0fede1",
+   "sha256": "b514909ca224bb0fd002523e0755e230716b64f1fe5a6ef04d74849abc44af38",
    "taille": 29
   },
   "app/waiting.ejs": {
