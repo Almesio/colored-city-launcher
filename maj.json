@@ -1,7 +1,9 @@
 {
- "numero": 96,
+ "numero": 97,
  "socle": 1,
  "notes": [
+  "Le hibou porte aussi les lettres, comme la huppe",
+  "Lettre cachetée en main : les hiboux proches viennent la chercher",
   "École de magie : un hibou ou une huppe vous apporte une lettre",
   "Accepter, refuser ou répondre plus tard, sous 2 jours",
   "Menu du maître du jeu : un onglet École pour inviter les joueurs"
@@ -591,9 +593,9 @@
    "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
    "taille": 6460053
   },
-  "app/assets/mods/faune-1.3.0.jar": {
-   "sha256": "5e2ec05c489af7624a18e7b14b8e10134791aa62b96cedc37ff1012c352f26fd",
-   "taille": 809508
+  "app/assets/mods/faune-1.4.0.jar": {
+   "sha256": "808b1e598c33df1d7496ae552c11f82ce8f33c37523db5c206a08505991aaae1",
+   "taille": 815578
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -708,7 +710,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "807c6aa573ca79c1df2c024873a1a6428310579d45af982643f93ccb3eeb9a24",
+   "sha256": "547d92f552c20e19bd6f9e2462c39ba12f8ce9e43e10f1461d44836f4c21d491",
    "taille": 29
   },
   "app/waiting.ejs": {
