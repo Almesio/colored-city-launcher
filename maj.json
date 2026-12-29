@@ -1,7 +1,9 @@
 {
- "numero": 116,
+ "numero": 117,
  "socle": 1,
  "notes": [
+  "Briquetier : il faut une hotte pour récolter le sable et l'argile",
+  "Hotte : elle porte aussi le sable, et on voit ce qu'il y a dedans une fois posée",
   "Pelle refaite : une vraie pelle médiévale, toute simple",
   "Zones vivantes : papillons et petits oiseaux qui animent un lieu",
   "Filet à papillons : attrape-les, ou crée une zone",
@@ -561,9 +563,9 @@
    "sha256": "a813d593458fcb8dcd0f1df085993be84d6a49a08311b79e801e19d7eb20ef2f",
    "taille": 1028871
   },
-  "app/assets/mods/briquetier-1.1.1.jar": {
-   "sha256": "99becf04a4f2fb84f90648f3da29c777b1f81f0c4d959862c0cbf0105b8f4859",
-   "taille": 2085125
+  "app/assets/mods/briquetier-1.2.0.jar": {
+   "sha256": "a14d0822f54a7171139c9755596a5f52e4e715d7755e7890ebcfbf2a3b139313",
+   "taille": 2089133
   },
   "app/assets/mods/butchery-4.9.1.jar": {
    "sha256": "b5cc8f381d05c63a196c1b40522b8eaca6f2fc5d84f8b425fd13efa1cd27840b",
@@ -722,7 +724,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "bc60231c8ee1beb3cf247145aaa34690d8d380b718541fb3b5339ca85d0c86ae",
+   "sha256": "442eed8853cb906c75ff4c94d7ccd9a67e4f32fb6dc83829c2b0c442bf3f6ebe",
    "taille": 30
   },
   "app/waiting.ejs": {
