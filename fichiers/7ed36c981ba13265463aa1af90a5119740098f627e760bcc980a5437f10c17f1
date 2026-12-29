@@ -206,12 +206,21 @@ const cadreMaj = el('homeMaj')
 let numero = '?', majEnCours = false
 try { numero = JSON.parse(fs.readFileSync(path.join(__dirname, 'version.json'), 'utf8')).numero } catch (err) { console.warn(err) }
 el('homeNumero').textContent = `Launcher version ${numero}`
+// une liste trop longue défile : le bas s'estompe tant qu'il reste à lire, et le clavier peut la parcourir
+const listeMaj = cadreMaj.querySelector('ul')
+const suiteMaj = () => {
+    listeMaj.toggleAttribute('data-suite', listeMaj.scrollHeight - listeMaj.clientHeight - listeMaj.scrollTop > 2)
+    listeMaj.tabIndex = listeMaj.scrollHeight > listeMaj.clientHeight + 1 ? 0 : -1
+}
+listeMaj.addEventListener('scroll', suiteMaj)
+new ResizeObserver(suiteMaj).observe(listeMaj)
 const montrerMaj = (titre, texte = '', bouton = '', notes = []) => {
     cadreMaj.querySelector('b').textContent = titre
     cadreMaj.querySelector('p').textContent = texte
     cadreMaj.querySelector('button').textContent = bouton
     cadreMaj.querySelector('ul').replaceChildren(...notes.map(n => { const li = document.createElement('li'); li.textContent = n; return li }))
     cadreMaj.hidden = false
+    suiteMaj()
 }
 const poids = o => o < 1e6 ? `${Math.max(1, Math.round(o / 1e3))} Ko` : `${Math.round(o / 1e6)} Mo`
 // La liste en ligne est toute petite : on l'annonce dès qu'elle arrive. Le poids se calcule ensuite (toutes les empreintes à relire).

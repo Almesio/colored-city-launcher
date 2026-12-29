@@ -1,15 +1,10 @@
 {
- "numero": 78,
+ "numero": 79,
  "socle": 1,
  "notes": [
-  "Clés de prison : associe une clé à chaque porte, et range-les sur un trousseau",
-  "Gibier : dépecer sur place, ou emporter la bête entière au boucher",
-  "Dépeçage : les bêtes abattues se couchent au sol, à dépecer au couteau de chasseur",
-  "Menu du jeu : les nouvelles mouettes, les mêmes que dans le monde",
-  "Couteau de chasseur",
-  "Réparé : impossible de rejoindre un monde (Butchery)",
-  "Les mouettes arrivent au bord de l'eau",
-  "Porte de prison et garde royal retravaillés"
+  "Les longues listes de nouveautés défilent, le bouton reste visible",
+  "Clés de prison et trousseau",
+  "Gibier à dépecer ou à emporter au boucher"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -17,8 +12,8 @@
    "taille": 1682
   },
   "app/assets/css/launcher.css": {
-   "sha256": "7cb756fe3e876b8d9c9a6bcab40b9a8740e554d736a37e4858c81be63e52c7f3",
-   "taille": 115940
+   "sha256": "614dce6c3431ccc58e182e7a1a420d623da3ee87c71fd7f102a063962cc140ed",
+   "taille": 116841
   },
   "app/assets/fonts/Avenir-Black.ttf": {
    "sha256": "db5e29260265d42bea38068c5eb4aad3b1a4c5e83b64fbe6f775ff0ae94f5f5a",
@@ -489,8 +484,8 @@
    "taille": 6377
   },
   "app/assets/js/scripts/home.js": {
-   "sha256": "0848c4f3c9e9dc5d302bd353864f33dcf51831813047ad6306729c414383b072",
-   "taille": 21052
+   "sha256": "7ed36c981ba13265463aa1af90a5119740098f627e760bcc980a5437f10c17f1",
+   "taille": 21541
   },
   "app/assets/js/scripts/landing.js": {
    "sha256": "414c73bbc33b2be377736a3479d875f92d5e3c756270ebb92efc3e6855f97ee4",
@@ -697,7 +692,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "b6ec79c8e389a9fcfb55979164ec5c9a685a9fb89766a145c08aadc08cc3703a",
+   "sha256": "079a8dcd434c9b76e31e7ac01b82f579c6f33df46055e0a96b62810359f4a3a9",
    "taille": 29
   },
   "app/waiting.ejs": {
