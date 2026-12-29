@@ -1,7 +1,8 @@
 {
- "numero": 99,
+ "numero": 100,
  "socle": 1,
  "notes": [
+  "Lettre de l'école de magie : nouveau sceau violet à l'étoile",
   "Roue d'interaction, touche X : inventaire, animations, tenue, carte",
   "La roue change selon ton rôle : garde, médecin, entreprise",
   "Menu du jeu : une baleine dans la baie",
@@ -580,9 +581,9 @@
    "sha256": "87c00cc488384c3a33462017cbf18bb9c5dceffa730210e37384544b2403d0e9",
    "taille": 67206
   },
-  "app/assets/mods/ecole-1.1.0.jar": {
-   "sha256": "8907a652922b7fa6a3e99281329decfec23d0897ba4fdcaaa206a1d134505014",
-   "taille": 243635
+  "app/assets/mods/ecole-1.1.1.jar": {
+   "sha256": "0268efe3d9b826a1b46ae734d0d3cabb79c5285337c53b81b7a660f7ab3a4ed8",
+   "taille": 228300
   },
   "app/assets/mods/entreprise-1.3.0.jar": {
    "sha256": "b8ebbe478048ad149c5c10f0992e10080181294ebba369f360afa008d249bea0",
@@ -713,8 +714,8 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "404e3c17094685cb6853836db280fb09cd3f681129d3c1352132636fe0b72d43",
-   "taille": 29
+   "sha256": "1a0fa0c1f725c09e4add0d328a8f6b955c56cf88cb53d2627e8139c63bdcf5c1",
+   "taille": 30
   },
   "app/waiting.ejs": {
    "sha256": "ee65ab105b613e9f3195d439c3f4e24b78c8b27a5d640f52d0181b0c718bcf1a",
