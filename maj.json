@@ -1,8 +1,8 @@
 {
- "numero": 130,
+ "numero": 131,
  "socle": 1,
  "notes": [
-  "Lettre de l'école de magie : le sceau et les dessins ne sont plus flous"
+  "Cuisine à la main : marmite, poêle, planche à découper, hachoir et four s'utilisent directement dans le monde, sans menu"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -466,8 +466,8 @@
    "taille": 1778
   },
   "app/assets/js/optimisations.js": {
-   "sha256": "c38b49af366590d7c07e38ff71ff1d5022e275b1908be771f0c35d32dbdfffaa",
-   "taille": 9303
+   "sha256": "6df7c9871b296c2238fcdc6c36ca404afb3f3f2f782bf089fb4a43a064f691b1",
+   "taille": 9880
   },
   "app/assets/js/preloader.js": {
    "sha256": "ae9aba3561e4e67d1234f6f5522e449837a277248d610be7ad38059347be6496",
@@ -482,8 +482,8 @@
    "taille": 6377
   },
   "app/assets/js/scripts/home.js": {
-   "sha256": "436d09b1dc4b93fe024048b8b31dba7f5d7ff8c763bb2a312bbeca47d7e48eea",
-   "taille": 27356
+   "sha256": "879a74fce83cc40f74aaf78caae230ca608960a56b51ce2de495cd9ef6a478f6",
+   "taille": 27367
   },
   "app/assets/js/scripts/landing.js": {
    "sha256": "414c73bbc33b2be377736a3479d875f92d5e3c756270ebb92efc3e6855f97ee4",
@@ -722,7 +722,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "faafa401c2c38224688fbd85d222a4c7ce6d4877a0454943dc71b8d07a05b4a3",
+   "sha256": "9e0a0d44fbef8b2196f40247df4b467ef5a1ce929df8196915f69d6b1bf98e48",
    "taille": 30
   },
   "app/waiting.ejs": {

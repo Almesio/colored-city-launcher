@@ -74,6 +74,14 @@ exports.mobilier = options => exports.install({ ...options, ...MOBILIER })
 const AMBIANCE = { titre: 'Ambiance', liste: ['effective'], versions: { effective: '2.4.8' }, attente: 0 }
 exports.ambiance = options => exports.install({ ...options, ...AMBIANCE })
 
+/** Cuisine à la main, dans le monde et sans menu : Hands-On Delight anime Farmer's Delight, Hands-On Let's Do anime Farm & Charm. Les autres leur servent. Aussi sur le serveur, donc dans la même version. */
+const CUISINE = {
+    titre: 'Cuisine', attente: 0,
+    liste: ['architectury-api', 'lets-do-foundation', 'lets-do-farm-charm', 'farmers-delight-refabricated', 'diegesis-api', 'handson-delight', 'handson-letsdo'],
+    versions: { 'diegesis-api': '1.0.0-beta' } // il n'en existe pas d'autre
+}
+exports.cuisine = options => exports.install({ ...options, ...CUISINE })
+
 /** Essential et Flashback ont été fournis de la v123 à la v125, puis retirés. On n'enlève que ce que le launcher avait mis ; les films déjà enregistrés (dossier « flashback ») restent. */
 exports.retirer = ({ instance, dossier }) => {
     for (const groupe of ['amis', 'film']) {
