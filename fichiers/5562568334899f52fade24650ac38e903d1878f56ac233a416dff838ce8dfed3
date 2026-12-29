@@ -2,7 +2,7 @@
 // Rien n'est jamais bloquant. Un mod incompatible avec ceux déjà présents n'est pas installé, et si le jeu plante
 // au premier essai, tout ce qui vient d'être ajouté est désactivé au lancement suivant.
 const fs = require('fs'), path = require('path')
-const AdmZip = require('adm-zip')
+const got = require('got'), AdmZip = require('adm-zip')
 const { matches, versions, newestFirst, fetchVersion, write, web } = require('./shaders')
 
 const OPTIMISATIONS = [
@@ -80,6 +80,23 @@ exports.amis = async options => {
     const ajoutes = await exports.install({ ...options, ...AMIS })
     if (fs.readdirSync(path.join(options.instance, 'mods')).some(f => /^essential[-_ ].*\.jar$/i.test(f))) reglerEssential(options.instance)
     return ajoutes
+}
+
+/** Flashback : filmer sa partie, la revoir et en tirer des vidéos. Environ 200 Mo : le téléchargement montre où il en est, et n'est coupé que si plus rien n'arrive. */
+const FILM = { titre: 'Flashback', liste: ['flashback'], attente: 0 }
+exports.film = options => {
+    const say = options.say || (() => {})
+    const file = url => {
+        const envoi = got(url, { headers: { 'user-agent': 'ColoredCity-Launcher/1.0' }, timeout: { connect: 10000, socket: 30000 }, retry: { limit: 1 }, responseType: 'buffer', resolveBodyOnly: true })
+        let dit = 0
+        envoi.on('downloadProgress', ({ percent, transferred }) => {
+            if (Date.now() - dit < 400) return
+            dit = Date.now()
+            say(`Flashback : ${percent > 0 ? Math.floor(percent * 100) + ' %' : Math.round(transferred / 1e6) + ' Mo'}`)
+        })
+        return envoi
+    }
+    return exports.install({ net: { json: web.json, file }, ...options, ...FILM })
 }
 
 /** Ses touches C, I, G et R sont déjà celles du zoom, des gestes, de l'itinéraire… ; ses boutons tomberaient sur l'enseigne du menu. Écrit une seule fois : le joueur peut tout changer ensuite. */
