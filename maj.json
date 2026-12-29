@@ -1,7 +1,9 @@
 {
- "numero": 81,
+ "numero": 82,
  "socle": 1,
  "notes": [
+  "Herse du souk : étoiles de cèdre, laiton et zellige, avec sa roue",
+  "Mini-ascenseur : 1 bloc de large, 3 de haut",
   "Trousseau de clés : son propre écran, clés à nommer, et de nouvelles clés en 3D",
   "Gibier : porter la bête sur les épaules ou à la main, la donner ou l'accrocher",
   "Les longues listes de nouveautés défilent, le bouton reste visible",
@@ -573,9 +575,9 @@
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
    "taille": 46682
   },
-  "app/assets/mods/cour-1.4.0.jar": {
-   "sha256": "c9e15d79bc3e63831666f3010d900a2ba78a0cc17b25f2bdeb31ce0d13323a51",
-   "taille": 685708
+  "app/assets/mods/cour-1.5.0.jar": {
+   "sha256": "cb5a35b169f4dd074f6dc4a486fb515ded34697f9b3fbb79c4c7369168abcce7",
+   "taille": 733937
   },
   "app/assets/mods/depecage-1.2.0.jar": {
    "sha256": "87c00cc488384c3a33462017cbf18bb9c5dceffa730210e37384544b2403d0e9",
@@ -637,9 +639,9 @@
    "sha256": "c7b1c0485ea4067d55c7001ad729a0570d627dac303aab770b0e03ebff8f2d88",
    "taille": 2438059
   },
-  "app/assets/mods/souk-1.0.0.jar": {
-   "sha256": "838ee55aa394ae32156b033a485b751ffc2e84542c0c7fa012d2ebf20a86e9c5",
-   "taille": 4258024
+  "app/assets/mods/souk-1.1.0.jar": {
+   "sha256": "9af50dea2cdd7d70248e5a729aa55e14559872a2202e432215aa4d7633dcdbb1",
+   "taille": 4326789
   },
   "app/assets/mods/telescope-1.0.1.jar": {
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
@@ -694,7 +696,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "b45ace399fc0003033b049fc7faa5aab65907a2f7d8980bf8baa7669d97e6101",
+   "sha256": "29c3e08eaf7b1e3b50ff963e301ee6136bc7241381f56fbc30d9a51d7d0fede1",
    "taille": 29
   },
   "app/waiting.ejs": {
