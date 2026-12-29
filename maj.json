@@ -1,11 +1,10 @@
 {
- "numero": 84,
+ "numero": 85,
  "socle": 1,
  "notes": [
-  "Menu du jeu : la cité médiévale face à la cité orientale",
-  "Personnage : homme ou femme, et sa taille",
-  "Personnage : seulement des humains",
-  "Magie : 8 sorts à apprendre en traçant leur glyphe"
+  "Menu du jeu : enseigne médiévale à gauche, orientale à droite",
+  "Créatif : un rayon Animaux, et les objets 3D rangés par parties",
+  "S'asseoir : le message est en français"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -564,9 +563,9 @@
    "sha256": "b5cc8f381d05c63a196c1b40522b8eaca6f2fc5d84f8b425fd13efa1cd27840b",
    "taille": 12271229
   },
-  "app/assets/mods/coloredcity-1.9.0.jar": {
-   "sha256": "0fc9f8f3e9b79657ca5c83966d141bb330b5f950ef66383f2b6122a6758998d6",
-   "taille": 6399089
+  "app/assets/mods/coloredcity-1.10.0.jar": {
+   "sha256": "fdb63ffd4fa03570672c5e2aa5b65c7ac08a649ad18af1287d6b97df31ecee66",
+   "taille": 6325448
   },
   "app/assets/mods/cosmtericx-1.0.0.jar": {
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
@@ -620,9 +619,9 @@
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
    "taille": 108378
   },
-  "app/assets/mods/objets-1.9.1.jar": {
-   "sha256": "d6595de46ed887dc2298cce55297d8ca06ab735cfc41c7a2b980c60547209e25",
-   "taille": 9819311
+  "app/assets/mods/objets-1.10.0.jar": {
+   "sha256": "920d598fe17548273cd5d0db01cdbbd3dabfb498abf96bb919438ec9a61ba1e8",
+   "taille": 9824510
   },
   "app/assets/mods/paysage-1.0.0.jar": {
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
@@ -632,9 +631,9 @@
    "sha256": "0361fdb6d25b17410b18a1488563b82c03bbe1c4551d7d03db86e36492e3ab77",
    "taille": 1275374
   },
-  "app/assets/mods/royaume-1.9.0.jar": {
-   "sha256": "dff1e272d9845c53afcebe5dc3af057431b70080ee0493f7c08159d24161cd1b",
-   "taille": 6388152
+  "app/assets/mods/royaume-1.10.0.jar": {
+   "sha256": "548731f74c0121ea62a4baa57e7900c8dc683b22f9a4602a6b420c657418a22f",
+   "taille": 6389441
   },
   "app/assets/mods/rpa-1.6.1.jar": {
    "sha256": "c7b1c0485ea4067d55c7001ad729a0570d627dac303aab770b0e03ebff8f2d88",
@@ -697,7 +696,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "7a6dbbacedda3c38d3ead74b41a3f2dcc769b03505e8910fa0f7361ff747c3c6",
+   "sha256": "f155b31a994dcb44bb802e14f3ed3bddcf7c5b13e9e5590c0e08f94fb93248ee",
    "taille": 29
   },
   "app/waiting.ejs": {
