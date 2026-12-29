@@ -1,8 +1,8 @@
 {
- "numero": 126,
+ "numero": 127,
  "socle": 1,
  "notes": [
-  "Essential et Flashback sont retirés du launcher"
+  "Gestion des mises à jour améliorée"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -482,8 +482,8 @@
    "taille": 6377
   },
   "app/assets/js/scripts/home.js": {
-   "sha256": "bfde34da0336736393b41b45f4a77d225643738132c4a1f272639a048f30de3e",
-   "taille": 25924
+   "sha256": "436d09b1dc4b93fe024048b8b31dba7f5d7ff8c763bb2a312bbeca47d7e48eea",
+   "taille": 27356
   },
   "app/assets/js/scripts/landing.js": {
    "sha256": "414c73bbc33b2be377736a3479d875f92d5e3c756270ebb92efc3e6855f97ee4",
@@ -718,7 +718,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "b2ee5723dafcf30ce5560cee2d2fa10914c2694051eade56dff522ed783d155b",
+   "sha256": "5085d4ced63b5e285a53f441a0c41f30cb43f8dd79cf74a0b6c12d07f393a27f",
    "taille": 30
   },
   "app/waiting.ejs": {

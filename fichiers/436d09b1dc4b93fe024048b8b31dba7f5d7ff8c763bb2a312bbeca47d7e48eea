@@ -227,8 +227,18 @@ const poids = o => o < 1e6 ? `${Math.max(1, Math.round(o / 1e3))} Ko` : `${Math.
 // La liste en ligne est toute petite : on l'annonce dès qu'elle arrive. Le poids se calcule ensuite (toutes les empreintes à relire).
 const SOURCE_MAJ = 'https://raw.githubusercontent.com/Almesio/colored-city-launcher/main/maj.json'
 let verification = null
+/** Seuls les comptes Minecraft de la liste en ligne (acces.json) reçoivent les mises à jour. Les autres peuvent jouer avec leur version. */
+const SOURCE_ACCES = 'https://raw.githubusercontent.com/Almesio/colored-city-launcher/main/acces.json'
+async function autorise() {
+    let compte = null
+    try { compte = Config.getSelectedAccount() } catch { /* configuration pas encore chargée */ }
+    if (!compte || compte.type !== 'microsoft') return false
+    const { pseudos } = await (await fetch(`${SOURCE_ACCES}?t=${Date.now()}`, { cache: 'no-store', signal: AbortSignal.timeout(8000) })).json()
+    return Array.isArray(pseudos) && pseudos.some(p => String(p).toLowerCase() === String(compte.displayName).toLowerCase())
+}
 async function annoncerMaj() {
     try {
+        if (!await autorise()) return
         const m = await (await fetch(`${SOURCE_MAJ}?t=${Date.now()}`, { cache: 'no-store', signal: AbortSignal.timeout(8000) })).json()
         let refusee = 0
         try { refusee = JSON.parse(fs.readFileSync(path.join(process.env.APPDATA || require('os').homedir(), '.fabriclauncher', 'maj', 'etat.json'), 'utf8')).refusee } catch { /* aucune mise à jour refusée */ }
@@ -240,6 +250,13 @@ async function chercherMaj(demande) {
     if (majEnCours) return
     if (demande) { el('homeVersions').hidden = true; montrerMaj('Recherche…') }
     try {
+        if (!await autorise()) {
+            if (majEnCours) return
+            if (demande) montrerMaj('Mises à jour réservées', 'Ce compte n’est pas sur la liste. Tu peux jouer avec ta version.', 'Fermer')
+            else cadreMaj.hidden = true
+            return
+        }
+        if (majEnCours) return
         verification = canal.invoke('maj-verifier')
         const m = await verification
         if (majEnCours) return
@@ -256,6 +273,8 @@ async function installerMaj() {
     if (majEnCours) return
     if (cadreMaj.querySelector('button').textContent === 'Fermer') { cadreMaj.hidden = true; return }
     if (running() || busy() || preparing) return montrerMaj('Mise à jour disponible', 'Ferme d’abord Minecraft.', 'Mettre à jour')
+    if (!await autorise().catch(() => false)) return chercherMaj(true)
+    if (majEnCours) return
     majEnCours = true
     preparing = 'Mise à jour'
     refresh()
@@ -281,8 +300,7 @@ async function installerMaj() {
         await canal.invoke('maj-verifier').catch(() => {})
     } finally { canal.removeListener('maj-avance', avance) }
 }
-annoncerMaj()
-chercherMaj(false)
+let compteMaj = null // cherchées dès que le compte est connu, puis à chaque changement de compte
 setInterval(() => { if (!running() && cadreMaj.hidden) chercherMaj(false) }, 15 * 60000)
 el('homeVersions').querySelector('b').textContent = `Fabric ${MC}`
 
@@ -418,6 +436,14 @@ function refresh() {
     el('homeTime').textContent = !account ? 'Non connecté' : min < 1 ? 'Connecté' : `Connecté  •  ${min < 60 ? `${min} min` : `${Math.floor(min / 60)} h ${String(min % 60).padStart(2, '0')}`} de jeu`
     el('homeTime').dataset.on = account ? '1' : '0'
     const key = account ? account.uuid + account.displayName : ''
+    if (key !== compteMaj) {
+        compteMaj = key
+        if (!majEnCours) {
+            cadreMaj.hidden = true
+            annoncerMaj()
+            chercherMaj(false)
+        }
+    }
     if (key === shownAccount) return
     shownAccount = key
     el('homeNavTest').hidden = !peutTester(account)
