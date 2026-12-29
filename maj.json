@@ -1,14 +1,9 @@
 {
- "numero": 105,
+ "numero": 106,
  "socle": 1,
  "notes": [
-  "Nouveau métier : briquetier, de l'argile au grand four",
-  "Hotte sur le dos, fosse à piétiner, établi, séchoir, four et soufflet",
-  "Trois qualités de briques, et de nouveaux murs à bâtir",
-  "Monsieur Baie refait : nouveau chapeau, nouvelle peinture, panier plein de baies",
-  "Nouveau : Monsieur Baie, le marchand qui achète tes baies",
-  "Harpe refaite dans le style du luth, avec un cristal magique",
-  "Aspiration : à l'abri sous un toit, c'est le sol qui s'ouvre et avale le joueur"
+  "Roue X des Noisetins : leurs gestes à eux, et grimper sur la tête d'un joueur",
+  "Porte de la salle d'armes : elle ne se referme plus sans la clé"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -16,8 +11,8 @@
    "taille": 1682
   },
   "app/assets/css/launcher.css": {
-   "sha256": "614dce6c3431ccc58e182e7a1a420d623da3ee87c71fd7f102a063962cc140ed",
-   "taille": 116841
+   "sha256": "32982549b3ebdce7806164a664ddf5b7fd7758307fc257d6c5caa283846765fd",
+   "taille": 117038
   },
   "app/assets/fonts/Avenir-Black.ttf": {
    "sha256": "db5e29260265d42bea38068c5eb4aad3b1a4c5e83b64fbe6f775ff0ae94f5f5a",
@@ -480,16 +475,16 @@
    "taille": 2041
   },
   "app/assets/js/processbuilder.js": {
-   "sha256": "054cc0b355884985798c5c9094029475586bceb05e84e0b4e966da40abd04888",
-   "taille": 34669
+   "sha256": "c965da526c8f1b120ebef1d56d07feea49be5040f4e62f409d2c7a1b5b053d30",
+   "taille": 35095
   },
   "app/assets/js/scripts/glitch.js": {
    "sha256": "ed06b2fc36604e2468228e83f0d8d850a0e2488398dd409239baa3f259210d0e",
    "taille": 6377
   },
   "app/assets/js/scripts/home.js": {
-   "sha256": "7ed36c981ba13265463aa1af90a5119740098f627e760bcc980a5437f10c17f1",
-   "taille": 21541
+   "sha256": "6308ffb3b0ecb8b94f35518b4b032638ef757216298485596d80ee577fab2323",
+   "taille": 25772
   },
   "app/assets/js/scripts/landing.js": {
    "sha256": "414c73bbc33b2be377736a3479d875f92d5e3c756270ebb92efc3e6855f97ee4",
@@ -579,9 +574,9 @@
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
    "taille": 46682
   },
-  "app/assets/mods/cour-1.9.1.jar": {
-   "sha256": "90f9b036c48bc926783a7d1034a5e720ccc0e583c80e287a0fac76567edadfdd",
-   "taille": 5182367
+  "app/assets/mods/cour-1.9.2.jar": {
+   "sha256": "028f240c5cc9d7867509ecb6ca7d8cd3fede6daaaceaadab38b99cdb4016de86",
+   "taille": 5173390
   },
   "app/assets/mods/depecage-1.2.0.jar": {
    "sha256": "87c00cc488384c3a33462017cbf18bb9c5dceffa730210e37384544b2403d0e9",
@@ -594,6 +589,10 @@
   "app/assets/mods/entreprise-1.3.0.jar": {
    "sha256": "b8ebbe478048ad149c5c10f0992e10080181294ebba369f360afa008d249bea0",
    "taille": 1386932
+  },
+  "app/assets/mods/essai-1.0.0.jar": {
+   "sha256": "6bc5916b787b3de7baf70305aca7c10d1b8d2ce97bab3b06507368fd4e3566b8",
+   "taille": 6242
   },
   "app/assets/mods/fanges-1.0.2.jar": {
    "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
@@ -635,9 +634,9 @@
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
    "taille": 108378
   },
-  "app/assets/mods/objets-1.10.0.jar": {
-   "sha256": "920d598fe17548273cd5d0db01cdbbd3dabfb498abf96bb919438ec9a61ba1e8",
-   "taille": 9824510
+  "app/assets/mods/objets-1.10.1.jar": {
+   "sha256": "7994126d32efe6c976b69a0f546ceeb46ee858d253328c0e8ff508b008a8673c",
+   "taille": 9825774
   },
   "app/assets/mods/paysage-1.0.0.jar": {
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
@@ -647,9 +646,9 @@
    "sha256": "c42a8a01233e394e41a090d625e1a62e355a2ead665a72d365ce74cdfd9dbacb",
    "taille": 1539698
   },
-  "app/assets/mods/roue-1.0.0.jar": {
-   "sha256": "415fb9683ebe150a306db9835c957f1a2e433d0e069d02e98d91ad694d50c6f6",
-   "taille": 91870
+  "app/assets/mods/roue-1.1.0.jar": {
+   "sha256": "7104fa6ae6d8177d69b2adfccb45f4925dc4e1212122456d55d63cb22813628a",
+   "taille": 99689
   },
   "app/assets/mods/royaume-1.10.1.jar": {
    "sha256": "63476f1c75cd526dce786f8dbfb71eb480a8825ab6afa8794e5d1b8d6c824017",
@@ -696,8 +695,8 @@
    "taille": 2124
   },
   "app/home.ejs": {
-   "sha256": "9fc7d784ee6cb89509c155c16e1db36c58b028bf4efb0850aefee9ea6ff63fa8",
-   "taille": 4030
+   "sha256": "63733f5153ead8120ac5d63c6a07f9cc2d0ad42bcecb7e5f638013eb4f66ff4f",
+   "taille": 4865
   },
   "app/landing.ejs": {
    "sha256": "6b183f2d00df634b3ad6b807d36bc7dabf1eabea6eb59280438b97b1c9380156",
@@ -720,7 +719,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "e6793ca73685ba0a4e08a7c235cec8868d4c3df0fc894adff549907d83e49a7e",
+   "sha256": "e3584b52a7bc96dfbc8d381694f8b4f50529678f614cfaac881683181ead44d1",
    "taille": 30
   },
   "app/waiting.ejs": {

@@ -328,6 +328,63 @@ el('homeForm').addEventListener('submit', e => {
 ping()
 setInterval(ping, 60000)
 
+// Session de test (temporaire) : un second jeu pour le fondateur, qui n'a qu'un compte. Il faut son compte Microsoft connecté ;
+// le personnage de test n'a pas de compte et n'entre que dans son monde solo, sur cet ordinateur (mod « essai »).
+const FONDATEURS = ['almesio']
+let jeuTest = null
+const enTest = () => jeuTest && jeuTest.exitCode === null && jeuTest.signalCode === null
+const peutTester = account => !!account && account.type === 'microsoft' && FONDATEURS.includes(String(account.displayName).toLowerCase())
+const uuidLocal = nom => {
+    const h = require('crypto').createHash('md5').update('OfflinePlayer:' + nom).digest()
+    h[6] = h[6] & 0x0f | 0x30
+    h[8] = h[8] & 0x3f | 0x80
+    return h.toString('hex')
+}
+// Les réglages du premier jeu, allégés : deux jeux tournent en même temps
+const preparerTest = (principal, dossier) => {
+    fs.mkdirSync(dossier, { recursive: true })
+    if (!fs.existsSync(path.join(dossier, 'options.txt'))) {
+        let o = ''
+        try { o = fs.readFileSync(path.join(principal, 'options.txt'), 'utf8') } catch { /* jamais lancé : réglages d'origine */ }
+        const force = { fullscreen: 'false', renderDistance: '6', simulationDistance: '5', maxFps: '40', pauseOnLostFocus: 'false', graphicsMode: '0', soundCategory_master: '0.3' }
+        const lignes = o.split(/\r?\n/).filter(l => l && !(l.split(':')[0] in force))
+        fs.writeFileSync(path.join(dossier, 'options.txt'), [...lignes, ...Object.entries(force).map(([k, v]) => `${k}:${v}`)].join('\n') + '\n')
+    }
+    if (!fs.existsSync(path.join(dossier, 'config')) && fs.existsSync(path.join(principal, 'config'))) fs.cpSync(path.join(principal, 'config'), path.join(dossier, 'config'), { recursive: true })
+    const iris = path.join(dossier, 'config', 'iris.properties')
+    if (fs.existsSync(iris)) fs.writeFileSync(iris, fs.readFileSync(iris, 'utf8').replace(/^enableShaders=.*$/m, 'enableShaders=false'))
+}
+const direTest = (texte, on) => {
+    el('homeTestEtat').textContent = texte
+    if (on === undefined) el('homeTestEtat').removeAttribute('data-on')
+    else el('homeTestEtat').dataset.on = on ? '1' : '0'
+}
+el('homeTestForm').addEventListener('submit', async e => {
+    e.preventDefault()
+    const nom = el('homeTestNom').value.trim(), compte = Config.getSelectedAccount()
+    if (!peutTester(compte)) return direTest('Connecte-toi d’abord avec ton compte Microsoft.', false)
+    if (!/^[A-Za-z0-9_]{3,16}$/.test(nom)) return direTest('3 à 16 lettres, chiffres ou _, sans espace ni accent.', false)
+    if (nom.toLowerCase() === compte.displayName.toLowerCase()) return direTest('Choisis un autre nom que le tien.', false)
+    if (enTest()) return direTest('La session de test est déjà ouverte.', false)
+    if (busy() || preparing) return direTest('Attends la fin de la préparation du jeu.', false)
+    if (!running()) return direTest('Lance d’abord ta partie avec Jouer.', false)
+    try {
+        direTest('Ouverture du deuxième jeu…', true)
+        const distro = await DistroAPI.getDistribution(), serv = distro.getServerById(Config.getSelectedServer())
+        const fabric = await new DistributionIndexProcessor(Config.getCommonDirectory(), distro, serv.rawServer.id).loadModLoaderVersionJson(serv)
+        const version = await new MojangIndexProcessor(Config.getCommonDirectory(), serv.rawServer.minecraftVersion).getVersionJson()
+        const pb = new ProcessBuilder(serv, version, fabric, { displayName: nom, uuid: uuidLocal(nom), accessToken: '0', type: 'legacy' }, remote.app.getVersion(), true)
+        preparerTest(pb.principal, pb.gameDir)
+        jeuTest = pb.build()
+        jeuTest.on('error', err => { console.error(err); direTest('Le deuxième jeu n’a pas pu s’ouvrir.', false) })
+        jeuTest.on('close', () => direTest('Session de test fermée.'))
+        direTest(`${nom} arrive. Entre dans ton monde solo, il t’y rejoindra.`, true)
+    } catch (err) {
+        console.error('Session de test', err)
+        direTest('Le deuxième jeu n’a pas pu s’ouvrir. Lance une fois ta partie avec Jouer, puis réessaie.', false)
+    }
+})
+
 // Temps de jeu, compté tant que le launcher reste ouvert
 const timeFile = path.join(path.dirname(Settings.file), 'playtime.json')
 let seconds = 0
@@ -362,6 +419,8 @@ function refresh() {
     const key = account ? account.uuid + account.displayName : ''
     if (key === shownAccount) return
     shownAccount = key
+    el('homeNavTest').hidden = !peutTester(account)
+    if (!peutTester(account) && !el('homeTest').hidden) open('')
     const name = account ? account.displayName : 'Joueur', head = el('homeHead')
     el('homeName').textContent = name
     head.textContent = name[0].toUpperCase()

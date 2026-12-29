@@ -1,0 +1,75 @@
+<div id="home">
+    <div id="homeView">
+        <img class="fond" src="assets/images/ui/fond-baie.jpg" alt="">
+        <img class="fond" src="assets/images/ui/fond-palais.jpg" alt="" data-vu="0">
+        <canvas id="homeGlitch" aria-hidden="true"></canvas>
+    </div>
+    <div id="homeBar">
+        <button data-go="min" aria-label="Réduire"><img src="assets/images/ui/ic-reduire.png" alt=""></button>
+        <button data-go="max" id="homeMax" aria-label="Agrandir"><img src="assets/images/ui/ic-agrandir.png" alt=""></button>
+        <button data-go="close" aria-label="Fermer"><img src="assets/images/ui/ic-fermer.png" alt=""></button>
+    </div>
+    <div id="homeLogo"><img src="assets/images/coloredcity.png" alt="Colored City, Corrupted World"></div>
+
+    <div id="homeGens" aria-hidden="true">
+        <div class="gens" data-nom="marchand"><img src="assets/images/ui/marchand.png" alt=""></div>
+        <div class="gens" data-nom="elfe"><img src="assets/images/ui/elfe.png" alt=""></div>
+        <div class="gens" data-nom="gobelin"><img src="assets/images/ui/gobelin.png" alt=""></div>
+    </div>
+    <div id="homeGrimpeur" aria-hidden="true"><div class="gens" data-nom="grimpeur"><img src="assets/images/ui/grimpeur.png" alt=""></div></div>
+
+    <div id="homePost" aria-hidden="true"></div>
+    <nav id="homeNav">
+        <button data-page="" aria-current="page"><img src="assets/images/ui/ic-accueil.png" alt=""><span>Accueil</span></button>
+        <button data-page="homeNews"><img src="assets/images/ui/ic-actu.png" alt=""><span>Actualités</span></button>
+        <button data-page="homeServers"><img src="assets/images/ui/ic-serveur.png" alt=""><span>Serveur</span></button>
+        <button data-go="mods"><img src="assets/images/ui/ic-mods.png" alt=""><span>Mods</span></button>
+        <button data-go="settings"><img src="assets/images/ui/ic-options.png" alt=""><span>Options</span></button>
+        <button data-page="homeTest" id="homeNavTest" hidden><img src="assets/images/ui/ic-serveur.png" alt=""><span>Test à deux</span></button>
+    </nav>
+    <button id="homeCard" data-page="homeNews"><b></b><span></span></button>
+
+    <main id="homePages">
+        <section class="homePage" id="homeNews" hidden><h1>Actualités</h1></section>
+        <section class="homePage" id="homeServers" hidden>
+            <h1>Serveur</h1>
+            <p>Entre l’adresse de ton serveur. Le bouton Jouer du menu, dans le jeu, t’y connectera directement.</p>
+            <label for="homeAddress">Adresse du serveur</label>
+            <form id="homeForm"><input id="homeAddress" type="text" spellcheck="false" autocomplete="off" placeholder="play.exemple.fr ou 123.45.67.89:25565"><button type="submit">Enregistrer</button></form>
+            <div class="state" id="homeCheck"></div>
+        </section>
+        <section class="homePage" id="homeTest" hidden>
+            <h1>Session de test</h1>
+            <p>Ouvre un deuxième jeu avec un autre personnage, pour tester seul ce qui se joue à deux. Lance d’abord ta partie avec Jouer et entre dans ton monde solo : l’autre personnage t’y rejoint tout seul.</p>
+            <label for="homeTestNom">Nom du personnage. Un nouveau nom fait un tout nouveau personnage.</label>
+            <form id="homeTestForm"><input id="homeTestNom" type="text" spellcheck="false" autocomplete="off" maxlength="16" value="Testeur"><button type="submit">Lancer</button></form>
+            <div class="state" id="homeTestEtat"></div>
+        </section>
+    </main>
+
+    <div id="homeMaj" role="status" hidden>
+        <b></b><ul></ul><p></p><i><i></i></i>
+        <button data-go="maj"></button>
+    </div>
+
+    <div id="homeMur" aria-hidden="true"><i></i></div>
+    <div id="homePied">
+        <button id="homeAccount" data-go="account" title="Gérer le compte">
+            <span id="homeHead"></span>
+            <span class="qui"><span id="homeName">Joueur</span><span class="state" id="homeTime" data-on="1"></span></span>
+        </button>
+        <div id="homeLaunch">
+            <button id="homePlay" data-go="play"><i></i><img src="assets/images/ui/mot-jouer.png" alt="Jouer"><span></span></button>
+        </div>
+        <div id="homeInfos">
+            <div class="state" id="homeServer"></div>
+            <div id="homeReady"><span></span></div>
+        </div>
+        <div id="homeOutils">
+            <div id="homeVersions" hidden><b></b><span id="homeNumero"></span><button id="homeChercher" data-go="chercher">Chercher une mise à jour</button></div>
+            <button id="homeVersion" data-go="version" aria-label="Version du jeu"><span></span></button>
+            <button id="homeSon" data-go="son"><img src="assets/images/ui/ic-son.png" alt=""></button>
+            <button id="homeTheme" data-go="theme"><img src="assets/images/ui/ic-nuit.png" alt=""></button>
+        </div>
+    </div>
+</div>

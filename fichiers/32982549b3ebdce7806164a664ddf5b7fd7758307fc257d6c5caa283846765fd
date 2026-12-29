@@ -4018,6 +4018,7 @@ body:has(#landingContainer:not([style*="display: none"])) #frameBar, body:has(#l
 
 /* avis cloué au poteau */
 #home #homeCard { position: absolute; z-index: 5; left: calc(var(--p) * 12); top: calc(var(--p) * 193); width: calc(var(--p) * 150); height: calc(var(--p) * 62); padding: calc(var(--p) * 11) calc(var(--p) * 13) 0; color: #4a2418; text-shadow: none; background: url('../images/ui/avis.png') 0 0 / 100% 100%; image-rendering: pixelated; transition: transform .14s; }
+#home:has(#homeNavTest:not([hidden])) #homeCard { top: calc(var(--p) * 211); height: calc(var(--p) * 56); padding-top: calc(var(--p) * 8); } /* un panneau de plus au-dessus : la session de test */
 #home #homeCard:hover { transform: translateY(calc(var(--p) * -2)); }
 #homeCard::after { content: ''; position: absolute; right: 0; bottom: 0; width: calc(var(--p) * 34); height: calc(var(--p) * 14); background: url('../images/ui/cor-avis.png') calc(var(--p) * -102) 0 / calc(var(--p) * 204) 100%; image-rendering: pixelated; }
 #homeCard b { display: block; font-weight: 400; font-size: calc(var(--p) * 14); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
