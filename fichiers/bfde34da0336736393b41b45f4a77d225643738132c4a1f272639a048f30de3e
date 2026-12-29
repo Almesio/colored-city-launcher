@@ -88,7 +88,8 @@ const actions = {
             await Optimisations.textures({ instance: path.join(Config.getInstanceDirectory(), Config.getSelectedServer()), mc: MC,
                 stateFile: path.join(path.dirname(Settings.file), 'textures.json'), say: text => { preparing = text; refresh() } })
         } catch (err) { console.warn('Textures connectées non installées, on réessaiera au prochain lancement', err) }
-        for (const groupe of ['mobilier', 'ambiance', 'amis', 'film']) {
+        Optimisations.retirer({ instance: path.join(Config.getInstanceDirectory(), Config.getSelectedServer()), dossier: path.dirname(Settings.file) })
+        for (const groupe of ['mobilier', 'ambiance']) {
             try {
                 await Optimisations[groupe]({ instance: path.join(Config.getInstanceDirectory(), Config.getSelectedServer()), mc: MC,
                     stateFile: path.join(path.dirname(Settings.file), groupe + '.json'), say: text => { preparing = text; refresh() } })

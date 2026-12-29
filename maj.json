@@ -1,12 +1,8 @@
 {
- "numero": 125,
+ "numero": 126,
  "socle": 1,
  "notes": [
-  "Flashback : filme ta partie avec Échap, « Filmer la partie », et revois-la avec « Mes films » sur l'écran titre",
-  "Menu : plus de traînées ni de lueur blanche après avoir réduit la fenêtre",
-  "Essential : invite tes amis dans ton monde, bouton « Inviter des amis » dans le menu Échap",
-  "Lettres : nouvelle interface, une feuille pour le royaume et une pour la cité",
-  "Lettres : on écrit au prénom et au nom du personnage, plus au pseudo"
+  "Essential et Flashback sont retirés du launcher"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -470,8 +466,8 @@
    "taille": 1778
   },
   "app/assets/js/optimisations.js": {
-   "sha256": "5562568334899f52fade24650ac38e903d1878f56ac233a416dff838ce8dfed3",
-   "taille": 10523
+   "sha256": "c38b49af366590d7c07e38ff71ff1d5022e275b1908be771f0c35d32dbdfffaa",
+   "taille": 9303
   },
   "app/assets/js/preloader.js": {
    "sha256": "ae9aba3561e4e67d1234f6f5522e449837a277248d610be7ad38059347be6496",
@@ -486,8 +482,8 @@
    "taille": 6377
   },
   "app/assets/js/scripts/home.js": {
-   "sha256": "17cf1748147ec501bfd11bd504f9c5a2e057106950c561cfa206c6f9a65c06d3",
-   "taille": 25788
+   "sha256": "bfde34da0336736393b41b45f4a77d225643738132c4a1f272639a048f30de3e",
+   "taille": 25924
   },
   "app/assets/js/scripts/landing.js": {
    "sha256": "414c73bbc33b2be377736a3479d875f92d5e3c756270ebb92efc3e6855f97ee4",
@@ -722,7 +718,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "5fb3cf33863b31e9c2d11fd91692df1a31651acc9d4a81d4fd42bf88a8f830a5",
+   "sha256": "b2ee5723dafcf30ce5560cee2d2fa10914c2694051eade56dff522ed783d155b",
    "taille": 30
   },
   "app/waiting.ejs": {

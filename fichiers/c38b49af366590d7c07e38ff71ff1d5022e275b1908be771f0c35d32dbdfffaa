@@ -2,7 +2,7 @@
 // Rien n'est jamais bloquant. Un mod incompatible avec ceux déjà présents n'est pas installé, et si le jeu plante
 // au premier essai, tout ce qui vient d'être ajouté est désactivé au lancement suivant.
 const fs = require('fs'), path = require('path')
-const got = require('got'), AdmZip = require('adm-zip')
+const AdmZip = require('adm-zip')
 const { matches, versions, newestFirst, fetchVersion, write, web } = require('./shaders')
 
 const OPTIMISATIONS = [
@@ -74,39 +74,20 @@ exports.mobilier = options => exports.install({ ...options, ...MOBILIER })
 const AMBIANCE = { titre: 'Ambiance', liste: ['effective'], versions: { effective: '2.4.8' }, attente: 0 }
 exports.ambiance = options => exports.install({ ...options, ...AMBIANCE })
 
-/** Essential : ouvrir son monde à ses amis, sans serveur. À part, pour qu'un souci n'enlève rien d'autre. */
-const AMIS = { titre: 'Jouer entre amis', liste: ['essential'], attente: 0 }
-exports.amis = async options => {
-    const ajoutes = await exports.install({ ...options, ...AMIS })
-    if (fs.readdirSync(path.join(options.instance, 'mods')).some(f => /^essential[-_ ].*\.jar$/i.test(f))) reglerEssential(options.instance)
-    return ajoutes
-}
-
-/** Flashback : filmer sa partie, la revoir et en tirer des vidéos. Environ 200 Mo : le téléchargement montre où il en est, et n'est coupé que si plus rien n'arrive. */
-const FILM = { titre: 'Flashback', liste: ['flashback'], attente: 0 }
-exports.film = options => {
-    const say = options.say || (() => {})
-    const file = url => {
-        const envoi = got(url, { headers: { 'user-agent': 'ColoredCity-Launcher/1.0' }, timeout: { connect: 10000, socket: 30000 }, retry: { limit: 1 }, responseType: 'buffer', resolveBodyOnly: true })
-        let dit = 0
-        envoi.on('downloadProgress', ({ percent, transferred }) => {
-            if (Date.now() - dit < 400) return
-            dit = Date.now()
-            say(`Flashback : ${percent > 0 ? Math.floor(percent * 100) + ' %' : Math.round(transferred / 1e6) + ' Mo'}`)
-        })
-        return envoi
+/** Essential et Flashback ont été fournis de la v123 à la v125, puis retirés. On n'enlève que ce que le launcher avait mis ; les films déjà enregistrés (dossier « flashback ») restent. */
+exports.retirer = ({ instance, dossier }) => {
+    for (const groupe of ['amis', 'film']) {
+        const etat = path.join(dossier, groupe + '.json')
+        if (!fs.existsSync(etat)) continue
+        try {
+            for (const nom of Object.values(JSON.parse(fs.readFileSync(etat, 'utf8')).fichiers || {})) {
+                if (!/^(essential|flashback)[\w .+-]*\.jar$/i.test(nom)) continue
+                for (const f of [nom, nom + '.disabled']) fs.rmSync(path.join(instance, 'mods', f), { force: true })
+            }
+            if (groupe === 'amis') for (const f of ['', '.meta']) fs.rmSync(path.join(instance, 'essential', 'Essential (fabric_1.21.1).jar' + f), { force: true })
+            fs.rmSync(etat, { force: true })
+        } catch (err) { console.warn(groupe + ' : retrait remis au prochain lancement', err) }
     }
-    return exports.install({ net: { json: web.json, file }, ...options, ...FILM })
-}
-
-/** Ses touches C, I, G et R sont déjà celles du zoom, des gestes, de l'itinéraire… ; ses boutons tomberaient sur l'enseigne du menu. Écrit une seule fois : le joueur peut tout changer ensuite. */
-function reglerEssential(instance) {
-    const file = path.join(instance, 'options.txt')
-    const text = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : 'version:3955\n'
-    const libres = ['ZOOM', 'SCREENSHOT_MANAGER', 'MENU_ACCESS', 'EMOTE_WHEEL'].map(n => `key_keybind.name.${n}:`).filter(k => !text.includes(k))
-    if (libres.length) fs.writeFileSync(file, text.replace(/\r?\n?$/, '\n') + libres.map(k => `${k}key.keyboard.unknown\n`).join(''))
-    const config = path.join(instance, 'essential', 'config.toml')
-    if (!fs.existsSync(config)) write(config, '[general.experience]\nessential_menu_layout = 2\n')
 }
 
 exports.install = async function ({ instance, stateFile, mc, say = () => {}, net = web, pause = 2500, titre = 'Optimisation du jeu', liste: MODS = OPTIMISATIONS, versions: voulues = {}, attente = SEMAINE }) {
