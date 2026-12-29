@@ -1,12 +1,10 @@
 {
- "numero": 97,
+ "numero": 98,
  "socle": 1,
  "notes": [
-  "Le hibou porte aussi les lettres, comme la huppe",
-  "Lettre cachetée en main : les hiboux proches viennent la chercher",
-  "École de magie : un hibou ou une huppe vous apporte une lettre",
-  "Accepter, refuser ou répondre plus tard, sous 2 jours",
-  "Menu du maître du jeu : un onglet École pour inviter les joueurs"
+  "Lettre de l'école de magie : un sceau à briser et un rouleau enchanté",
+  "Accepter la fait s'envoler, refuser la fait brûler",
+  "Hibou messager : la lettre au bec dans son style"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -581,9 +579,9 @@
    "sha256": "87c00cc488384c3a33462017cbf18bb9c5dceffa730210e37384544b2403d0e9",
    "taille": 67206
   },
-  "app/assets/mods/ecole-1.0.0.jar": {
-   "sha256": "f5baa411ea8a1de4a0629f58f30a2f96a3ab9e4e7bcb36a4fbb2e1acb670262c",
-   "taille": 190765
+  "app/assets/mods/ecole-1.1.0.jar": {
+   "sha256": "8907a652922b7fa6a3e99281329decfec23d0897ba4fdcaaa206a1d134505014",
+   "taille": 243635
   },
   "app/assets/mods/entreprise-1.3.0.jar": {
    "sha256": "b8ebbe478048ad149c5c10f0992e10080181294ebba369f360afa008d249bea0",
@@ -710,7 +708,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "547d92f552c20e19bd6f9e2462c39ba12f8ce9e43e10f1461d44836f4c21d491",
+   "sha256": "0aaa223dcb353b44d9c53b9fea983af19d84f7885797cf4eedc4eba190ae88ee",
    "taille": 29
   },
   "app/waiting.ejs": {
