@@ -1,14 +1,11 @@
 {
- "numero": 118,
+ "numero": 119,
  "socle": 1,
  "notes": [
-  "Pelle médiévale : fer, bois et cuir, dans le style du luth",
-  "Briquetier : il faut une hotte pour récolter le sable et l'argile",
-  "Hotte : elle porte aussi le sable, et on voit ce qu'il y a dedans une fois posée",
-  "Zones vivantes : papillons et petits oiseaux qui animent un lieu",
-  "Filet à papillons : attrape-les, ou crée une zone",
-  "Arrivées et départs : une carte avec le visage du joueur, à la place de la ligne jaune",
-  "Création : nouvelles images pour le royaume médiéval et la cité du désert"
+  "Courrier : appelle ton oiseau avec le menu X, le hibou au royaume, la huppe au désert",
+  "Lettres : écris le pseudo et ton message, sans papier",
+  "Joueur absent : sa lettre lui est apportée quand il revient",
+  "Bouton Répondre sur les lettres reçues"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -603,9 +600,9 @@
    "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
    "taille": 6460053
   },
-  "app/assets/mods/faune-1.5.2.jar": {
-   "sha256": "9b45d12d15b6db62f2ae29573605e1f90fd41c7c812471c067c7d6698bf1b99d",
-   "taille": 1288572
+  "app/assets/mods/faune-1.6.0.jar": {
+   "sha256": "0a983f09eef8cede5f0d78c2449a60f8822ad5b4234d50a08820ff8686452f2b",
+   "taille": 1314541
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -651,9 +648,9 @@
    "sha256": "6a85d9acf378d4761ef2669ec401517a78ac63ba9bac46d30e050e85f4ab81c2",
    "taille": 1550120
   },
-  "app/assets/mods/roue-1.2.0.jar": {
-   "sha256": "86931e7fe2c713f2fea484dc7134f6659ba95e5394d75c55125ade827f041216",
-   "taille": 101885
+  "app/assets/mods/roue-1.3.0.jar": {
+   "sha256": "4e1b7c45c7f83679a153b9490a861f6741f2f7d9a01767b897e5d548580d91e4",
+   "taille": 103700
   },
   "app/assets/mods/royaume-1.10.1.jar": {
    "sha256": "63476f1c75cd526dce786f8dbfb71eb480a8825ab6afa8794e5d1b8d6c824017",
@@ -724,7 +721,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "7d2da43c7b0c97725db20d1cac58174137bbcf7a440a46f41eddb57c8199691f",
+   "sha256": "a51d5f293b5982c9a550a2b3ba2b2ec246a27e8d3b57dd21fe07b0148512b9f1",
    "taille": 30
   },
   "app/waiting.ejs": {
