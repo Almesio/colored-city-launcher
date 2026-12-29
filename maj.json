@@ -1,7 +1,8 @@
 {
- "numero": 101,
+ "numero": 102,
  "socle": 1,
  "notes": [
+  "Aspiration : à l'abri sous un toit, c'est le sol qui s'ouvre et avale le joueur",
   "Création du personnage : enfant, adolescent, adulte ou personne âgée",
   "Choix du lieu d'arrivée : royaume médiéval ou cité du désert",
   "Plus de profession à la création",
@@ -548,9 +549,9 @@
    "sha256": "dfb8fbe60ef2abec32565e9e80c49fcdab7d5a98d2fe0b263c916cec2ada79ad",
    "taille": 3412
   },
-  "app/assets/mods/ambiance-1.9.1.jar": {
-   "sha256": "4a8ba0b6b5dcdb3c6d1500ced5609d24804ee77427ed8a8f420d66fd1367d166",
-   "taille": 6880756
+  "app/assets/mods/ambiance-1.10.0.jar": {
+   "sha256": "e30e73fd8952b842c6daca3009e6ccb5ff16c1763425d8aaf75b5816caa52375",
+   "taille": 6897502
   },
   "app/assets/mods/annonces-1.0.0.jar": {
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
@@ -713,7 +714,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "95384de59d44ab88625b649dff0c976d5f05fba579d7480b98affc2cfa15197f",
+   "sha256": "c9b2dcc0245fe44872be23d866f3941455ee6e43ad60942aa6201055ccec3d31",
    "taille": 30
   },
   "app/waiting.ejs": {
