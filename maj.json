@@ -1,15 +1,8 @@
 {
- "numero": 137,
+ "numero": 138,
  "socle": 1,
  "notes": [
-  "Métier de cuisinier : les grands plats lui sont réservés, et il les réussit de mieux en mieux",
-  "Carnet de recettes : la carte, les ingrédients et tes progrès",
-  "Cuisine : tout en français, une seule marmite et un seul fourneau, et plus aucun effet sur les plats",
-  "Tenue du bouffon du roi : bonnet à grelots, pourpoint, chausses et poulaines",
-  "Cadran en diptyque : une horloge de poche qui donne l'heure du jeu",
-  "Grande refonte de la création de personnage : visages deux fois plus fins",
-  "Cheveux, barbes, nez, oreilles et bijoux en relief",
-  "Yeux, sourcils, nez, bouche, cicatrices, rides, carrure et couleurs libres à régler"
+  "Zones de mobs : F8 pour choisir où des mobs apparaissent, lesquels et combien (maîtres)"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -688,6 +681,10 @@
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
    "taille": 749582
   },
+  "app/assets/mods/zonesmobs-1.0.0.jar": {
+   "sha256": "d4a6969db540b4758494d4aec59e936c93b2760273a575fa38462eec53e7a155",
+   "taille": 82448
+  },
   "app/assets/sons/glitch1.ogg": {
    "sha256": "52b0594a9802de57cc33626901bffa79a7b0aae4fc126a335f40a9c350a0f2be",
    "taille": 6216
@@ -737,7 +734,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "f9c19d5e8ed828f81145137ba76f5e658140d86d4ae9cf05f3f6a426982d0cfe",
+   "sha256": "f51d3215a11c7ef33543ffadd945cf7c839fe5a171f858a545d250aef47d4f1b",
    "taille": 30
   },
   "app/waiting.ejs": {
