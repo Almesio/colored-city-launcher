@@ -1,14 +1,14 @@
 {
- "numero": 165,
+ "numero": 166,
  "socle": 1,
  "notes": [
+  "Désert, jardinier : chadouf, rigoles où l’eau coule, faucille, natte de séchage, couffin, sangle",
+  "Désert, sirops : mortier, bassine sur son feu, fontaine à porter sur le dos, gobelets",
+  "Lettre au roi : une vraie couronne en relief",
   "Pêche facile : le poisson ferré ne s'échappe plus",
   "Nouveau carnet du pêcheur",
   "Récolter et planter : tes deux mains à l'écran",
-  "Factures : raison libre, et tu paies d'où tu veux, menu X",
-  "Messe : la dinde dorée apparaît, côté médiéval",
-  "Carnets et tableau des métiers : seulement le royaume",
-  "Le vieux pêcheur est là pour tout le monde"
+  "Factures : raison libre, et tu paies d'où tu veux, menu X"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -559,9 +559,9 @@
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
    "taille": 113445
   },
-  "app/assets/mods/ateliers-1.2.0.jar": {
-   "sha256": "da01763962a5715fa75313b9911cd1b6bc47c66dc78da89b8e4e0003b1b1c2be",
-   "taille": 5958717
+  "app/assets/mods/ateliers-1.3.0.jar": {
+   "sha256": "bdd557a79626a4a4598c3da268286c66d85d120adf8a2bb6fdc83ee2ac343a41",
+   "taille": 7074581
   },
   "app/assets/mods/banque-2.5.1.jar": {
    "sha256": "a813d593458fcb8dcd0f1df085993be84d6a49a08311b79e801e19d7eb20ef2f",
@@ -631,9 +631,9 @@
    "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
    "taille": 6460053
   },
-  "app/assets/mods/faune-1.10.0.jar": {
-   "sha256": "a52a80864d58d73ab76b274273a0bf094d0214a258f248cb350df11144d199b9",
-   "taille": 1906943
+  "app/assets/mods/faune-1.10.1.jar": {
+   "sha256": "e5a5b76cd80911a8013243aa38048cc122304bbd4757aa76ffd6590ae3930824",
+   "taille": 2060811
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -780,7 +780,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "c383075988dcef5602926c24f4838a1967c42e10840707e880c8c4449773d5e1",
+   "sha256": "87a5c563095c0b955f2d8e93b25622935f113a5dd8ed4cca842057c47055877f",
    "taille": 30
   },
   "app/waiting.ejs": {
