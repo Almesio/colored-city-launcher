@@ -1,7 +1,8 @@
 {
- "numero": 142,
+ "numero": 143,
  "socle": 1,
  "notes": [
+  "Corrigé : le jeu pouvait se figer pendant le réveil à la connexion",
   "Au bord des lacs : grenouilles, araignées d'eau et canards, seuls, en couple ou la maman avec ses petits",
   "Pour l'équipe : F9 ouvre le menu des animaux, pour régler toutes les zones au même endroit",
   "Objets de métier : forge, enclume, épouvantail, charrette, tonneau, tajine, four en terre et d'autres",
@@ -551,9 +552,9 @@
    "sha256": "dfb8fbe60ef2abec32565e9e80c49fcdab7d5a98d2fe0b263c916cec2ada79ad",
    "taille": 3412
   },
-  "app/assets/mods/ambiance-1.11.0.jar": {
-   "sha256": "42a7caa271068b2420410c084794005d60f3c5862c1ca1be1e69f5209cbd4781",
-   "taille": 6920851
+  "app/assets/mods/ambiance-1.11.1.jar": {
+   "sha256": "5b0e2bb9b62bb7456a80cefe8c3c025ae5c4e99f18a456f7a436a313e242c141",
+   "taille": 6922797
   },
   "app/assets/mods/annonces-1.0.0.jar": {
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
@@ -635,9 +636,9 @@
    "sha256": "db8e3ff0ec9ef9318b892ccc4e78c0cd78fcdd23d9ab90af16d47600bfb2be7a",
    "taille": 18073599
   },
-  "app/assets/mods/intro-1.6.0.jar": {
-   "sha256": "77d6badc0b435cc30939dc985f748520d9cd2e91247ba3bd880a5bb8bb8718e7",
-   "taille": 19863049
+  "app/assets/mods/intro-1.6.1.jar": {
+   "sha256": "f587577999c04054a39775715682ac2bda5d5609772494c727c8a76116bfc953",
+   "taille": 19822037
   },
   "app/assets/mods/kingdomcats-1.0.0.jar": {
    "sha256": "e33f7fd971e84bcb9b6302d0661437ebbf6394ae47c469f6ebb1775a65e01fbd",
@@ -744,7 +745,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "6be54e7e815f08ddf938fa7eacd252ebfcd98a7442b9722f9ca865cbf2145d00",
+   "sha256": "c0bbb946824b7f1b9a8885a0d4a8a3fe82f2aa8740fb4997e10b98896d42da80",
    "taille": 30
   },
   "app/waiting.ejs": {
