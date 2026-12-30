@@ -1,17 +1,14 @@
 {
- "numero": 152,
+ "numero": 153,
  "socle": 1,
  "notes": [
+  "Brasserie : cuve, alambic, pressoir à vis, moulin à grain, fûts, bouteilles, cruche et caisse",
+  "Le petit fût se porte sur le dos ou se charge dans la charrette",
+  "Tenue de brasseur : bonnet et tablier de cuir",
   "Cuisine de la cité du désert : 22 plats au tajine, au couscoussier, au four en terre et au service à thé, avec un carnet aux couleurs du souk",
   "Planche à découper : elle ne coupe plus que de la nourriture, et seulement au couteau",
   "Marmite : 19 plats retirés",
-  "Fermier : pois chiches, menthe, safran, dattiers, oliviers et amandiers",
-  "Arrosoir et chope : ta main les tient vraiment, ils ne flottent plus",
-  "Fermier : un carnet pour cultiver tout ce dont le cuisinier a besoin, du chou au riz",
-  "Bûcheron et mineur : pommes, champignons et baies de grotte à rapporter au cuisinier",
-  "Cuisine : les morceaux du boucher servent directement, et le carnet dit chez quel métier trouver ce qui manque",
-  "Cuisine : un nouveau panneau guide chaque étape à la marmite, au four, à la planche…, à la place des anciens livres",
-  "Carnet de recettes : « Suivre cette recette » garde ta liste de courses à l'écran"
+  "Fermier : pois chiches, menthe, safran, dattiers, oliviers et amandiers"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -562,9 +559,9 @@
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
    "taille": 113445
   },
-  "app/assets/mods/ateliers-1.0.1.jar": {
-   "sha256": "169647f2a1b9fffd484e32e42d851a0f8a4f18b862323be12f8ab7eb5386432a",
-   "taille": 2534243
+  "app/assets/mods/ateliers-1.1.0.jar": {
+   "sha256": "a8d8bfa38ef613274a59bca20043ab75d22cba7328c2a48672353b26f62428c5",
+   "taille": 4234804
   },
   "app/assets/mods/banque-2.5.1.jar": {
    "sha256": "a813d593458fcb8dcd0f1df085993be84d6a49a08311b79e801e19d7eb20ef2f",
@@ -593,6 +590,10 @@
   "app/assets/mods/cour-1.10.1.jar": {
    "sha256": "597851c2ed957f856d74416e181af1f3450b18cec8ca13a7b3f5555cb2fb6ab1",
    "taille": 5774526
+  },
+  "app/assets/mods/cuisinier-1.2.0.jar": {
+   "sha256": "e4272794c01f6ab3857e68cf1befba6502a4c054074ecb19fd070b9edd6ba819",
+   "taille": 455025
   },
   "app/assets/mods/culte-1.1.1.jar": {
    "sha256": "f1f1f6d36e200f8a36837702fb4023b9b5da3e55089f7a436bbfce13379526f3",
@@ -653,6 +654,10 @@
   "app/assets/mods/medecine-1.0.1.jar": {
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
    "taille": 108378
+  },
+  "app/assets/mods/metiers-1.2.0.jar": {
+   "sha256": "8291268a20626bdea6bbb09a3cdd84f8f2d04e0821f75233511f07871c6b2bc6",
+   "taille": 415509
   },
   "app/assets/mods/objets-1.12.2.jar": {
    "sha256": "8157a2bdec07b46596bad9fbb44c2f7fdfce323d2d92d8ae7b7509e7ceefccda",
@@ -743,7 +748,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "66fc2df8ff54b6f4cec302e6473870f3c432466b44c208e6469de737710be029",
+   "sha256": "b79563559b1211488f9738350111c9833873065b86714c807378c02ae5aca6b6",
    "taille": 30
   },
   "app/waiting.ejs": {
@@ -753,14 +758,6 @@
   "app/welcome.ejs": {
    "sha256": "6b3ecf200b90c7864ba98346fb3597af63a5766921ea9cd90e8705a8f93e1ea2",
    "taille": 1128
-  },
-  "app/assets/mods/metiers-1.2.0.jar": {
-   "sha256": "8291268a20626bdea6bbb09a3cdd84f8f2d04e0821f75233511f07871c6b2bc6",
-   "taille": 415509
-  },
-  "app/assets/mods/cuisinier-1.2.0.jar": {
-   "sha256": "e4272794c01f6ab3857e68cf1befba6502a4c054074ecb19fd070b9edd6ba819",
-   "taille": 455025
   }
  }
 }
