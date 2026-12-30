@@ -1,16 +1,16 @@
 {
- "numero": 147,
+ "numero": 149,
  "socle": 1,
  "notes": [
+  "Fermier : un carnet pour cultiver tout ce dont le cuisinier a besoin, du chou au riz",
+  "Bûcheron et mineur : pommes, champignons et baies de grotte à rapporter au cuisinier",
+  "Cuisine : les morceaux du boucher servent directement, et le carnet dit chez quel métier trouver ce qui manque",
   "Cuisine : un nouveau panneau guide chaque étape à la marmite, au four, à la planche…, à la place des anciens livres",
   "Carnet de recettes : « Suivre cette recette » garde ta liste de courses à l'écran",
   "Bûcheron : troncs entièrement refaits, avec écorce en relief, branches, et une entaille qui se creuse sous la hache",
   "Corrigé : le jeu pouvait refuser de démarrer si tu avais joué avec la version 141",
   "Mineur et bûcheron : des gisements et des troncs à frapper, qui repoussent tout seuls",
-  "Forgeron : chauffe la pièce à la forge, martèle-la en rythme, puis trempe-la",
-  "Fermier et tavernier : la faux, l'arrosoir, l'épouvantail et le tonneau servent enfin",
-  "Corrigé : le jeu pouvait se figer pendant le réveil à la connexion",
-  "Au bord des lacs : grenouilles, araignées d'eau et canards, seuls, en couple ou la maman avec ses petits"
+  "Forgeron : chauffe la pièce à la forge, martèle-la en rythme, puis trempe-la"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -742,7 +742,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "851c3dfe6e624f74d744dcadd9e906d4d432dec646ba617321b33396927c525d",
+   "sha256": "0ce946ee4003dcd684c864043c38d50730bda81f0e6da22008a4337bd757e7fe",
    "taille": 30
   },
   "app/waiting.ejs": {
@@ -753,13 +753,13 @@
    "sha256": "6b3ecf200b90c7864ba98346fb3597af63a5766921ea9cd90e8705a8f93e1ea2",
    "taille": 1128
   },
-  "app/assets/mods/metiers-1.0.1.jar": {
-   "sha256": "985f8f594021340e2ebdf6e3248d81806cd2aef35f68d34b05ce0e2f59580de2",
-   "taille": 398800
+  "app/assets/mods/cuisinier-1.1.1.jar": {
+   "sha256": "e0dd75c2038a461a28e5ec050c27d74349579578677a32559dc895bba5bc3d49",
+   "taille": 136156
   },
-  "app/assets/mods/cuisinier-1.1.0.jar": {
-   "sha256": "fb443bc17c5855e47117a4b3e40815b8b4e7e9e08c5783c4d1ea19c9cb48d51e",
-   "taille": 127886
+  "app/assets/mods/metiers-1.1.0.jar": {
+   "sha256": "62611d3525a0005a29a5973d52a23d60b3640f5c775b4bce5aaf5502a3757149",
+   "taille": 415132
   }
  }
 }
