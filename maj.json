@@ -1,14 +1,9 @@
 {
- "numero": 153,
+ "numero": 154,
  "socle": 1,
  "notes": [
-  "Brasserie : cuve, alambic, pressoir à vis, moulin à grain, fûts, bouteilles, cruche et caisse",
-  "Le petit fût se porte sur le dos ou se charge dans la charrette",
-  "Tenue de brasseur : bonnet et tablier de cuir",
-  "Cuisine de la cité du désert : 22 plats au tajine, au couscoussier, au four en terre et au service à thé, avec un carnet aux couleurs du souk",
-  "Planche à découper : elle ne coupe plus que de la nourriture, et seulement au couteau",
-  "Marmite : 19 plats retirés",
-  "Fermier : pois chiches, menthe, safran, dattiers, oliviers et amandiers"
+  "Pêche à la main : monte ta canne pièce par pièce (accroupi + clic droit), lance, ferre et fatigue le poisson",
+  "Carnet du pêcheur : tes prises, tes records et ton niveau de pêche"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -635,6 +630,10 @@
    "sha256": "db8e3ff0ec9ef9318b892ccc4e78c0cd78fcdd23d9ab90af16d47600bfb2be7a",
    "taille": 18073599
   },
+  "app/assets/mods/handson_fishing-1.4.1-fabric.1.jar": {
+   "sha256": "e5e2be6f53ca0f6b0441e8207eecf843ab0cad39451bc92f6a37f093ec672b15",
+   "taille": 4009179
+  },
   "app/assets/mods/intro-1.6.1.jar": {
    "sha256": "f587577999c04054a39775715682ac2bda5d5609772494c727c8a76116bfc953",
    "taille": 19822037
@@ -748,7 +747,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "b79563559b1211488f9738350111c9833873065b86714c807378c02ae5aca6b6",
+   "sha256": "8ea668affaf26a648aa5058d91f0fa97a9e20481ce1a7635e14039adaafbebcd",
    "taille": 30
   },
   "app/waiting.ejs": {
