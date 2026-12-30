@@ -1,16 +1,17 @@
 {
- "numero": 157,
+ "numero": 159,
  "socle": 1,
  "notes": [
+  "Carnets du fermier et du brasseur : même livre qui s'ouvre",
+  "Fermier : on s'accroupit pour planter sa graine",
+  "Chaque plante se récolte à sa façon : faux, couteau, arracher ou cueillir",
+  "Le carnet de recettes quitte la main et s'ouvre devant toi, ses pages se tournent",
   "Nouveau métier, le brasseur : cervoise, hydromel, cidre, vin et eau-de-vie, commandes et livraisons",
   "Cité du désert : le marchand de sirops, ses jus, ses sirops et son eau de rose",
   "Fermier du royaume ou du désert : à chacun ses cultures, plus la vigne et le houblon",
   "L'arrosoir a un réservoir : remplis-le à l'eau",
   "Nouveaux carnets de métier : de vrais petits livres en cuir, turquoise et laiton pour la cité du désert",
-  "Six races de lapins, chacune avec son caractère, dans le menu des animaux (F9) et en objets à poser",
-  "Un lapin tué revient au bout de 30 minutes",
-  "Pêche à la main : monte ta canne pièce par pièce (accroupi + clic droit), lance, ferre et fatigue le poisson",
-  "Carnet du pêcheur : tes prises, tes records et ton niveau de pêche"
+  "Six races de lapins, chacune avec son caractère, dans le menu des animaux (F9) et en objets à poser"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -746,7 +747,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "0e199c2009c26adbc5635811b224d581ad245e86ba99acd756809baca6f5c62e",
+   "sha256": "0b96d035c0757acbe117af66e78f27869e0826fec873b2fa477fb5d649b8055e",
    "taille": 30
   },
   "app/waiting.ejs": {
@@ -757,13 +758,13 @@
    "sha256": "6b3ecf200b90c7864ba98346fb3597af63a5766921ea9cd90e8705a8f93e1ea2",
    "taille": 1128
   },
-  "app/assets/mods/cuisinier-1.2.1.jar": {
-   "sha256": "e3727914205278ecafac2e25e149790826b84a97ba42cdaaaf36533a3bedaacc",
-   "taille": 460301
+  "app/assets/mods/cuisinier-1.2.2.jar": {
+   "sha256": "2f77e787dff5c1e629cc6bf8d5fce9e95c6c550c1920887404611620e868f02b",
+   "taille": 512747
   },
-  "app/assets/mods/metiers-1.3.0.jar": {
-   "sha256": "1e8d32fe270ad576ac2fe26945b884cdf18e532d8e65d5d0a7a03f5e7ba6529c",
-   "taille": 560300
+  "app/assets/mods/metiers-1.4.0.jar": {
+   "sha256": "23d043ef409c6aa17eb463c87dc8299065d64c7c1afbde478f60ad9bf1473641",
+   "taille": 686005
   }
  }
 }
