@@ -1,7 +1,8 @@
 {
- "numero": 168,
+ "numero": 169,
  "socle": 1,
  "notes": [
+  "Cinématiques (maître du jeu, F10) : enregistre-toi et ton personnage rejoue la scène, plusieurs rôles possibles, la caméra peut te suivre",
   "Le vieux fermier : il accueille les nouveaux et achète la récolte",
   "Chacun garde ses plantations : personne d'autre ne peut les casser",
   "Récolte : une pièce, ou deux avec un peu de chance",
@@ -586,9 +587,9 @@
    "sha256": "ff5bdf1d226b5d6840d5751407257a6ed467b5c916c6078f096b009ce8eaa981",
    "taille": 138066
   },
-  "app/assets/mods/cinematiques-1.0.0.jar": {
-   "sha256": "06d631bac0c42cdc7605ed2c23b0514a5927ac0ba2b80cbfba494a8b1a725f94",
-   "taille": 90207
+  "app/assets/mods/cinematiques-1.2.0.jar": {
+   "sha256": "6b3a0305612d1f9787f38aeb470478c9343a2c6f7d0a1da1040c6759d63792e7",
+   "taille": 138835
   },
   "app/assets/mods/coloredcity-1.12.0.jar": {
    "sha256": "21bd2ede3efdb8921ee5c27f96e5a8842cc30d65a62f5d995c57a3a8e2d52429",
@@ -787,7 +788,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "a1419d5423ae1d373ed3c7e1135f73128b8f5a66aa10578d78fbe6fd5ec4c039",
+   "sha256": "98df466bf7c68d144a3b400bb23ba8161139805298030497b7d15f182dc92a7d",
    "taille": 30
   },
   "app/waiting.ejs": {
