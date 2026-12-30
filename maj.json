@@ -1,10 +1,9 @@
 {
- "numero": 172,
+ "numero": 173,
  "socle": 1,
  "notes": [
-  "Réanimer un joueur devient une vraie scène : à genoux, massage du cœur, souffle, et il se relève",
-  "Le médecin et le blessé la suivent avec une caméra de film, les autres la voient sur place",
-  "Nouveau fermier : moustache, bretelles et grande fourche",
+  "Fermier redessiné dans le style des autres PNJ : chapeau à épi de blé, foulard rouge, grande fourche",
+  "Réanimation : une vraie scène, à genoux, massage du cœur, souffle, et il se relève",
   "Plante d'un autre : un message dit à qui elle appartient",
   "Terre labourée solide, hiboux du courrier intouchables"
  ],
@@ -633,9 +632,9 @@
    "sha256": "0ced4cbdc5b05ee36e3fde5b673b88f34e2a0febca09ee0fb1521534c1415e79",
    "taille": 2068515
   },
-  "app/assets/mods/fermage-1.1.0.jar": {
-   "sha256": "98f19ab5786f8e786dd04e6888a108689d84e7f3877e2555f2c8ec95d103000b",
-   "taille": 123209
+  "app/assets/mods/fermage-1.1.1.jar": {
+   "sha256": "9aa4dd0d771a6255813ca8ccf9c80e7ff289abafa6cb5085cdcd3eed40809715",
+   "taille": 105433
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -790,7 +789,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "b8661ea09e525e8cfe38b9e06755b971545b529836f3a49fea52372241fc7552",
+   "sha256": "60387a708074f9b8c86c9a2e64c4c67fbfaa8e9b62000d2fa2b868e9c3b2273c",
    "taille": 30
   },
   "app/waiting.ejs": {
