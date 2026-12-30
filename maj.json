@@ -1,7 +1,12 @@
 {
- "numero": 155,
+ "numero": 157,
  "socle": 1,
  "notes": [
+  "Nouveau métier, le brasseur : cervoise, hydromel, cidre, vin et eau-de-vie, commandes et livraisons",
+  "Cité du désert : le marchand de sirops, ses jus, ses sirops et son eau de rose",
+  "Fermier du royaume ou du désert : à chacun ses cultures, plus la vigne et le houblon",
+  "L'arrosoir a un réservoir : remplis-le à l'eau",
+  "Nouveaux carnets de métier : de vrais petits livres en cuir, turquoise et laiton pour la cité du désert",
   "Six races de lapins, chacune avec son caractère, dans le menu des animaux (F9) et en objets à poser",
   "Un lapin tué revient au bout de 30 minutes",
   "Pêche à la main : monte ta canne pièce par pièce (accroupi + clic droit), lance, ferre et fatigue le poisson",
@@ -588,10 +593,6 @@
    "sha256": "597851c2ed957f856d74416e181af1f3450b18cec8ca13a7b3f5555cb2fb6ab1",
    "taille": 5774526
   },
-  "app/assets/mods/cuisinier-1.2.0.jar": {
-   "sha256": "e4272794c01f6ab3857e68cf1befba6502a4c054074ecb19fd070b9edd6ba819",
-   "taille": 455025
-  },
   "app/assets/mods/culte-1.1.1.jar": {
    "sha256": "f1f1f6d36e200f8a36837702fb4023b9b5da3e55089f7a436bbfce13379526f3",
    "taille": 717957
@@ -655,10 +656,6 @@
   "app/assets/mods/medecine-1.0.1.jar": {
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
    "taille": 108378
-  },
-  "app/assets/mods/metiers-1.2.0.jar": {
-   "sha256": "8291268a20626bdea6bbb09a3cdd84f8f2d04e0821f75233511f07871c6b2bc6",
-   "taille": 415509
   },
   "app/assets/mods/objets-1.12.2.jar": {
    "sha256": "8157a2bdec07b46596bad9fbb44c2f7fdfce323d2d92d8ae7b7509e7ceefccda",
@@ -749,7 +746,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "235cf07579c3a9e75bd7c95ee1791f0cb3669020c62f25e0329a7f3c9d26a8b8",
+   "sha256": "0e199c2009c26adbc5635811b224d581ad245e86ba99acd756809baca6f5c62e",
    "taille": 30
   },
   "app/waiting.ejs": {
@@ -759,6 +756,14 @@
   "app/welcome.ejs": {
    "sha256": "6b3ecf200b90c7864ba98346fb3597af63a5766921ea9cd90e8705a8f93e1ea2",
    "taille": 1128
+  },
+  "app/assets/mods/cuisinier-1.2.1.jar": {
+   "sha256": "e3727914205278ecafac2e25e149790826b84a97ba42cdaaaf36533a3bedaacc",
+   "taille": 460301
+  },
+  "app/assets/mods/metiers-1.3.0.jar": {
+   "sha256": "1e8d32fe270ad576ac2fe26945b884cdf18e532d8e65d5d0a7a03f5e7ba6529c",
+   "taille": 560300
   }
  }
 }
