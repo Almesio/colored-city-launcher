@@ -1,15 +1,12 @@
 {
- "numero": 161,
+ "numero": 162,
  "socle": 1,
  "notes": [
-  "Fermier : on plante une graine à la fois",
-  "Barque de pêcheur médiévale : deux places, deux rames et un coffre à poissons au milieu",
-  "Carnets du fermier et du brasseur : même livre qui s'ouvre",
-  "Fermier : on s'accroupit pour planter sa graine",
-  "Chaque plante se récolte à sa façon : faux, couteau, arracher ou cueillir",
-  "Le carnet de recettes quitte la main et s'ouvre devant toi, ses pages se tournent",
-  "Nouveau métier, le brasseur : cervoise, hydromel, cidre, vin et eau-de-vie, commandes et livraisons",
-  "Cité du désert : le marchand de sirops, ses jus, ses sirops et son eau de rose"
+  "Pêche plus simple : une seule canne, déjà montée, à acheter au pêcheur",
+  "Le pêcheur achète le poisson, sauf si un cuisinier est en ville",
+  "Carnet du pêcheur donné à l'arrivée, avec ta collection de poissons",
+  "Clic droit sur une fleur pour la cueillir ; quatre fleurs font un bouquet",
+  "La Sainte Dinde appelle le royaume à la messe"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -572,6 +569,10 @@
    "sha256": "e343a55202e29174d458c8dd22869199a84e4bc1ea3bcd7a581c1d21b74b7cd8",
    "taille": 619595
   },
+  "app/assets/mods/bouquets-1.0.0.jar": {
+   "sha256": "15d442f9e3b0b2229ec5530eab115ce8e4fdffb905c05368344dce64504699ab",
+   "taille": 31804
+  },
   "app/assets/mods/briquetier-1.2.3.jar": {
    "sha256": "c1f96c7a0f9ebc4a641c79300e21108eadc8fc3970e63ae9aebf2ae53419cc26",
    "taille": 2093634
@@ -640,9 +641,9 @@
    "sha256": "db8e3ff0ec9ef9318b892ccc4e78c0cd78fcdd23d9ab90af16d47600bfb2be7a",
    "taille": 18073599
   },
-  "app/assets/mods/handson_fishing-1.4.1-fabric.1.jar": {
-   "sha256": "e5e2be6f53ca0f6b0441e8207eecf843ab0cad39451bc92f6a37f093ec672b15",
-   "taille": 4009179
+  "app/assets/mods/handson_fishing-1.4.1-fabric.2.jar": {
+   "sha256": "0d1e2554d965bef03e53b62f0b2328e6aaf781e2dd9d688b462910c8a76bf209",
+   "taille": 3985897
   },
   "app/assets/mods/intro-1.6.1.jar": {
    "sha256": "f587577999c04054a39775715682ac2bda5d5609772494c727c8a76116bfc953",
@@ -664,6 +665,14 @@
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
    "taille": 108378
   },
+  "app/assets/mods/messe-1.0.0.jar": {
+   "sha256": "13c0167332e0c9587a6fd88e14232a1b3d2b03ce0de14dc627129275152065f2",
+   "taille": 222150
+  },
+  "app/assets/mods/metiers-1.4.1.jar": {
+   "sha256": "d540f3fb47f5b182405990515c541459b529a818d46d0aa703fb9cfb2259e979",
+   "taille": 685512
+  },
   "app/assets/mods/objets-1.12.2.jar": {
    "sha256": "8157a2bdec07b46596bad9fbb44c2f7fdfce323d2d92d8ae7b7509e7ceefccda",
    "taille": 9879171
@@ -671,6 +680,10 @@
   "app/assets/mods/paysage-1.0.0.jar": {
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
    "taille": 2246589
+  },
+  "app/assets/mods/pecherie-1.0.0.jar": {
+   "sha256": "20ebd48449f62792621edafdb65fae9ad1c8945b8f919eb0f0ba11cce94e3d64",
+   "taille": 52374
   },
   "app/assets/mods/registre-2.1.0.jar": {
    "sha256": "b703bf3cd282ff0f8c52e423ff334726544bf5ac14aac8342ccae6357f05f28e",
@@ -753,7 +766,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "95bed4865da2c41c2e215f78175b5c28800de2da3d10ca44be4dfca2ecdd696f",
+   "sha256": "9db62c0ff2551c45a13f145cd420445f1080c14053ce3e9148a51ad478097345",
    "taille": 30
   },
   "app/waiting.ejs": {
@@ -763,10 +776,6 @@
   "app/welcome.ejs": {
    "sha256": "6b3ecf200b90c7864ba98346fb3597af63a5766921ea9cd90e8705a8f93e1ea2",
    "taille": 1128
-  },
-  "app/assets/mods/metiers-1.4.1.jar": {
-   "sha256": "d540f3fb47f5b182405990515c541459b529a818d46d0aa703fb9cfb2259e979",
-   "taille": 685512
   }
  }
 }
