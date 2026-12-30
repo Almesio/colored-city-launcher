@@ -1,7 +1,9 @@
 {
- "numero": 154,
+ "numero": 155,
  "socle": 1,
  "notes": [
+  "Six races de lapins, chacune avec son caractère, dans le menu des animaux (F9) et en objets à poser",
+  "Un lapin tué revient au bout de 30 minutes",
   "Pêche à la main : monte ta canne pièce par pièce (accroupi + clic droit), lance, ferre et fatigue le poisson",
   "Carnet du pêcheur : tes prises, tes records et ton niveau de pêche"
  ],
@@ -614,9 +616,9 @@
    "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
    "taille": 6460053
   },
-  "app/assets/mods/faune-1.8.0.jar": {
-   "sha256": "a84be4f7182d40837ff8eebdc7c13550d8819810bd888e6c286ca15064c3c1ea",
-   "taille": 1645851
+  "app/assets/mods/faune-1.9.0.jar": {
+   "sha256": "125aef451a58b162527064a279e9a18663ffae4746a234a2a96d71d6a48b3f8f",
+   "taille": 1902451
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -747,7 +749,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "8ea668affaf26a648aa5058d91f0fa97a9e20481ce1a7635e14039adaafbebcd",
+   "sha256": "235cf07579c3a9e75bd7c95ee1791f0cb3669020c62f25e0329a7f3c9d26a8b8",
    "taille": 30
   },
   "app/waiting.ejs": {
