@@ -1,7 +1,8 @@
 {
- "numero": 160,
+ "numero": 161,
  "socle": 1,
  "notes": [
+  "Fermier : on plante une graine à la fois",
   "Barque de pêcheur médiévale : deux places, deux rames et un coffre à poissons au milieu",
   "Carnets du fermier et du brasseur : même livre qui s'ouvre",
   "Fermier : on s'accroupit pour planter sa graine",
@@ -663,10 +664,6 @@
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
    "taille": 108378
   },
-  "app/assets/mods/metiers-1.4.0.jar": {
-   "sha256": "23d043ef409c6aa17eb463c87dc8299065d64c7c1afbde478f60ad9bf1473641",
-   "taille": 686005
-  },
   "app/assets/mods/objets-1.12.2.jar": {
    "sha256": "8157a2bdec07b46596bad9fbb44c2f7fdfce323d2d92d8ae7b7509e7ceefccda",
    "taille": 9879171
@@ -756,7 +753,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "1e41de924dc60aacf9c3e2fb6e809ef3f5da799834c4ef420a72c980b8a4c504",
+   "sha256": "95bed4865da2c41c2e215f78175b5c28800de2da3d10ca44be4dfca2ecdd696f",
    "taille": 30
   },
   "app/waiting.ejs": {
@@ -766,6 +763,10 @@
   "app/welcome.ejs": {
    "sha256": "6b3ecf200b90c7864ba98346fb3597af63a5766921ea9cd90e8705a8f93e1ea2",
    "taille": 1128
+  },
+  "app/assets/mods/metiers-1.4.1.jar": {
+   "sha256": "d540f3fb47f5b182405990515c541459b529a818d46d0aa703fb9cfb2259e979",
+   "taille": 685512
   }
  }
 }
