@@ -1,7 +1,8 @@
 {
- "numero": 132,
+ "numero": 133,
  "socle": 1,
  "notes": [
+  "Sceptre de la Sainte Dinde : bien tenu dans la main, et la Dinde apparaît un peu plus loin",
   "Magie : le bâton d'apprenti est maintenant une vieille branche tordue, tout en bois",
   "Cuisine à la main : marmite, poêle, planche à découper, hachoir et four s'utilisent directement dans le monde, sans menu"
  ],
@@ -578,9 +579,9 @@
    "sha256": "028f240c5cc9d7867509ecb6ca7d8cd3fede6daaaceaadab38b99cdb4016de86",
    "taille": 5173390
   },
-  "app/assets/mods/culte-1.1.0.jar": {
-   "sha256": "63fdcc609bec65116098608ff3249c09bd9ee8da2eed79042a86f9f48f1993f0",
-   "taille": 717948
+  "app/assets/mods/culte-1.1.1.jar": {
+   "sha256": "f1f1f6d36e200f8a36837702fb4023b9b5da3e55089f7a436bbfce13379526f3",
+   "taille": 717957
   },
   "app/assets/mods/depecage-1.2.0.jar": {
    "sha256": "87c00cc488384c3a33462017cbf18bb9c5dceffa730210e37384544b2403d0e9",
@@ -723,7 +724,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "97a4b914a23b31b02c464616d24a660d1a4a0e99caff3464b4004e52c1afd93f",
+   "sha256": "2d3b773521ad453704b4ee6add22b04fad62024a8c17c644bfc34e1246c4e55f",
    "taille": 30
   },
   "app/waiting.ejs": {
