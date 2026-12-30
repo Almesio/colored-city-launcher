@@ -1,13 +1,14 @@
 {
- "numero": 164,
+ "numero": 165,
  "socle": 1,
  "notes": [
-  "Cinématiques en jeu (maître du jeu, touche F10) : pose des points de caméra, ajoute du texte, essaie, puis lance pour tous",
-  "Tableau des métiers : la liste, les patrons, et ta candidature au roi par hibou",
-  "Lettres : un onglet pour écrire au roi",
-  "Souk : étal, jarre à robinet, alambic oriental, carafe, tenues de fermier et de marchand de sirops",
-  "Pêche plus simple : une seule canne, déjà montée, à acheter au pêcheur",
-  "Le pêcheur achète le poisson, sauf si un cuisinier est en ville"
+  "Pêche facile : le poisson ferré ne s'échappe plus",
+  "Nouveau carnet du pêcheur",
+  "Récolter et planter : tes deux mains à l'écran",
+  "Factures : raison libre, et tu paies d'où tu veux, menu X",
+  "Messe : la dinde dorée apparaît, côté médiéval",
+  "Carnets et tableau des métiers : seulement le royaume",
+  "Le vieux pêcheur est là pour tout le monde"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -570,9 +571,9 @@
    "sha256": "e343a55202e29174d458c8dd22869199a84e4bc1ea3bcd7a581c1d21b74b7cd8",
    "taille": 619595
   },
-  "app/assets/mods/bouquets-1.0.0.jar": {
-   "sha256": "15d442f9e3b0b2229ec5530eab115ce8e4fdffb905c05368344dce64504699ab",
-   "taille": 31804
+  "app/assets/mods/bouquets-1.1.0.jar": {
+   "sha256": "8edb02112540d48bc94119526d383bfad92d2dcc69761a210497ae1acfce0c17",
+   "taille": 41932
   },
   "app/assets/mods/briquetier-1.2.3.jar": {
    "sha256": "c1f96c7a0f9ebc4a641c79300e21108eadc8fc3970e63ae9aebf2ae53419cc26",
@@ -602,9 +603,9 @@
    "sha256": "597851c2ed957f856d74416e181af1f3450b18cec8ca13a7b3f5555cb2fb6ab1",
    "taille": 5774526
   },
-  "app/assets/mods/cuisinier-1.2.2.jar": {
-   "sha256": "2f77e787dff5c1e629cc6bf8d5fce9e95c6c550c1920887404611620e868f02b",
-   "taille": 512747
+  "app/assets/mods/cuisinier-1.2.3.jar": {
+   "sha256": "be804c5e62b27ad432b251ae74975086962160390335ddafc4346f81eda62829",
+   "taille": 501150
   },
   "app/assets/mods/culte-1.1.1.jar": {
    "sha256": "f1f1f6d36e200f8a36837702fb4023b9b5da3e55089f7a436bbfce13379526f3",
@@ -618,9 +619,9 @@
    "sha256": "60bea894759f64f5545ea7065018f5ba48f121cfd2a1cd453f46802a2b827c26",
    "taille": 246540
   },
-  "app/assets/mods/entreprise-1.4.0.jar": {
-   "sha256": "dae376435022d188aa3ce8cf62908efca23a9fbf8beed77ffee1f6a1639c42e5",
-   "taille": 1394932
+  "app/assets/mods/entreprise-1.5.0.jar": {
+   "sha256": "abb7bf333bda3d919e093261c2342103a95b790350ffcc66e2b3af1e7c4d5a84",
+   "taille": 1398019
   },
   "app/assets/mods/essai-1.0.0.jar": {
    "sha256": "6bc5916b787b3de7baf70305aca7c10d1b8d2ce97bab3b06507368fd4e3566b8",
@@ -646,9 +647,9 @@
    "sha256": "db8e3ff0ec9ef9318b892ccc4e78c0cd78fcdd23d9ab90af16d47600bfb2be7a",
    "taille": 18073599
   },
-  "app/assets/mods/handson_fishing-1.4.1-fabric.2.jar": {
-   "sha256": "0d1e2554d965bef03e53b62f0b2328e6aaf781e2dd9d688b462910c8a76bf209",
-   "taille": 3985897
+  "app/assets/mods/handson_fishing-1.4.1-fabric.3.jar": {
+   "sha256": "33dc6d5728af3849ca47a4f8834f64ff4464fdd531ee6b38ed5986eda5232290",
+   "taille": 3985823
   },
   "app/assets/mods/intro-1.6.1.jar": {
    "sha256": "f587577999c04054a39775715682ac2bda5d5609772494c727c8a76116bfc953",
@@ -670,13 +671,13 @@
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
    "taille": 108378
   },
-  "app/assets/mods/messe-1.0.0.jar": {
-   "sha256": "13c0167332e0c9587a6fd88e14232a1b3d2b03ce0de14dc627129275152065f2",
-   "taille": 222150
+  "app/assets/mods/messe-1.1.0.jar": {
+   "sha256": "e0716a013645353b0d42cc902a87c4d27efd353da0fffbfd6641b8bdd1c5f67d",
+   "taille": 235712
   },
-  "app/assets/mods/metiers-1.4.1.jar": {
-   "sha256": "d540f3fb47f5b182405990515c541459b529a818d46d0aa703fb9cfb2259e979",
-   "taille": 685512
+  "app/assets/mods/metiers-1.4.2.jar": {
+   "sha256": "2b8db84874de0abc5ed76b4fb171a0178a320e66852928e57f2363feff9aec41",
+   "taille": 674903
   },
   "app/assets/mods/objets-1.12.2.jar": {
    "sha256": "8157a2bdec07b46596bad9fbb44c2f7fdfce323d2d92d8ae7b7509e7ceefccda",
@@ -686,9 +687,13 @@
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
    "taille": 2246589
   },
-  "app/assets/mods/pecherie-1.0.0.jar": {
-   "sha256": "20ebd48449f62792621edafdb65fae9ad1c8945b8f919eb0f0ba11cce94e3d64",
-   "taille": 52374
+  "app/assets/mods/pecherie-1.1.0.jar": {
+   "sha256": "3cbea0777ce000577c6184732fed61128cf93300a1e16a0a08f37d314e16e213",
+   "taille": 98458
+  },
+  "app/assets/mods/pecheur-1.0.0.jar": {
+   "sha256": "4c47753360c4e096fa8c20b13aa315cbc5b3c63ffbf1558871be1c13ea711fa0",
+   "taille": 44568
   },
   "app/assets/mods/registre-2.1.0.jar": {
    "sha256": "b703bf3cd282ff0f8c52e423ff334726544bf5ac14aac8342ccae6357f05f28e",
@@ -714,9 +719,9 @@
    "sha256": "2db79eb1391531954a35dd691bd94739d3c8c8087e167e8a482e928297056ae0",
    "taille": 590621
   },
-  "app/assets/mods/tableau-1.0.0.jar": {
-   "sha256": "00324f836f93609a5d1bad460760f5db5c821b5da28fd42f34db3e49afbcfbe6",
-   "taille": 50859
+  "app/assets/mods/tableau-1.0.1.jar": {
+   "sha256": "5a3e3633e23f3b84a56c9894b91b0eed3ad7a0a932c1f1fc15e50c844b02144e",
+   "taille": 49576
   },
   "app/assets/mods/telescope-1.0.1.jar": {
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
@@ -775,7 +780,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "1f8761725eb05d33601d88e4f57f87672c8628ac757ea7576347b517b9f210ca",
+   "sha256": "c383075988dcef5602926c24f4838a1967c42e10840707e880c8c4449773d5e1",
    "taille": 30
   },
   "app/waiting.ejs": {
