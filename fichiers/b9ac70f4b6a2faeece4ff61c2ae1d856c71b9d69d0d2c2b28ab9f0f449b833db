@@ -1,0 +1,462 @@
+// Accueil ColoredCity : relie l'interface aux fonctions du launcher
+(() => {
+const fs = require('fs'), path = require('path')
+const { shell } = require('electron')
+const remote = require('@electron/remote')
+const Config = require('./assets/js/configmanager')
+const Settings = require('./assets/js/launchersettings')
+const Shaders = require('./assets/js/shaders')
+const Optimisations = require('./assets/js/optimisations')
+const { settings, MC } = Settings
+let preparing = ''
+const el = id => document.getElementById(id)
+const all = q => [...document.querySelectorAll(q)]
+const win = () => remote.getCurrentWindow()
+const root = document.documentElement
+const calm = matchMedia('(prefers-reduced-motion: reduce)')
+const ease = 'cubic-bezier(.22, 1, .36, 1)'
+const applyTheme = () => {
+    root.dataset.theme = settings.theme === 'clair' ? 'clair' : 'sombre'
+    const jour = settings.theme === 'clair', titre = jour ? 'Passer au crépuscule' : 'Passer au jour'
+    el('homeTheme').title = titre
+    el('homeTheme').setAttribute('aria-label', titre)
+    el('homeTheme').querySelector('img').src = `assets/images/ui/ic-${jour ? 'jour' : 'nuit'}.png`
+}
+applyTheme()
+const applySound = () => {
+    const muet = settings.sons === false, titre = muet ? 'Remettre les bruitages' : 'Couper les bruitages'
+    window.Glitch.silence(muet)
+    el('homeSon').title = titre
+    el('homeSon').setAttribute('aria-label', titre)
+    el('homeSon').querySelector('img').src = `assets/images/ui/ic-${muet ? 'muet' : 'son'}.png`
+}
+applySound()
+const busy = () => el('launch_details').style.display === 'flex'
+
+const tab = name => async () => {
+    await prepareSettings()
+    switchView(getCurrentView(), VIEWS.settings, 250, 250, () =>
+        settingsNavItemListener(document.querySelector(`.settingsNavItem[rSc="${name}"]`), false))
+}
+// Compare deux noms « mod-1.10.2.jar » par leur numéro de version
+const versionOf = f => (f.match(/-(\d+(?:\.\d+)*)\.jar$/)?.[1] ?? '0').split('.').map(Number)
+const newer = (a, b) => { const x = versionOf(a), y = versionOf(b); for (let i = 0; i < Math.max(x.length, y.length); i++) if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0); return false }
+// Installe les mods fournis (app/assets/mods) et remplace leurs anciennes versions, sans jamais revenir en arrière
+const installMods = () => {
+    try {
+        const from = path.join(__dirname, 'assets', 'mods')
+        const to = path.join(Config.getInstanceDirectory(), Config.getSelectedServer(), 'mods')
+        fs.mkdirSync(to, { recursive: true })
+        // l'ancienne barre d'objets est remplacée par le mod « royaume »
+        fs.readdirSync(to).filter(f => /^medievalhud-[\d.]+\.jar$/.test(f)).forEach(f => fs.unlinkSync(path.join(to, f)))
+        // comète réunie dans « ambiance », balade réunie dans « faune » (les deux ensemble empêchent le jeu de démarrer) ; « fanges » posé à la main sous un nom qui bloquerait ses mises à jour
+        for (const f of fs.readdirSync(to)) if (/^((comete|balade)-[\d.]+|fanges-1\.21\.1)\.jar(\.disabled)?$/.test(f)) fs.unlinkSync(path.join(to, f))
+        for (const jar of fs.readdirSync(from)) {
+            const prefix = jar.replace(/-[\d.]+\.jar$/, '-')
+            const present = fs.readdirSync(to).filter(f => f.startsWith(prefix) && /^\d/.test(f.slice(prefix.length)))
+            if (prefix !== 'paysage-' && present.some(f => f.endsWith('.disabled'))) continue // désactivé dans les paramètres ; les textures du royaume, elles, sont obligatoires
+            if (present.some(f => newer(f, jar))) { // une version plus récente est déjà là : on garde la plus haute
+                present.filter(f => present.some(g => newer(g, f))).forEach(f => fs.unlinkSync(path.join(to, f)))
+                continue
+            }
+            present.filter(f => f !== jar).forEach(f => fs.unlinkSync(path.join(to, f)))
+            fs.writeFileSync(path.join(to, jar), fs.readFileSync(path.join(from, jar)))
+        }
+    } catch (err) { console.error('Installation des mods impossible', err) }
+}
+const actions = {
+    play: async () => {
+        if (busy() || preparing) return
+        window.Glitch.bruit('murmure', .35)
+        window.Glitch.logo(380)
+        preparing = 'Préparation'
+        refresh()
+        installMods()
+        try {
+            await Shaders.install({ instance: path.join(Config.getInstanceDirectory(), Config.getSelectedServer()), mc: MC,
+                stateFile: path.join(path.dirname(Settings.file), 'shaders.json'), say: text => { preparing = text; refresh() } })
+        } catch (err) { console.warn('Shaders non installés, on réessaiera au prochain lancement', err) }
+        try {
+            await Optimisations.install({ instance: path.join(Config.getInstanceDirectory(), Config.getSelectedServer()), mc: MC,
+                stateFile: path.join(path.dirname(Settings.file), 'optimisations.json'), say: text => { preparing = text; refresh() } })
+        } catch (err) { console.warn('Optimisations non installées, on réessaiera au prochain lancement', err) }
+        try {
+            await Optimisations.contenu({ instance: path.join(Config.getInstanceDirectory(), Config.getSelectedServer()), mc: MC,
+                stateFile: path.join(path.dirname(Settings.file), 'contenu.json'), say: text => { preparing = text; refresh() } })
+        } catch (err) { console.warn('Armures non installées, on réessaiera au prochain lancement', err) }
+        try {
+            await Optimisations.textures({ instance: path.join(Config.getInstanceDirectory(), Config.getSelectedServer()), mc: MC,
+                stateFile: path.join(path.dirname(Settings.file), 'textures.json'), say: text => { preparing = text; refresh() } })
+        } catch (err) { console.warn('Textures connectées non installées, on réessaiera au prochain lancement', err) }
+        Optimisations.retirer({ instance: path.join(Config.getInstanceDirectory(), Config.getSelectedServer()), dossier: path.dirname(Settings.file) })
+        for (const groupe of ['mobilier', 'ambiance', 'cuisine']) {
+            try {
+                await Optimisations[groupe]({ instance: path.join(Config.getInstanceDirectory(), Config.getSelectedServer()), mc: MC,
+                    stateFile: path.join(path.dirname(Settings.file), groupe + '.json'), say: text => { preparing = text; refresh() } })
+            } catch (err) { console.warn(groupe + ' non installé, on réessaiera au prochain lancement', err) }
+        }
+        preparing = ''
+        el('launch_button').click()
+    },
+    mods: tab('settingsTabMods'),
+    settings: tab('settingsTabMinecraft'),
+    account: tab('settingsTabAccount'),
+    maj: () => installerMaj(),
+    chercher: () => chercherMaj(true),
+    version: () => { el('homeVersions').hidden = !el('homeVersions').hidden },
+    min: () => win().minimize(),
+    max: () => win().isFullScreen() ? win().setFullScreen(false) : win().isMaximized() ? win().unmaximize() : win().maximize(),
+    theme: () => {
+        const next = settings.theme === 'clair' ? 'sombre' : 'clair'
+        try { Settings.save({ theme: next }) } catch (err) { console.error('Thème non enregistré', err) }
+        applyTheme()
+    },
+    son: () => {
+        try { Settings.save({ sons: settings.sons === false }) } catch (err) { console.error('Réglage du son non enregistré', err) }
+        applySound()
+        if (settings.sons !== false) window.Glitch.incident('logo')
+    },
+    close: () => win().close()
+}
+all('#home [data-go]').forEach(b => b.addEventListener('click', () => actions[b.dataset.go]()))
+document.addEventListener('click', e => { if (!e.target.closest('#homeOutils')) el('homeVersions').hidden = true })
+
+// Ouverture : le logo rejoint sa place, le château se dévoile, le menu arrive
+window.revealLauncher = async home => {
+    const splash = el('loadingContainer'), logo = el('loadLogo'), place = el('homeLogo'), castle = document.querySelector('#homeView .fond')
+    if (!home || calm.matches) {
+        await splash.animate({ opacity: [1, 0] }, { duration: 450, easing: 'ease-out', fill: 'forwards' }).finished
+        splash.remove()
+        return window.Glitch.demarrer(pauseGlitch)
+    }
+    await Promise.all([castle, ...all('#home img')].map(i => i.decode())).catch(() => {})
+    // la corruption secoue le logo juste avant l'ouverture
+    window.Glitch.bruit('murmure', .3)
+    await window.Glitch.logo(420, logo)
+    const from = logo.getBoundingClientRect(), to = place.getBoundingClientRect()
+    splash.style.background = 'none'
+    splash.style.pointerEvents = 'none'
+    place.style.visibility = 'hidden'
+    el('loadLine').animate({ opacity: [1, 0] }, { duration: 200, fill: 'forwards' })
+    el('loadBack').animate({ opacity: [1, 0] }, { duration: 700, easing: 'ease-in-out', fill: 'forwards' })
+    el('homeView').animate({ scale: [1.18, 1] }, { duration: 1700, easing: ease })
+    const parts = [el('homePost'), ...all('#homeNav button'), el('homeCard')]
+    parts.forEach((part, i) => part.animate({ opacity: [0, 1], translate: ['-36px 0', '0 0'] }, { duration: 650, delay: 220 + i * 55, easing: ease, fill: 'backwards' }))
+    for (const [bas, delay] of [['homeMur', 150], ['homePied', 260]]) el(bas).animate({ translate: ['0 140%', '0 0'] }, { duration: 700, delay, easing: ease, fill: 'backwards' })
+    all('#homeGens .gens').forEach((g, i) => g.animate({ opacity: [0, 1], translate: ['60px 0', '0 0'] }, { duration: 600, delay: 520 + i * 110, easing: ease, fill: 'backwards' }))
+    el('homeGrimpeur').animate([{ opacity: 0, translate: '0 -40%', rotate: '24deg' }, { opacity: 1, translate: '0 0', rotate: '-14deg', offset: .35 }, { rotate: '8deg', offset: .6 }, { rotate: '-4deg', offset: .8 }, { rotate: '0deg' }], { duration: 1900, delay: 880, easing: 'ease-out', fill: 'backwards' })
+    await logo.animate({ transform: ['none', `translate(${to.x - from.x}px, ${to.y - from.y}px) scale(${to.width / from.width})`] },
+        { duration: 900, easing: 'cubic-bezier(.6, 0, .15, 1)', fill: 'forwards' }).finished
+    place.style.visibility = ''
+    splash.remove()
+    window.Glitch.demarrer(pauseGlitch)
+}
+const pauseGlitch = () => running() || busy() || !!preparing || getCurrentView() !== VIEWS.landing
+
+// Les images du serveur défilent en fondu
+const FONDS = ['baie', 'palais', 'foret', 'cathedrale']
+let vue = 0
+setInterval(() => {
+    if (document.hidden || !el('homeView').offsetParent && getCurrentView() !== VIEWS.landing) return
+    const [ici, autre] = all('#homeView .fond').sort((a, b) => (a.dataset.vu === '0') - (b.dataset.vu === '0'))
+    vue = (vue + 1) % FONDS.length
+    autre.src = `assets/images/ui/fond-${FONDS[vue]}.jpg`
+    autre.decode().then(() => { delete autre.dataset.vu; ici.dataset.vu = '0' }).catch(() => {})
+}, 16000)
+
+// Agrandir, réduire, plein écran (F11)
+window.addEventListener('resize', () => el('homeMax').setAttribute('aria-label', win().isMaximized() || win().isFullScreen() ? 'Restaurer' : 'Agrandir'))
+window.addEventListener('keydown', e => { if (e.key === 'F11') { e.preventDefault(); win().setFullScreen(!win().isFullScreen()) } })
+
+// Pages de droite : château, actualités, serveur
+const open = page => {
+    all('.homePage').forEach(p => { p.hidden = p.id !== page })
+    all('#homeNav [data-page]').forEach(b => b.dataset.page === page ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'))
+    if (page && !calm.matches) el(page).animate({ opacity: [0, 1], translate: ['0 14px', '0 0'] }, { duration: 320, easing: ease })
+    if (page === 'homeServers') { el('homeAddress').value = settings.serveur; el('homeAddress').focus() }
+}
+all('#home [data-page]').forEach(b => b.addEventListener('click', () => open(b.dataset.page)))
+
+const news = (Array.isArray(settings.actualites) ? settings.actualites : []).filter(n => n && n.titre)
+el('homeCard').querySelector('b').textContent = news[0]?.titre ?? settings.nom
+el('homeCard').querySelector('span').textContent = news[0]?.texte ?? settings.description
+for (const n of news) {
+    const article = document.createElement('article'), h = document.createElement('h2'), p = document.createElement('p')
+    h.textContent = n.titre
+    p.textContent = n.texte ?? ''
+    article.append(h, p)
+    el('homeNews').append(article)
+}
+if (!news.length) {
+    const p = document.createElement('p')
+    p.textContent = 'Aucune actualité pour le moment.'
+    el('homeNews').append(p)
+}
+if (/^https:\/\//.test(settings.discord)) {
+    const link = document.createElement('button')
+    link.className = 'link'
+    link.textContent = 'Rejoindre le Discord'
+    link.addEventListener('click', () => shell.openExternal(settings.discord))
+    el('homeNews').append(link)
+}
+el('homeVersion').querySelector('span').textContent = MC
+
+// Mises à jour : cherchées à l'ouverture puis toutes les 15 minutes, installées d'un clic (socle/maj.js)
+const { ipcRenderer: canal } = require('electron')
+const cadreMaj = el('homeMaj')
+let numero = '?', majEnCours = false
+try { numero = JSON.parse(fs.readFileSync(path.join(__dirname, 'version.json'), 'utf8')).numero } catch (err) { console.warn(err) }
+el('homeNumero').textContent = `Launcher version ${numero}`
+// une liste trop longue défile : le bas s'estompe tant qu'il reste à lire, et le clavier peut la parcourir
+const listeMaj = cadreMaj.querySelector('ul')
+const suiteMaj = () => {
+    listeMaj.toggleAttribute('data-suite', listeMaj.scrollHeight - listeMaj.clientHeight - listeMaj.scrollTop > 2)
+    listeMaj.tabIndex = listeMaj.scrollHeight > listeMaj.clientHeight + 1 ? 0 : -1
+}
+listeMaj.addEventListener('scroll', suiteMaj)
+new ResizeObserver(suiteMaj).observe(listeMaj)
+const montrerMaj = (titre, texte = '', bouton = '', notes = []) => {
+    cadreMaj.querySelector('b').textContent = titre
+    cadreMaj.querySelector('p').textContent = texte
+    cadreMaj.querySelector('button').textContent = bouton
+    cadreMaj.querySelector('ul').replaceChildren(...notes.map(n => { const li = document.createElement('li'); li.textContent = n; return li }))
+    cadreMaj.hidden = false
+    suiteMaj()
+}
+const poids = o => o < 1e6 ? `${Math.max(1, Math.round(o / 1e3))} Ko` : `${Math.round(o / 1e6)} Mo`
+// La liste en ligne est toute petite : on l'annonce dès qu'elle arrive. Le poids se calcule ensuite (toutes les empreintes à relire).
+const SOURCE_MAJ = 'https://raw.githubusercontent.com/Almesio/colored-city-launcher/main/maj.json'
+let verification = null
+/** Seuls les comptes Minecraft de la liste en ligne (acces.json) reçoivent les mises à jour. Les autres peuvent jouer avec leur version. */
+const SOURCE_ACCES = 'https://raw.githubusercontent.com/Almesio/colored-city-launcher/main/acces.json'
+async function autorise() {
+    let compte = null
+    try { compte = Config.getSelectedAccount() } catch { /* configuration pas encore chargée */ }
+    if (!compte || compte.type !== 'microsoft') return false
+    const { pseudos } = await (await fetch(`${SOURCE_ACCES}?t=${Date.now()}`, { cache: 'no-store', signal: AbortSignal.timeout(8000) })).json()
+    return Array.isArray(pseudos) && pseudos.some(p => String(p).toLowerCase() === String(compte.displayName).toLowerCase())
+}
+async function annoncerMaj() {
+    try {
+        if (!await autorise()) return
+        const m = await (await fetch(`${SOURCE_MAJ}?t=${Date.now()}`, { cache: 'no-store', signal: AbortSignal.timeout(8000) })).json()
+        let refusee = 0
+        try { refusee = JSON.parse(fs.readFileSync(path.join(process.env.APPDATA || require('os').homedir(), '.fabriclauncher', 'maj', 'etat.json'), 'utf8')).refusee } catch { /* aucune mise à jour refusée */ }
+        if (majEnCours || !cadreMaj.hidden || !Number.isInteger(m.numero) || !Number.isInteger(numero) || m.numero <= numero || m.numero === refusee) return
+        montrerMaj('Mise à jour disponible', '', 'Mettre à jour', (Array.isArray(m.notes) ? m.notes : []).map(String).slice(0, 6))
+    } catch (err) { console.warn('Annonce de mise à jour impossible', err) }
+}
+async function chercherMaj(demande) {
+    if (majEnCours) return
+    if (demande) { el('homeVersions').hidden = true; montrerMaj('Recherche…') }
+    try {
+        if (!await autorise()) {
+            if (majEnCours) return
+            if (demande) montrerMaj('Mises à jour réservées', 'Ce compte n’est pas sur la liste. Tu peux jouer avec ta version.', 'Fermer')
+            else cadreMaj.hidden = true
+            return
+        }
+        if (majEnCours) return
+        verification = canal.invoke('maj-verifier')
+        const m = await verification
+        if (majEnCours) return
+        if (m?.launcher) montrerMaj('Nouveau launcher', 'Cette mise à jour demande de télécharger le nouveau launcher. Demande-le sur le serveur.', '', m.notes)
+        else if (m) montrerMaj('Mise à jour disponible', '', `Mettre à jour, ${poids(m.taille)}`, m.notes)
+        else if (!demande) cadreMaj.hidden = true
+        else if (demande) { montrerMaj('Tout est à jour', `Tu as la version ${numero}.`); setTimeout(() => { if (cadreMaj.querySelector('b').textContent === 'Tout est à jour') cadreMaj.hidden = true }, 4000) }
+    } catch (err) {
+        console.warn('Mise à jour introuvable', err)
+        if (demande) montrerMaj('Recherche impossible', 'Vérifie ta connexion Internet.', 'Fermer')
+    }
+}
+async function installerMaj() {
+    if (majEnCours) return
+    if (cadreMaj.querySelector('button').textContent === 'Fermer') { cadreMaj.hidden = true; return }
+    if (running() || busy() || preparing) return montrerMaj('Mise à jour disponible', 'Ferme d’abord Minecraft.', 'Mettre à jour')
+    if (!await autorise().catch(() => false)) return chercherMaj(true)
+    if (majEnCours) return
+    majEnCours = true
+    preparing = 'Mise à jour'
+    refresh()
+    const jauge = cadreMaj.querySelector('i > i')
+    jauge.style.width = '0'
+    cadreMaj.dataset.cours = ''
+    montrerMaj('Mise à jour en cours', '0 %')
+    try { await verification } catch { /* l'installation dira ce qui ne va pas */ }
+    const avance = (_, v) => {
+        jauge.style.width = `${v * 100}%`
+        cadreMaj.querySelector('p').textContent = `${Math.round(v * 100)} %`
+    }
+    canal.on('maj-avance', avance)
+    try {
+        await canal.invoke('maj-installer')
+        canal.send('maj-relancer')
+    } catch (err) {
+        console.error('Mise à jour ratée', err)
+        majEnCours = false
+        preparing = ''
+        delete cadreMaj.dataset.cours
+        montrerMaj('Mise à jour interrompue', 'Rien n’a changé, tu peux jouer ou réessayer.', 'Réessayer')
+        await canal.invoke('maj-verifier').catch(() => {})
+    } finally { canal.removeListener('maj-avance', avance) }
+}
+let compteMaj = null // cherchées dès que le compte est connu, puis à chaque changement de compte
+setInterval(() => { if (!running() && cadreMaj.hidden) chercherMaj(false) }, 15 * 60000)
+el('homeVersions').querySelector('b').textContent = `Fabric ${MC}`
+
+// État réel du serveur
+let check = 0
+function show(text, on) {
+    for (const id of ['homeServer', 'homeCheck']) {
+        el(id).textContent = text
+        if (on === undefined) el(id).removeAttribute('data-on')
+        else el(id).dataset.on = on ? '1' : '0'
+    }
+}
+async function ping() {
+    const run = ++check
+    if (!settings.serveur) return show('Aucun serveur configuré')
+    const [host, port] = settings.serveur.split(':')
+    try {
+        const status = await Promise.race([
+            getServerStatus(767, host, Number(port) || 25565),
+            new Promise((_, fail) => setTimeout(() => fail(new Error('Délai dépassé')), 8000))
+        ])
+        if (run === check) show(`En ligne  •  ${status.players.online} / ${status.players.max} joueurs`, true)
+    } catch {
+        if (run === check) show('Serveur hors ligne', false)
+    }
+}
+el('homeForm').addEventListener('submit', e => {
+    e.preventDefault()
+    const address = el('homeAddress').value.trim().replace(/^[a-z]+:\/\//i, '').replace(/\/.*$/, '')
+    el('homeAddress').value = address
+    if (address && !/^[^\s:]+(:\d{1,5})?$/.test(address)) {
+        check++
+        return show('Adresse non valide. Exemple : play.exemple.fr', false)
+    }
+    try {
+        Settings.save({ serveur: address })
+        if (address) show('Adresse enregistrée, vérification du serveur…')
+        ping()
+    } catch (err) {
+        console.error(err)
+        show('L’adresse n’a pas pu être enregistrée. Vérifie l’accès au dossier du launcher.', false)
+    }
+})
+ping()
+setInterval(ping, 60000)
+
+// Session de test (temporaire) : un second jeu pour le fondateur, qui n'a qu'un compte. Il faut son compte Microsoft connecté ;
+// le personnage de test n'a pas de compte et n'entre que dans son monde solo, sur cet ordinateur (mod « essai »).
+const FONDATEURS = ['almesio']
+let jeuTest = null
+const enTest = () => jeuTest && jeuTest.exitCode === null && jeuTest.signalCode === null
+const peutTester = account => !!account && account.type === 'microsoft' && FONDATEURS.includes(String(account.displayName).toLowerCase())
+const uuidLocal = nom => {
+    const h = require('crypto').createHash('md5').update('OfflinePlayer:' + nom).digest()
+    h[6] = h[6] & 0x0f | 0x30
+    h[8] = h[8] & 0x3f | 0x80
+    return h.toString('hex')
+}
+// Les réglages du premier jeu, allégés : deux jeux tournent en même temps
+const preparerTest = (principal, dossier) => {
+    fs.mkdirSync(dossier, { recursive: true })
+    if (!fs.existsSync(path.join(dossier, 'options.txt'))) {
+        let o = ''
+        try { o = fs.readFileSync(path.join(principal, 'options.txt'), 'utf8') } catch { /* jamais lancé : réglages d'origine */ }
+        const force = { fullscreen: 'false', renderDistance: '6', simulationDistance: '5', maxFps: '40', pauseOnLostFocus: 'false', graphicsMode: '0', soundCategory_master: '0.3' }
+        const lignes = o.split(/\r?\n/).filter(l => l && !(l.split(':')[0] in force))
+        fs.writeFileSync(path.join(dossier, 'options.txt'), [...lignes, ...Object.entries(force).map(([k, v]) => `${k}:${v}`)].join('\n') + '\n')
+    }
+    if (!fs.existsSync(path.join(dossier, 'config')) && fs.existsSync(path.join(principal, 'config'))) fs.cpSync(path.join(principal, 'config'), path.join(dossier, 'config'), { recursive: true })
+    const iris = path.join(dossier, 'config', 'iris.properties')
+    if (fs.existsSync(iris)) fs.writeFileSync(iris, fs.readFileSync(iris, 'utf8').replace(/^enableShaders=.*$/m, 'enableShaders=false'))
+}
+const direTest = (texte, on) => {
+    el('homeTestEtat').textContent = texte
+    if (on === undefined) el('homeTestEtat').removeAttribute('data-on')
+    else el('homeTestEtat').dataset.on = on ? '1' : '0'
+}
+el('homeTestForm').addEventListener('submit', async e => {
+    e.preventDefault()
+    const nom = el('homeTestNom').value.trim(), compte = Config.getSelectedAccount()
+    if (!peutTester(compte)) return direTest('Connecte-toi d’abord avec ton compte Microsoft.', false)
+    if (!/^[A-Za-z0-9_]{3,16}$/.test(nom)) return direTest('3 à 16 lettres, chiffres ou _, sans espace ni accent.', false)
+    if (nom.toLowerCase() === compte.displayName.toLowerCase()) return direTest('Choisis un autre nom que le tien.', false)
+    if (enTest()) return direTest('La session de test est déjà ouverte.', false)
+    if (busy() || preparing) return direTest('Attends la fin de la préparation du jeu.', false)
+    if (!running()) return direTest('Lance d’abord ta partie avec Jouer.', false)
+    try {
+        direTest('Ouverture du deuxième jeu…', true)
+        const distro = await DistroAPI.getDistribution(), serv = distro.getServerById(Config.getSelectedServer())
+        const fabric = await new DistributionIndexProcessor(Config.getCommonDirectory(), distro, serv.rawServer.id).loadModLoaderVersionJson(serv)
+        const version = await new MojangIndexProcessor(Config.getCommonDirectory(), serv.rawServer.minecraftVersion).getVersionJson()
+        const pb = new ProcessBuilder(serv, version, fabric, { displayName: nom, uuid: uuidLocal(nom), accessToken: '0', type: 'legacy' }, remote.app.getVersion(), true)
+        preparerTest(pb.principal, pb.gameDir)
+        jeuTest = pb.build()
+        jeuTest.on('error', err => { console.error(err); direTest('Le deuxième jeu n’a pas pu s’ouvrir.', false) })
+        jeuTest.on('close', () => direTest('Session de test fermée.'))
+        direTest(`${nom} arrive. Entre dans ton monde solo, il t’y rejoindra.`, true)
+    } catch (err) {
+        console.error('Session de test', err)
+        direTest('Le deuxième jeu n’a pas pu s’ouvrir. Lance une fois ta partie avec Jouer, puis réessaie.', false)
+    }
+})
+
+// Temps de jeu, compté tant que le launcher reste ouvert
+const timeFile = path.join(path.dirname(Settings.file), 'playtime.json')
+let seconds = 0
+try { seconds = Number(JSON.parse(fs.readFileSync(timeFile, 'utf8')).seconds) || 0 } catch { /* première utilisation */ }
+let last = Date.now(), unsaved = 0
+const running = () => typeof proc !== 'undefined' && proc && proc.exitCode === null && proc.signalCode === null
+const save = () => { try { fs.writeFileSync(timeFile, JSON.stringify({ seconds: Math.round(seconds) })); unsaved = 0 } catch (err) { console.warn(err) } }
+window.addEventListener('beforeunload', () => { if (unsaved) save() })
+
+const play = el('homePlay'), label = play.querySelector('span'), bar = play.querySelector('i')
+let shownAccount
+setInterval(refresh, 250)
+refresh()
+
+function refresh() {
+    const now = Date.now(), inGame = running()
+    if (inGame) { seconds += (now - last) / 1000; unsaved += now - last }
+    if (unsaved > 30000 || (unsaved && !inGame)) save()
+    last = now
+
+    const on = busy() || !!preparing, pct = preparing ? '' : el('launch_progress_label').textContent.trim()
+    play.toggleAttribute('aria-disabled', on)
+    label.textContent = preparing ? `${preparing}…` : on ? `${el('launch_details_text').textContent}  ${pct}` : ''
+    bar.style.width = on && pct ? pct : '0'
+    el('homeReady').querySelector('span').textContent = on ? 'Préparation du jeu' : inGame ? 'En jeu' : 'Prêt à jouer'
+
+    let account = null
+    try { account = Config.getSelectedAccount() } catch { /* configuration pas encore chargée */ }
+    const min = Math.floor(seconds / 60)
+    el('homeTime').textContent = !account ? 'Non connecté' : min < 1 ? 'Connecté' : `Connecté  •  ${min < 60 ? `${min} min` : `${Math.floor(min / 60)} h ${String(min % 60).padStart(2, '0')}`} de jeu`
+    el('homeTime').dataset.on = account ? '1' : '0'
+    const key = account ? account.uuid + account.displayName : ''
+    if (key !== compteMaj) {
+        compteMaj = key
+        if (!majEnCours) {
+            cadreMaj.hidden = true
+            annoncerMaj()
+            chercherMaj(false)
+        }
+    }
+    if (key === shownAccount) return
+    shownAccount = key
+    el('homeNavTest').hidden = !peutTester(account)
+    if (!peutTester(account) && !el('homeTest').hidden) open('')
+    const name = account ? account.displayName : 'Joueur', head = el('homeHead')
+    el('homeName').textContent = name
+    head.textContent = name[0].toUpperCase()
+    if (account) {
+        const img = new Image()
+        img.alt = ''
+        img.onload = () => { if (shownAccount === key) head.replaceChildren(img) }
+        img.src = `https://mc-heads.net/avatar/${account.uuid}/64`
+    }
+}
+require('electron').ipcRenderer.send('maj-demarree') // l'écran est en place : cette version démarre bien
+})()
