@@ -1,7 +1,8 @@
 {
- "numero": 139,
+ "numero": 140,
  "socle": 1,
  "notes": [
+  "Failles du ciel : les secousses fissurent et brisent les vitres autour des joueurs, puis elles se recollent",
   "Création de personnage : retour à l'ancien style",
   "Nouveau : tu peux mettre la tête de ton propre skin sur ton personnage",
   "Créatif, Objets 3D : les vêtements ont leur catégorie"
@@ -547,9 +548,9 @@
    "sha256": "dfb8fbe60ef2abec32565e9e80c49fcdab7d5a98d2fe0b263c916cec2ada79ad",
    "taille": 3412
   },
-  "app/assets/mods/ambiance-1.10.0.jar": {
-   "sha256": "e30e73fd8952b842c6daca3009e6ccb5ff16c1763425d8aaf75b5816caa52375",
-   "taille": 6897502
+  "app/assets/mods/ambiance-1.11.0.jar": {
+   "sha256": "42a7caa271068b2420410c084794005d60f3c5862c1ca1be1e69f5209cbd4781",
+   "taille": 6920851
   },
   "app/assets/mods/annonces-1.0.0.jar": {
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
@@ -639,9 +640,9 @@
    "sha256": "8127114b8e9439b8ae524a9ffcc556da4774acd42e6aa5a34fb7f141346a976d",
    "taille": 470671
   },
-  "app/assets/mods/maitre-1.11.0.jar": {
-   "sha256": "30a321ed9823e24934ace97562bee8f054de77fed86496dd2ae6e153ba5a0ca8",
-   "taille": 77392
+  "app/assets/mods/maitre-1.12.0.jar": {
+   "sha256": "e8de6a329207b376091001848a307c466bd8cc6456534e108235b54495f6fedd",
+   "taille": 77543
   },
   "app/assets/mods/medecine-1.0.1.jar": {
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
@@ -736,7 +737,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "48687f1581890ca31326e054b4657aa287d15ed61860aa6b4904f708fa3ebc98",
+   "sha256": "5777fe66aaf5a5e61a0a3af599d1b7cf417a1a48c369ef0864ad6b907672728d",
    "taille": 30
   },
   "app/waiting.ejs": {
