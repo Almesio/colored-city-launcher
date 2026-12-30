@@ -1,7 +1,8 @@
 {
- "numero": 134,
+ "numero": 135,
  "socle": 1,
  "notes": [
+  "Cadran en diptyque : une horloge de poche qui donne l'heure du jeu",
   "Grande refonte de la création de personnage : visages deux fois plus fins",
   "Cheveux, barbes, nez, oreilles et bijoux en relief",
   "Yeux, sourcils, nez, bouche, cicatrices, rides, carrure et couleurs libres à régler"
@@ -567,6 +568,10 @@
    "sha256": "b5cc8f381d05c63a196c1b40522b8eaca6f2fc5d84f8b425fd13efa1cd27840b",
    "taille": 12271229
   },
+  "app/assets/mods/cadran-1.0.0.jar": {
+   "sha256": "ff5bdf1d226b5d6840d5751407257a6ed467b5c916c6078f096b009ce8eaa981",
+   "taille": 138066
+  },
   "app/assets/mods/coloredcity-1.12.0.jar": {
    "sha256": "21bd2ede3efdb8921ee5c27f96e5a8842cc30d65a62f5d995c57a3a8e2d52429",
    "taille": 6488022
@@ -724,7 +729,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "797197ba220cab835421b4a0af205c78e0d5d7ae0a604846997359db10fefca3",
+   "sha256": "14f237304b24574d4f4f02bcdeeca73f60e070720b598b972056c1301632a4ab",
    "taille": 30
   },
   "app/waiting.ejs": {
