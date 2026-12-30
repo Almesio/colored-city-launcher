@@ -1,10 +1,10 @@
 {
- "numero": 133,
+ "numero": 134,
  "socle": 1,
  "notes": [
-  "Sceptre de la Sainte Dinde : bien tenu dans la main, et la Dinde apparaît un peu plus loin",
-  "Magie : le bâton d'apprenti est maintenant une vieille branche tordue, tout en bois",
-  "Cuisine à la main : marmite, poêle, planche à découper, hachoir et four s'utilisent directement dans le monde, sans menu"
+  "Grande refonte de la création de personnage : visages deux fois plus fins",
+  "Cheveux, barbes, nez, oreilles et bijoux en relief",
+  "Yeux, sourcils, nez, bouche, cicatrices, rides, carrure et couleurs libres à régler"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -647,9 +647,9 @@
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
    "taille": 2246589
   },
-  "app/assets/mods/registre-1.9.4.jar": {
-   "sha256": "90142c699dd1abeae12c4204400268b4218bc9a0ab4e538b2168b33048c6d694",
-   "taille": 1553470
+  "app/assets/mods/registre-2.0.0.jar": {
+   "sha256": "1baabfe11daa4c04194d257d725d37fc457d0608d12e16add674b066c47a2af3",
+   "taille": 1593504
   },
   "app/assets/mods/roue-1.4.0.jar": {
    "sha256": "9708d557a48fe1b8dfaea3169423a8e8736ef6740ee031ae444d10ba603ab08d",
@@ -724,7 +724,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "2d3b773521ad453704b4ee6add22b04fad62024a8c17c644bfc34e1246c4e55f",
+   "sha256": "797197ba220cab835421b4a0af205c78e0d5d7ae0a604846997359db10fefca3",
    "taille": 30
   },
   "app/waiting.ejs": {
