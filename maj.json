@@ -1,14 +1,14 @@
 {
- "numero": 141,
+ "numero": 142,
  "socle": 1,
  "notes": [
+  "Au bord des lacs : grenouilles, araignées d'eau et canards, seuls, en couple ou la maman avec ses petits",
+  "Pour l'équipe : F9 ouvre le menu des animaux, pour régler toutes les zones au même endroit",
   "Objets de métier : forge, enclume, épouvantail, charrette, tonneau, tajine, four en terre et d'autres",
   "Six tenues de métier : mineur, bûcheron, forgeron, fermier, tavernier, cuisinier",
   "En balade, papillons près des fleurs et petits oiseaux près des arbres",
   "Tenue du bouffon retouchée",
-  "Failles du ciel : les secousses fissurent et brisent les vitres autour des joueurs, puis elles se recollent",
-  "Création de personnage : retour à l'ancien style",
-  "Nouveau : tu peux mettre la tête de ton propre skin sur ton personnage"
+  "Failles du ciel : les secousses fissurent et brisent les vitres autour des joueurs, puis elles se recollent"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -563,10 +563,6 @@
    "sha256": "e4312c0201206af30fd43981884f65862e41c85c846b8f236f949c973f528083",
    "taille": 2532584
   },
-  "app/assets/mods/balade-1.0.0.jar": {
-   "sha256": "ae6d2d9e029cff8566e2ca322a04d9a5b443fd459649f4a4c664c9bfe465aa28",
-   "taille": 7378
-  },
   "app/assets/mods/banque-2.5.1.jar": {
    "sha256": "a813d593458fcb8dcd0f1df085993be84d6a49a08311b79e801e19d7eb20ef2f",
    "taille": 1028871
@@ -623,9 +619,9 @@
    "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
    "taille": 6460053
   },
-  "app/assets/mods/faune-1.7.0.jar": {
-   "sha256": "157e31a6af956a4f5b5144c209dc361733324af639b1bf5500ccdf2f7640f9e9",
-   "taille": 1333501
+  "app/assets/mods/faune-1.8.0.jar": {
+   "sha256": "a84be4f7182d40837ff8eebdc7c13550d8819810bd888e6c286ca15064c3c1ea",
+   "taille": 1645851
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -748,7 +744,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "ae1069e340360c9ad7688e80d356fad63958ff0c39250b2b454bd2fdd5482529",
+   "sha256": "6be54e7e815f08ddf938fa7eacd252ebfcd98a7442b9722f9ca865cbf2145d00",
    "taille": 30
   },
   "app/waiting.ejs": {
