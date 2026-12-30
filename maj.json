@@ -1,15 +1,15 @@
 {
- "numero": 145,
+ "numero": 146,
  "socle": 1,
  "notes": [
+  "Bûcheron : troncs entièrement refaits, avec écorce en relief, branches, et une entaille qui se creuse sous la hache",
   "Corrigé : le jeu pouvait refuser de démarrer si tu avais joué avec la version 141",
   "Mineur et bûcheron : des gisements et des troncs à frapper, qui repoussent tout seuls",
   "Forgeron : chauffe la pièce à la forge, martèle-la en rythme, puis trempe-la",
   "Fermier et tavernier : la faux, l'arrosoir, l'épouvantail et le tonneau servent enfin",
   "Corrigé : le jeu pouvait se figer pendant le réveil à la connexion",
   "Au bord des lacs : grenouilles, araignées d'eau et canards, seuls, en couple ou la maman avec ses petits",
-  "Pour l'équipe : F9 ouvre le menu des animaux, pour régler toutes les zones au même endroit",
-  "Objets de métier : forge, enclume, épouvantail, charrette, tonneau, tajine, four en terre et d'autres"
+  "Pour l'équipe : F9 ouvre le menu des animaux, pour régler toutes les zones au même endroit"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -745,7 +745,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "d4eafe57d41b2fe1b4d96e74f0e615675663e519aec56c3d489757a152a06352",
+   "sha256": "b8a759a38dd5214bde8979ae54a2c9c7e2954151fb65afbcba76281d26da8df2",
    "taille": 30
   },
   "app/waiting.ejs": {
@@ -756,9 +756,9 @@
    "sha256": "6b3ecf200b90c7864ba98346fb3597af63a5766921ea9cd90e8705a8f93e1ea2",
    "taille": 1128
   },
-  "app/assets/mods/metiers-1.0.0.jar": {
-   "sha256": "ad3b39a2884c0641e2cdc2d1773df94067e9b3603a1728630b197aea80833762",
-   "taille": 192349
+  "app/assets/mods/metiers-1.0.1.jar": {
+   "sha256": "985f8f594021340e2ebdf6e3248d81806cd2aef35f68d34b05ce0e2f59580de2",
+   "taille": 398800
   }
  }
 }
