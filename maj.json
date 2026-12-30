@@ -1,14 +1,13 @@
 {
- "numero": 163,
+ "numero": 164,
  "socle": 1,
  "notes": [
+  "Cinématiques en jeu (maître du jeu, touche F10) : pose des points de caméra, ajoute du texte, essaie, puis lance pour tous",
   "Tableau des métiers : la liste, les patrons, et ta candidature au roi par hibou",
   "Lettres : un onglet pour écrire au roi",
   "Souk : étal, jarre à robinet, alambic oriental, carafe, tenues de fermier et de marchand de sirops",
   "Pêche plus simple : une seule canne, déjà montée, à acheter au pêcheur",
-  "Le pêcheur achète le poisson, sauf si un cuisinier est en ville",
-  "Carnet du pêcheur donné à l'arrivée, avec ta collection de poissons",
-  "Clic droit sur une fleur pour la cueillir ; quatre fleurs font un bouquet"
+  "Le pêcheur achète le poisson, sauf si un cuisinier est en ville"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -587,6 +586,10 @@
    "sha256": "ff5bdf1d226b5d6840d5751407257a6ed467b5c916c6078f096b009ce8eaa981",
    "taille": 138066
   },
+  "app/assets/mods/cinematiques-1.0.0.jar": {
+   "sha256": "06d631bac0c42cdc7605ed2c23b0514a5927ac0ba2b80cbfba494a8b1a725f94",
+   "taille": 90207
+  },
   "app/assets/mods/coloredcity-1.12.0.jar": {
    "sha256": "21bd2ede3efdb8921ee5c27f96e5a8842cc30d65a62f5d995c57a3a8e2d52429",
    "taille": 6488022
@@ -772,7 +775,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "93fc15a0aacc018a3d932a325c560cb07d0c053c0754947fc75f07e23ad1abdc",
+   "sha256": "1f8761725eb05d33601d88e4f57f87672c8628ac757ea7576347b517b9f210ca",
    "taille": 30
   },
   "app/waiting.ejs": {
