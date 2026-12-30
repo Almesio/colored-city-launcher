@@ -1,7 +1,9 @@
 {
- "numero": 170,
+ "numero": 171,
  "socle": 1,
  "notes": [
+  "Désert : le métier de jardinier de l'oasis se joue (eau, rigoles, dattiers à grimper, séchage au soleil, carnet)",
+  "Désert : le métier de marchand de sirops se joue (six sirops, vente à la fontaine ou à l'étal, payée en écus)",
   "Nouveau fermier : moustache, bretelles et grande fourche, il te salue",
   "Plante d'un autre : un message dit à qui elle appartient",
   "Sauter sur la terre labourée ne la casse plus",
@@ -557,9 +559,9 @@
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
    "taille": 113445
   },
-  "app/assets/mods/ateliers-1.3.1.jar": {
-   "sha256": "734e24677ca5dd64b76012c31d64e9344f15a11ef9f7332b1aa949f9bc942c9e",
-   "taille": 7046491
+  "app/assets/mods/ateliers-1.4.0.jar": {
+   "sha256": "5c52d73732e93f9b6b432b98b996e9db6f057d8facda4712ef3787eaa04b2b2e",
+   "taille": 7041345
   },
   "app/assets/mods/banque-2.5.1.jar": {
    "sha256": "a813d593458fcb8dcd0f1df085993be84d6a49a08311b79e801e19d7eb20ef2f",
@@ -685,6 +687,10 @@
    "sha256": "19124c743ad23abe4c9c3310437c09107a88735412b12ae0a70bfd724cda2d82",
    "taille": 39163
   },
+  "app/assets/mods/oasis-1.0.0.jar": {
+   "sha256": "094d4f6e540e9d65f0e68e1aaa36a0b9b578471ad1f61d838586aa754ab275fb",
+   "taille": 349735
+  },
   "app/assets/mods/objets-1.12.2.jar": {
    "sha256": "8157a2bdec07b46596bad9fbb44c2f7fdfce323d2d92d8ae7b7509e7ceefccda",
    "taille": 9879171
@@ -786,7 +792,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "4ec018eeb75124382725e1b7728f8e737dffc9ba51abd77fdb3aa270761fa36c",
+   "sha256": "977d31a7b14152e6cec447f89cad9bedf1ce46812184182a971ea2d4a6e15fde",
    "taille": 30
   },
   "app/waiting.ejs": {
