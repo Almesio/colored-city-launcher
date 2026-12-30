@@ -1,14 +1,14 @@
 {
- "numero": 166,
+ "numero": 167,
  "socle": 1,
  "notes": [
+  "Tableau des métiers : plus de taches noires sur le bois",
   "Désert, jardinier : chadouf, rigoles où l’eau coule, faucille, natte de séchage, couffin, sangle",
   "Désert, sirops : mortier, bassine sur son feu, fontaine à porter sur le dos, gobelets",
   "Lettre au roi : une vraie couronne en relief",
   "Pêche facile : le poisson ferré ne s'échappe plus",
   "Nouveau carnet du pêcheur",
-  "Récolter et planter : tes deux mains à l'écran",
-  "Factures : raison libre, et tu paies d'où tu veux, menu X"
+  "Récolter et planter : tes deux mains à l'écran"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -559,9 +559,9 @@
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
    "taille": 113445
   },
-  "app/assets/mods/ateliers-1.3.0.jar": {
-   "sha256": "bdd557a79626a4a4598c3da268286c66d85d120adf8a2bb6fdc83ee2ac343a41",
-   "taille": 7074581
+  "app/assets/mods/ateliers-1.3.1.jar": {
+   "sha256": "734e24677ca5dd64b76012c31d64e9344f15a11ef9f7332b1aa949f9bc942c9e",
+   "taille": 7046491
   },
   "app/assets/mods/banque-2.5.1.jar": {
    "sha256": "a813d593458fcb8dcd0f1df085993be84d6a49a08311b79e801e19d7eb20ef2f",
@@ -780,7 +780,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "87a5c563095c0b955f2d8e93b25622935f113a5dd8ed4cca842057c47055877f",
+   "sha256": "58392fe3a88d970011c818b2f67a0126b9befee535f2c329f2561d9f9d2a2003",
    "taille": 30
   },
   "app/waiting.ejs": {
