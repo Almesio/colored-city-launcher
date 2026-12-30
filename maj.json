@@ -1,7 +1,8 @@
 {
- "numero": 131,
+ "numero": 132,
  "socle": 1,
  "notes": [
+  "Magie : le bâton d'apprenti est maintenant une vieille branche tordue, tout en bois",
   "Cuisine à la main : marmite, poêle, planche à découper, hachoir et four s'utilisent directement dans le monde, sans menu"
  ],
  "fichiers": {
@@ -625,9 +626,9 @@
    "sha256": "e33f7fd971e84bcb9b6302d0661437ebbf6394ae47c469f6ebb1775a65e01fbd",
    "taille": 239621
   },
-  "app/assets/mods/magie-1.0.0.jar": {
-   "sha256": "d4922663fb08f5067140f110ac90b252ce9fec4c1b375127368ef9a67be08d78",
-   "taille": 471307
+  "app/assets/mods/magie-1.1.0.jar": {
+   "sha256": "8127114b8e9439b8ae524a9ffcc556da4774acd42e6aa5a34fb7f141346a976d",
+   "taille": 470671
   },
   "app/assets/mods/maitre-1.11.0.jar": {
    "sha256": "30a321ed9823e24934ace97562bee8f054de77fed86496dd2ae6e153ba5a0ca8",
@@ -722,7 +723,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "9e0a0d44fbef8b2196f40247df4b467ef5a1ce929df8196915f69d6b1bf98e48",
+   "sha256": "97a4b914a23b31b02c464616d24a660d1a4a0e99caff3464b4004e52c1afd93f",
    "taille": 30
   },
   "app/waiting.ejs": {
