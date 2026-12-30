@@ -1,7 +1,8 @@
 {
- "numero": 135,
+ "numero": 136,
  "socle": 1,
  "notes": [
+  "Tenue du bouffon du roi : bonnet à grelots, pourpoint, chausses et poulaines",
   "Cadran en diptyque : une horloge de poche qui donne l'heure du jeu",
   "Grande refonte de la création de personnage : visages deux fois plus fins",
   "Cheveux, barbes, nez, oreilles et bijoux en relief",
@@ -580,9 +581,9 @@
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
    "taille": 46682
   },
-  "app/assets/mods/cour-1.9.2.jar": {
-   "sha256": "028f240c5cc9d7867509ecb6ca7d8cd3fede6daaaceaadab38b99cdb4016de86",
-   "taille": 5173390
+  "app/assets/mods/cour-1.10.0.jar": {
+   "sha256": "75b29daabd68aa8e7dda7dc978927bd811dd13bc4a24e71e360f050a058494a7",
+   "taille": 5681584
   },
   "app/assets/mods/culte-1.1.1.jar": {
    "sha256": "f1f1f6d36e200f8a36837702fb4023b9b5da3e55089f7a436bbfce13379526f3",
@@ -729,7 +730,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "14f237304b24574d4f4f02bcdeeca73f60e070720b598b972056c1301632a4ab",
+   "sha256": "4997a46ef8fbd665ec2946b8a48022e38af8efcc10c28e1b519f412268d4b25d",
    "taille": 30
   },
   "app/waiting.ejs": {
