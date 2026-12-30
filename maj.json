@@ -1,14 +1,13 @@
 {
- "numero": 167,
+ "numero": 168,
  "socle": 1,
  "notes": [
-  "Tableau des métiers : plus de taches noires sur le bois",
-  "Désert, jardinier : chadouf, rigoles où l’eau coule, faucille, natte de séchage, couffin, sangle",
-  "Désert, sirops : mortier, bassine sur son feu, fontaine à porter sur le dos, gobelets",
-  "Lettre au roi : une vraie couronne en relief",
-  "Pêche facile : le poisson ferré ne s'échappe plus",
-  "Nouveau carnet du pêcheur",
-  "Récolter et planter : tes deux mains à l'écran"
+  "Le vieux fermier : il accueille les nouveaux et achète la récolte",
+  "Chacun garde ses plantations : personne d'autre ne peut les casser",
+  "Récolte : une pièce, ou deux avec un peu de chance",
+  "Barque en vente chez le pêcheur, lacs et rivières, et on te voit ramer",
+  "Messe : vitrail, cloches et bannière. Pêche : textes simples, en français",
+  "/nouveautes : les dernières versions, en jeu"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -567,9 +566,9 @@
    "sha256": "a813d593458fcb8dcd0f1df085993be84d6a49a08311b79e801e19d7eb20ef2f",
    "taille": 1028871
   },
-  "app/assets/mods/barque-1.0.0.jar": {
-   "sha256": "e343a55202e29174d458c8dd22869199a84e4bc1ea3bcd7a581c1d21b74b7cd8",
-   "taille": 619595
+  "app/assets/mods/barque-1.1.0.jar": {
+   "sha256": "3285615df4cebbee730838593f2f05cb42162af86953ea061432604d24ab2fb7",
+   "taille": 623801
   },
   "app/assets/mods/bouquets-1.1.0.jar": {
    "sha256": "8edb02112540d48bc94119526d383bfad92d2dcc69761a210497ae1acfce0c17",
@@ -635,6 +634,10 @@
    "sha256": "e5a5b76cd80911a8013243aa38048cc122304bbd4757aa76ffd6590ae3930824",
    "taille": 2060811
   },
+  "app/assets/mods/fermage-1.0.0.jar": {
+   "sha256": "884ae60a23362b40935440ce5665c036ead15cd822cbf5b5bbd9e7c322887655",
+   "taille": 94516
+  },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
    "taille": 577935
@@ -647,9 +650,9 @@
    "sha256": "db8e3ff0ec9ef9318b892ccc4e78c0cd78fcdd23d9ab90af16d47600bfb2be7a",
    "taille": 18073599
   },
-  "app/assets/mods/handson_fishing-1.4.1-fabric.3.jar": {
-   "sha256": "33dc6d5728af3849ca47a4f8834f64ff4464fdd531ee6b38ed5986eda5232290",
-   "taille": 3985823
+  "app/assets/mods/handson_fishing-1.4.3.jar": {
+   "sha256": "aac77927b39de3a4cd94685396f8467b374db1d02d39dff236f23b2d3c196ef6",
+   "taille": 3986711
   },
   "app/assets/mods/intro-1.6.1.jar": {
    "sha256": "f587577999c04054a39775715682ac2bda5d5609772494c727c8a76116bfc953",
@@ -671,13 +674,17 @@
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
    "taille": 108378
   },
-  "app/assets/mods/messe-1.1.0.jar": {
-   "sha256": "e0716a013645353b0d42cc902a87c4d27efd353da0fffbfd6641b8bdd1c5f67d",
-   "taille": 235712
+  "app/assets/mods/messe-1.2.0.jar": {
+   "sha256": "2ed1d1a26f7a4a8155c27185749f252dfc9833d840a17a0b2d52178afb2212b1",
+   "taille": 245715
   },
   "app/assets/mods/metiers-1.4.2.jar": {
    "sha256": "2b8db84874de0abc5ed76b4fb171a0178a320e66852928e57f2363feff9aec41",
    "taille": 674903
+  },
+  "app/assets/mods/nouveautes-1.0.0.jar": {
+   "sha256": "19124c743ad23abe4c9c3310437c09107a88735412b12ae0a70bfd724cda2d82",
+   "taille": 39163
   },
   "app/assets/mods/objets-1.12.2.jar": {
    "sha256": "8157a2bdec07b46596bad9fbb44c2f7fdfce323d2d92d8ae7b7509e7ceefccda",
@@ -687,9 +694,9 @@
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
    "taille": 2246589
   },
-  "app/assets/mods/pecherie-1.1.0.jar": {
-   "sha256": "3cbea0777ce000577c6184732fed61128cf93300a1e16a0a08f37d314e16e213",
-   "taille": 98458
+  "app/assets/mods/pecherie-1.2.0.jar": {
+   "sha256": "f2e808a55b5ac945e0ec91757ab757980d50f393b8438af2a7d74c5082d59789",
+   "taille": 98701
   },
   "app/assets/mods/pecheur-1.0.0.jar": {
    "sha256": "4c47753360c4e096fa8c20b13aa315cbc5b3c63ffbf1558871be1c13ea711fa0",
@@ -780,7 +787,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "58392fe3a88d970011c818b2f67a0126b9befee535f2c329f2561d9f9d2a2003",
+   "sha256": "a1419d5423ae1d373ed3c7e1135f73128b8f5a66aa10578d78fbe6fd5ec4c039",
    "taille": 30
   },
   "app/waiting.ejs": {
