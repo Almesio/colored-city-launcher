@@ -1,8 +1,10 @@
 {
- "numero": 138,
+ "numero": 139,
  "socle": 1,
  "notes": [
-  "Zones de mobs : F8 pour choisir où des mobs apparaissent, lesquels et combien (maîtres)"
+  "Création de personnage : retour à l'ancien style",
+  "Nouveau : tu peux mettre la tête de ton propre skin sur ton personnage",
+  "Créatif, Objets 3D : les vêtements ont leur catégorie"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -645,17 +647,17 @@
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
    "taille": 108378
   },
-  "app/assets/mods/objets-1.12.1.jar": {
-   "sha256": "e678351304135e1a1ebd62402e314d3c7995817bd1cf802002519fcc6379b4de",
-   "taille": 9890176
+  "app/assets/mods/objets-1.12.2.jar": {
+   "sha256": "8157a2bdec07b46596bad9fbb44c2f7fdfce323d2d92d8ae7b7509e7ceefccda",
+   "taille": 9879171
   },
   "app/assets/mods/paysage-1.0.0.jar": {
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
    "taille": 2246589
   },
-  "app/assets/mods/registre-2.0.0.jar": {
-   "sha256": "1baabfe11daa4c04194d257d725d37fc457d0608d12e16add674b066c47a2af3",
-   "taille": 1593504
+  "app/assets/mods/registre-2.1.0.jar": {
+   "sha256": "b703bf3cd282ff0f8c52e423ff334726544bf5ac14aac8342ccae6357f05f28e",
+   "taille": 1564797
   },
   "app/assets/mods/roue-1.4.0.jar": {
    "sha256": "9708d557a48fe1b8dfaea3169423a8e8736ef6740ee031ae444d10ba603ab08d",
@@ -734,7 +736,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "f51d3215a11c7ef33543ffadd945cf7c839fe5a171f858a545d250aef47d4f1b",
+   "sha256": "48687f1581890ca31326e054b4657aa287d15ed61860aa6b4904f708fa3ebc98",
    "taille": 30
   },
   "app/waiting.ejs": {
