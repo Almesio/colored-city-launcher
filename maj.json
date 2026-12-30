@@ -1,17 +1,14 @@
 {
- "numero": 159,
+ "numero": 160,
  "socle": 1,
  "notes": [
+  "Barque de pêcheur médiévale : deux places, deux rames et un coffre à poissons au milieu",
   "Carnets du fermier et du brasseur : même livre qui s'ouvre",
   "Fermier : on s'accroupit pour planter sa graine",
   "Chaque plante se récolte à sa façon : faux, couteau, arracher ou cueillir",
   "Le carnet de recettes quitte la main et s'ouvre devant toi, ses pages se tournent",
   "Nouveau métier, le brasseur : cervoise, hydromel, cidre, vin et eau-de-vie, commandes et livraisons",
-  "Cité du désert : le marchand de sirops, ses jus, ses sirops et son eau de rose",
-  "Fermier du royaume ou du désert : à chacun ses cultures, plus la vigne et le houblon",
-  "L'arrosoir a un réservoir : remplis-le à l'eau",
-  "Nouveaux carnets de métier : de vrais petits livres en cuir, turquoise et laiton pour la cité du désert",
-  "Six races de lapins, chacune avec son caractère, dans le menu des animaux (F9) et en objets à poser"
+  "Cité du désert : le marchand de sirops, ses jus, ses sirops et son eau de rose"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -570,6 +567,10 @@
    "sha256": "a813d593458fcb8dcd0f1df085993be84d6a49a08311b79e801e19d7eb20ef2f",
    "taille": 1028871
   },
+  "app/assets/mods/barque-1.0.0.jar": {
+   "sha256": "e343a55202e29174d458c8dd22869199a84e4bc1ea3bcd7a581c1d21b74b7cd8",
+   "taille": 619595
+  },
   "app/assets/mods/briquetier-1.2.3.jar": {
    "sha256": "c1f96c7a0f9ebc4a641c79300e21108eadc8fc3970e63ae9aebf2ae53419cc26",
    "taille": 2093634
@@ -593,6 +594,10 @@
   "app/assets/mods/cour-1.10.1.jar": {
    "sha256": "597851c2ed957f856d74416e181af1f3450b18cec8ca13a7b3f5555cb2fb6ab1",
    "taille": 5774526
+  },
+  "app/assets/mods/cuisinier-1.2.2.jar": {
+   "sha256": "2f77e787dff5c1e629cc6bf8d5fce9e95c6c550c1920887404611620e868f02b",
+   "taille": 512747
   },
   "app/assets/mods/culte-1.1.1.jar": {
    "sha256": "f1f1f6d36e200f8a36837702fb4023b9b5da3e55089f7a436bbfce13379526f3",
@@ -657,6 +662,10 @@
   "app/assets/mods/medecine-1.0.1.jar": {
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
    "taille": 108378
+  },
+  "app/assets/mods/metiers-1.4.0.jar": {
+   "sha256": "23d043ef409c6aa17eb463c87dc8299065d64c7c1afbde478f60ad9bf1473641",
+   "taille": 686005
   },
   "app/assets/mods/objets-1.12.2.jar": {
    "sha256": "8157a2bdec07b46596bad9fbb44c2f7fdfce323d2d92d8ae7b7509e7ceefccda",
@@ -747,7 +756,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "0b96d035c0757acbe117af66e78f27869e0826fec873b2fa477fb5d649b8055e",
+   "sha256": "1e41de924dc60aacf9c3e2fb6e809ef3f5da799834c4ef420a72c980b8a4c504",
    "taille": 30
   },
   "app/waiting.ejs": {
@@ -757,14 +766,6 @@
   "app/welcome.ejs": {
    "sha256": "6b3ecf200b90c7864ba98346fb3597af63a5766921ea9cd90e8705a8f93e1ea2",
    "taille": 1128
-  },
-  "app/assets/mods/cuisinier-1.2.2.jar": {
-   "sha256": "2f77e787dff5c1e629cc6bf8d5fce9e95c6c550c1920887404611620e868f02b",
-   "taille": 512747
-  },
-  "app/assets/mods/metiers-1.4.0.jar": {
-   "sha256": "23d043ef409c6aa17eb463c87dc8299065d64c7c1afbde478f60ad9bf1473641",
-   "taille": 686005
   }
  }
 }
