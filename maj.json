@@ -1,16 +1,14 @@
 {
- "numero": 149,
+ "numero": 150,
  "socle": 1,
  "notes": [
+  "Arrosoir et chope : ta main les tient vraiment, ils ne flottent plus",
   "Fermier : un carnet pour cultiver tout ce dont le cuisinier a besoin, du chou au riz",
   "Bûcheron et mineur : pommes, champignons et baies de grotte à rapporter au cuisinier",
   "Cuisine : les morceaux du boucher servent directement, et le carnet dit chez quel métier trouver ce qui manque",
   "Cuisine : un nouveau panneau guide chaque étape à la marmite, au four, à la planche…, à la place des anciens livres",
   "Carnet de recettes : « Suivre cette recette » garde ta liste de courses à l'écran",
-  "Bûcheron : troncs entièrement refaits, avec écorce en relief, branches, et une entaille qui se creuse sous la hache",
-  "Corrigé : le jeu pouvait refuser de démarrer si tu avais joué avec la version 141",
-  "Mineur et bûcheron : des gisements et des troncs à frapper, qui repoussent tout seuls",
-  "Forgeron : chauffe la pièce à la forge, martèle-la en rythme, puis trempe-la"
+  "Bûcheron : troncs entièrement refaits, avec écorce en relief, branches, et une entaille qui se creuse sous la hache"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -561,9 +559,9 @@
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
    "taille": 113445
   },
-  "app/assets/mods/ateliers-1.0.0.jar": {
-   "sha256": "e4312c0201206af30fd43981884f65862e41c85c846b8f236f949c973f528083",
-   "taille": 2532584
+  "app/assets/mods/ateliers-1.0.1.jar": {
+   "sha256": "169647f2a1b9fffd484e32e42d851a0f8a4f18b862323be12f8ab7eb5386432a",
+   "taille": 2534243
   },
   "app/assets/mods/banque-2.5.1.jar": {
    "sha256": "a813d593458fcb8dcd0f1df085993be84d6a49a08311b79e801e19d7eb20ef2f",
@@ -592,6 +590,10 @@
   "app/assets/mods/cour-1.10.1.jar": {
    "sha256": "597851c2ed957f856d74416e181af1f3450b18cec8ca13a7b3f5555cb2fb6ab1",
    "taille": 5774526
+  },
+  "app/assets/mods/cuisinier-1.1.1.jar": {
+   "sha256": "e0dd75c2038a461a28e5ec050c27d74349579578677a32559dc895bba5bc3d49",
+   "taille": 136156
   },
   "app/assets/mods/culte-1.1.1.jar": {
    "sha256": "f1f1f6d36e200f8a36837702fb4023b9b5da3e55089f7a436bbfce13379526f3",
@@ -652,6 +654,10 @@
   "app/assets/mods/medecine-1.0.1.jar": {
    "sha256": "e208f79143f66b5f5172f03ff02a3812ec6bef01837576d630ac06ee88c7e9b0",
    "taille": 108378
+  },
+  "app/assets/mods/metiers-1.1.0.jar": {
+   "sha256": "62611d3525a0005a29a5973d52a23d60b3640f5c775b4bce5aaf5502a3757149",
+   "taille": 415132
   },
   "app/assets/mods/objets-1.12.2.jar": {
    "sha256": "8157a2bdec07b46596bad9fbb44c2f7fdfce323d2d92d8ae7b7509e7ceefccda",
@@ -742,7 +748,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "0ce946ee4003dcd684c864043c38d50730bda81f0e6da22008a4337bd757e7fe",
+   "sha256": "3970d6697ba1bf9c47f16834de235a3a3d2bc21c30b825eaf48bd3179b18085a",
    "taille": 30
   },
   "app/waiting.ejs": {
@@ -752,14 +758,6 @@
   "app/welcome.ejs": {
    "sha256": "6b3ecf200b90c7864ba98346fb3597af63a5766921ea9cd90e8705a8f93e1ea2",
    "taille": 1128
-  },
-  "app/assets/mods/cuisinier-1.1.1.jar": {
-   "sha256": "e0dd75c2038a461a28e5ec050c27d74349579578677a32559dc895bba5bc3d49",
-   "taille": 136156
-  },
-  "app/assets/mods/metiers-1.1.0.jar": {
-   "sha256": "62611d3525a0005a29a5973d52a23d60b3640f5c775b4bce5aaf5502a3757149",
-   "taille": 415132
   }
  }
 }
