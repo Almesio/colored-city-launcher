@@ -1,14 +1,12 @@
 {
- "numero": 169,
+ "numero": 170,
  "socle": 1,
  "notes": [
-  "Cinématiques (maître du jeu, F10) : enregistre-toi et ton personnage rejoue la scène, plusieurs rôles possibles, la caméra peut te suivre",
-  "Le vieux fermier : il accueille les nouveaux et achète la récolte",
-  "Chacun garde ses plantations : personne d'autre ne peut les casser",
-  "Récolte : une pièce, ou deux avec un peu de chance",
-  "Barque en vente chez le pêcheur, lacs et rivières, et on te voit ramer",
-  "Messe : vitrail, cloches et bannière. Pêche : textes simples, en français",
-  "/nouveautes : les dernières versions, en jeu"
+  "Nouveau fermier : moustache, bretelles et grande fourche, il te salue",
+  "Plante d'un autre : un message dit à qui elle appartient",
+  "Sauter sur la terre labourée ne la casse plus",
+  "Hiboux et huppes du courrier : impossible de les attaquer",
+  "Pêcheur et fermier n'achètent plus rien si un cuisinier est en ville, même si c'est toi"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -631,13 +629,13 @@
    "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
    "taille": 6460053
   },
-  "app/assets/mods/faune-1.10.1.jar": {
-   "sha256": "e5a5b76cd80911a8013243aa38048cc122304bbd4757aa76ffd6590ae3930824",
-   "taille": 2060811
+  "app/assets/mods/faune-1.10.2.jar": {
+   "sha256": "0ced4cbdc5b05ee36e3fde5b673b88f34e2a0febca09ee0fb1521534c1415e79",
+   "taille": 2068515
   },
-  "app/assets/mods/fermage-1.0.0.jar": {
-   "sha256": "884ae60a23362b40935440ce5665c036ead15cd822cbf5b5bbd9e7c322887655",
-   "taille": 94516
+  "app/assets/mods/fermage-1.1.0.jar": {
+   "sha256": "98f19ab5786f8e786dd04e6888a108689d84e7f3877e2555f2c8ec95d103000b",
+   "taille": 123209
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -695,9 +693,9 @@
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
    "taille": 2246589
   },
-  "app/assets/mods/pecherie-1.2.0.jar": {
-   "sha256": "f2e808a55b5ac945e0ec91757ab757980d50f393b8438af2a7d74c5082d59789",
-   "taille": 98701
+  "app/assets/mods/pecherie-1.2.1.jar": {
+   "sha256": "069586b4eab24765810782c3e3e4af7b71b3f31dd6ebebed89a92da7a3e44da9",
+   "taille": 98970
   },
   "app/assets/mods/pecheur-1.0.0.jar": {
    "sha256": "4c47753360c4e096fa8c20b13aa315cbc5b3c63ffbf1558871be1c13ea711fa0",
@@ -788,7 +786,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "98df466bf7c68d144a3b400bb23ba8161139805298030497b7d15f182dc92a7d",
+   "sha256": "4ec018eeb75124382725e1b7728f8e737dffc9ba51abd77fdb3aa270761fa36c",
    "taille": 30
   },
   "app/waiting.ejs": {
