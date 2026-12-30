@@ -1,7 +1,10 @@
 {
- "numero": 136,
+ "numero": 137,
  "socle": 1,
  "notes": [
+  "Métier de cuisinier : les grands plats lui sont réservés, et il les réussit de mieux en mieux",
+  "Carnet de recettes : la carte, les ingrédients et tes progrès",
+  "Cuisine : tout en français, une seule marmite et un seul fourneau, et plus aucun effet sur les plats",
   "Tenue du bouffon du roi : bonnet à grelots, pourpoint, chausses et poulaines",
   "Cadran en diptyque : une horloge de poche qui donne l'heure du jeu",
   "Grande refonte de la création de personnage : visages deux fois plus fins",
@@ -470,8 +473,8 @@
    "taille": 1778
   },
   "app/assets/js/optimisations.js": {
-   "sha256": "6df7c9871b296c2238fcdc6c36ca404afb3f3f2f782bf089fb4a43a064f691b1",
-   "taille": 9880
+   "sha256": "a57051f2fc6c0f046c58494c861955e26a3cc4803a0e2c57e5c28fc361c15192",
+   "taille": 10181
   },
   "app/assets/js/preloader.js": {
    "sha256": "ae9aba3561e4e67d1234f6f5522e449837a277248d610be7ad38059347be6496",
@@ -584,6 +587,10 @@
   "app/assets/mods/cour-1.10.0.jar": {
    "sha256": "75b29daabd68aa8e7dda7dc978927bd811dd13bc4a24e71e360f050a058494a7",
    "taille": 5681584
+  },
+  "app/assets/mods/cuisinier-1.0.0.jar": {
+   "sha256": "7f5852f08da16bf7041a2a459dfc1acff272e2ff94a504e06573ec58a775a0f8",
+   "taille": 98503
   },
   "app/assets/mods/culte-1.1.1.jar": {
    "sha256": "f1f1f6d36e200f8a36837702fb4023b9b5da3e55089f7a436bbfce13379526f3",
@@ -730,7 +737,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "4997a46ef8fbd665ec2946b8a48022e38af8efcc10c28e1b519f412268d4b25d",
+   "sha256": "f9c19d5e8ed828f81145137ba76f5e658140d86d4ae9cf05f3f6a426982d0cfe",
    "taille": 30
   },
   "app/waiting.ejs": {

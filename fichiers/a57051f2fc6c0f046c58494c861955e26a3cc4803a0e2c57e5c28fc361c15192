@@ -78,7 +78,8 @@ exports.ambiance = options => exports.install({ ...options, ...AMBIANCE })
 const CUISINE = {
     titre: 'Cuisine', attente: 0,
     liste: ['architectury-api', 'lets-do-foundation', 'lets-do-farm-charm', 'farmers-delight-refabricated', 'diegesis-api', 'handson-delight', 'handson-letsdo'],
-    versions: { 'diegesis-api': '1.0.0-beta' } // il n'en existe pas d'autre
+    // Versions essayées avec le métier de cuisinier (mod « cuisinier »), qui se branche dessus : ne les changer qu'après un essai.
+    versions: { 'architectury-api': '13.0.12', 'lets-do-foundation': '1.1.5', 'lets-do-farm-charm': '1.1.32', 'farmers-delight-refabricated': '3.3.6', 'diegesis-api': '1.0.0-beta.37', 'handson-delight': '1.11.1', 'handson-letsdo': '1.4.1' }
 }
 exports.cuisine = options => exports.install({ ...options, ...CUISINE })
 
