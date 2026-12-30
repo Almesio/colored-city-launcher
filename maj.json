@@ -1,15 +1,15 @@
 {
- "numero": 143,
+ "numero": 144,
  "socle": 1,
  "notes": [
+  "Mineur et bûcheron : des gisements et des troncs à frapper, qui repoussent tout seuls",
+  "Forgeron : chauffe la pièce à la forge, martèle-la en rythme, puis trempe-la",
+  "Fermier et tavernier : la faux, l'arrosoir, l'épouvantail et le tonneau servent enfin",
   "Corrigé : le jeu pouvait se figer pendant le réveil à la connexion",
   "Au bord des lacs : grenouilles, araignées d'eau et canards, seuls, en couple ou la maman avec ses petits",
   "Pour l'équipe : F9 ouvre le menu des animaux, pour régler toutes les zones au même endroit",
   "Objets de métier : forge, enclume, épouvantail, charrette, tonneau, tajine, four en terre et d'autres",
-  "Six tenues de métier : mineur, bûcheron, forgeron, fermier, tavernier, cuisinier",
-  "En balade, papillons près des fleurs et petits oiseaux près des arbres",
-  "Tenue du bouffon retouchée",
-  "Failles du ciel : les secousses fissurent et brisent les vitres autour des joueurs, puis elles se recollent"
+  "Six tenues de métier : mineur, bûcheron, forgeron, fermier, tavernier, cuisinier"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -745,7 +745,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "c0bbb946824b7f1b9a8885a0d4a8a3fe82f2aa8740fb4997e10b98896d42da80",
+   "sha256": "013ff4f6e12ae86e7864002b9e0a61852a0975f7bad19355a2dc116eb1aa3938",
    "taille": 30
   },
   "app/waiting.ejs": {
@@ -755,6 +755,10 @@
   "app/welcome.ejs": {
    "sha256": "6b3ecf200b90c7864ba98346fb3597af63a5766921ea9cd90e8705a8f93e1ea2",
    "taille": 1128
+  },
+  "app/assets/mods/metiers-1.0.0.jar": {
+   "sha256": "ad3b39a2884c0641e2cdc2d1773df94067e9b3603a1728630b197aea80833762",
+   "taille": 192349
   }
  }
 }
