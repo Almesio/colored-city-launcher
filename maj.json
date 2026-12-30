@@ -1,12 +1,14 @@
 {
- "numero": 162,
+ "numero": 163,
  "socle": 1,
  "notes": [
+  "Tableau des métiers : la liste, les patrons, et ta candidature au roi par hibou",
+  "Lettres : un onglet pour écrire au roi",
+  "Souk : étal, jarre à robinet, alambic oriental, carafe, tenues de fermier et de marchand de sirops",
   "Pêche plus simple : une seule canne, déjà montée, à acheter au pêcheur",
   "Le pêcheur achète le poisson, sauf si un cuisinier est en ville",
   "Carnet du pêcheur donné à l'arrivée, avec ta collection de poissons",
-  "Clic droit sur une fleur pour la cueillir ; quatre fleurs font un bouquet",
-  "La Sainte Dinde appelle le royaume à la messe"
+  "Clic droit sur une fleur pour la cueillir ; quatre fleurs font un bouquet"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -557,9 +559,9 @@
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
    "taille": 113445
   },
-  "app/assets/mods/ateliers-1.1.0.jar": {
-   "sha256": "a8d8bfa38ef613274a59bca20043ab75d22cba7328c2a48672353b26f62428c5",
-   "taille": 4234804
+  "app/assets/mods/ateliers-1.2.0.jar": {
+   "sha256": "da01763962a5715fa75313b9911cd1b6bc47c66dc78da89b8e4e0003b1b1c2be",
+   "taille": 5958717
   },
   "app/assets/mods/banque-2.5.1.jar": {
    "sha256": "a813d593458fcb8dcd0f1df085993be84d6a49a08311b79e801e19d7eb20ef2f",
@@ -625,9 +627,9 @@
    "sha256": "4c23fd00a804fe2c25f662e878c6f623430aad3e7c45c155fcc97fe4c2c02e1c",
    "taille": 6460053
   },
-  "app/assets/mods/faune-1.9.0.jar": {
-   "sha256": "125aef451a58b162527064a279e9a18663ffae4746a234a2a96d71d6a48b3f8f",
-   "taille": 1902451
+  "app/assets/mods/faune-1.10.0.jar": {
+   "sha256": "a52a80864d58d73ab76b274273a0bf094d0214a258f248cb350df11144d199b9",
+   "taille": 1906943
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -709,6 +711,10 @@
    "sha256": "2db79eb1391531954a35dd691bd94739d3c8c8087e167e8a482e928297056ae0",
    "taille": 590621
   },
+  "app/assets/mods/tableau-1.0.0.jar": {
+   "sha256": "00324f836f93609a5d1bad460760f5db5c821b5da28fd42f34db3e49afbcfbe6",
+   "taille": 50859
+  },
   "app/assets/mods/telescope-1.0.1.jar": {
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
    "taille": 749582
@@ -766,7 +772,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "9db62c0ff2551c45a13f145cd420445f1080c14053ce3e9148a51ad478097345",
+   "sha256": "93fc15a0aacc018a3d932a325c560cb07d0c053c0754947fc75f07e23ad1abdc",
    "taille": 30
   },
   "app/waiting.ejs": {
