@@ -1,12 +1,9 @@
 {
- "numero": 185,
+ "numero": 186,
  "socle": 1,
  "notes": [
-  "Le fermier a un vrai étal : il vend couteau en fer, faux, arrosoir et graines",
-  "Nouveau fermier : 5 graines de 5 cultures au choix, offertes une seule fois",
-  "Un seul métier à la fois. Fermier et pêcheur se quittent au tableau des métiers",
-  "Au tableau, le patron embauche et renvoie son équipe",
-  "Un seul couteau de cuisine : celui en fer"
+  "Cuisinier : postule à l'auberge ou à la cour du roi, chacune a sa lettre et son équipe",
+  "À la cour, on écrit à l'intendant du roi"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -741,9 +738,9 @@
    "sha256": "2db79eb1391531954a35dd691bd94739d3c8c8087e167e8a482e928297056ae0",
    "taille": 590621
   },
-  "app/assets/mods/tableau-1.3.0.jar": {
-   "sha256": "acb38525a1c482052713f0b75ef5ee4361adb99ce42cdd863a3635f0dcb7b625",
-   "taille": 6384425
+  "app/assets/mods/tableau-1.4.0.jar": {
+   "sha256": "a55b470f5e2cfac13fb5374987067cf7d6ae557e9528e5fac607b82aeab1c90d",
+   "taille": 6393601
   },
   "app/assets/mods/telescope-1.0.1.jar": {
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
@@ -802,7 +799,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "682736b5dd465729a09712c83ad40c761386f305ca3bd2538d5a057affb6d1fa",
+   "sha256": "aa73f9b1eb8465fa51f3317cd2c4d1ff21ec7f97314197b81a94f09880c10223",
    "taille": 30
   },
   "app/waiting.ejs": {
