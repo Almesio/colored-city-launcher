@@ -1,7 +1,8 @@
 {
- "numero": 187,
+ "numero": 188,
  "socle": 1,
  "notes": [
+  "Tableau des métiers : nouvelles vidéos du pêcheur, du fermier et du briquetier",
   "Cuisine : nouvelles icônes pour le pain d'épices et le fromage",
   "Cuisinier : postule à l'auberge ou à la cour du roi, chacune a sa lettre et son équipe",
   "À la cour, on écrit à l'intendant du roi"
@@ -739,9 +740,9 @@
    "sha256": "2db79eb1391531954a35dd691bd94739d3c8c8087e167e8a482e928297056ae0",
    "taille": 590621
   },
-  "app/assets/mods/tableau-1.4.0.jar": {
-   "sha256": "a55b470f5e2cfac13fb5374987067cf7d6ae557e9528e5fac607b82aeab1c90d",
-   "taille": 6393601
+  "app/assets/mods/tableau-1.4.1.jar": {
+   "sha256": "039098c6ce351e79153d2cffe9d1838deb6e3f8c6baae0699153b7f3f96ca90a",
+   "taille": 7297277
   },
   "app/assets/mods/telescope-1.0.1.jar": {
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
@@ -800,7 +801,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "9d307bc1422964fa4dc05c027c4a0ac3c96b77bb3d6d2e1978531d5667ff6ec6",
+   "sha256": "de14c37c0526319d60f0013c38aea82707fcbafbf3de0e9d45598b077af1a76a",
    "taille": 30
   },
   "app/waiting.ejs": {
