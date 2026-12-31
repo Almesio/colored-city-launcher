@@ -1,13 +1,9 @@
 {
- "numero": 175,
+ "numero": 176,
  "socle": 1,
  "notes": [
-  "Cinématiques (maître du jeu, F10) : on te voit pêcher et ramer dans tes scènes, et le décor lointain se charge toujours",
-  "Tableau des métiers refait : chaque métier est expliqué, avec un aperçu de sa vidéo",
-  "Pêcheur et fermier : plus besoin de patron",
-  "Devenir pêcheur lance la cinématique, puis un chemin GPS vers le lieu de travail",
-  "Nouveaux bruitages du médecin : cœur, massage, souffle, toux, bandage, pince, antidote",
-  "Une fois soigné, la barre de vie remonte avec l'examen"
+  "Tableau des métiers en deux catégories : accès libre et sur candidature",
+  "Bruitages du médecin refaits avec de vrais enregistrements : massage, souffle, toux, étoffe, bandage"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -670,9 +666,9 @@
    "sha256": "e8de6a329207b376091001848a307c466bd8cc6456534e108235b54495f6fedd",
    "taille": 77543
   },
-  "app/assets/mods/medecine-1.2.1.jar": {
-   "sha256": "bc92144246a0d1d62d95a03e185b358332de823fa9a90f79782fad145159cf3e",
-   "taille": 358656
+  "app/assets/mods/medecine-1.2.2.jar": {
+   "sha256": "37a036d784d9680935e9401c0089caffbda1aeddf1b0d3fe5006b8235499f0ef",
+   "taille": 423468
   },
   "app/assets/mods/messe-1.2.0.jar": {
    "sha256": "2ed1d1a26f7a4a8155c27185749f252dfc9833d840a17a0b2d52178afb2212b1",
@@ -730,9 +726,9 @@
    "sha256": "2db79eb1391531954a35dd691bd94739d3c8c8087e167e8a482e928297056ae0",
    "taille": 590621
   },
-  "app/assets/mods/tableau-1.1.0.jar": {
-   "sha256": "7012aa94bea13624bdd74fdc36326c1535c844be655ebafb401d44c9e17d998f",
-   "taille": 1413184
+  "app/assets/mods/tableau-1.1.1.jar": {
+   "sha256": "0e374dbde5d8c75c0c23ed84dd3ae9f5ccd42d5c19ef24e03c672a18605931e3",
+   "taille": 1414500
   },
   "app/assets/mods/telescope-1.0.1.jar": {
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
@@ -791,7 +787,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "c97d9ddd08dae5948467c7c6cfeea255787895e593f7344dba38c6b20246993b",
+   "sha256": "06127880b7216def97f33258564142c8f094298d11ebd4d76658b50952a54bf7",
    "taille": 30
   },
   "app/waiting.ejs": {
