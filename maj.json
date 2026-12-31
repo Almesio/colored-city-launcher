@@ -1,7 +1,9 @@
 {
- "numero": 183,
+ "numero": 184,
  "socle": 1,
  "notes": [
+  "Tableau des métiers : petites vidéos en boucle pour le fermier et le briquetier",
+  "La grande cinématique se lance seulement quand on prend le métier",
   "Gens de la rue : des groupes de passants discutent, rient, se disputent et se promènent en ville",
   "Maître du jeu : touche F4 pour les placer, choisir leurs skins et leurs phrases"
  ],
@@ -738,9 +740,9 @@
    "sha256": "2db79eb1391531954a35dd691bd94739d3c8c8087e167e8a482e928297056ae0",
    "taille": 590621
   },
-  "app/assets/mods/tableau-1.1.1.jar": {
-   "sha256": "0e374dbde5d8c75c0c23ed84dd3ae9f5ccd42d5c19ef24e03c672a18605931e3",
-   "taille": 1414500
+  "app/assets/mods/tableau-1.2.0.jar": {
+   "sha256": "9912c83675c2a4380ae285397d029e75fee3cc77bc0389e71dbdff058024ed14",
+   "taille": 6363240
   },
   "app/assets/mods/telescope-1.0.1.jar": {
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
@@ -799,7 +801,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "d9ef84fc2592dadb50b6b7c8178c49fa1f85b81103e3087b1cb53fef64e0f71a",
+   "sha256": "7fea7123c06c3da925c17738ea4a1190d6cbeadb450ba8f28f610659e9a0c400",
    "taille": 30
   },
   "app/waiting.ejs": {
