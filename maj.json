@@ -1,7 +1,8 @@
 {
- "numero": 178,
+ "numero": 179,
  "socle": 1,
  "notes": [
+  "Nouvelle besace en cuir : 18 cases, portée à la hanche, posée au sol, ouverte avec la touche ²",
   "Cinématiques (maître du jeu, F10) : un plan peut montrer la vue du personnage, avec sa main et son outil",
   "Marchand de sirops : tout se fait à la main (verser, piler, remuer en rond, éventer le feu, remplir au robinet)",
   "Tableau des métiers en deux catégories : accès libre et sur candidature",
@@ -568,6 +569,10 @@
    "sha256": "3285615df4cebbee730838593f2f05cb42162af86953ea061432604d24ab2fb7",
    "taille": 623801
   },
+  "app/assets/mods/besace-1.0.0.jar": {
+   "sha256": "453755b1de584d9e6b906f5c40a68586d3340c0b47f10394ec81b3df9b5042b6",
+   "taille": 233982
+  },
   "app/assets/mods/bouquets-1.1.0.jar": {
    "sha256": "8edb02112540d48bc94119526d383bfad92d2dcc69761a210497ae1acfce0c17",
    "taille": 41932
@@ -789,7 +794,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "91c15527bebbecb9be2a879b1f24eef46a7d24e7b8fb03633a71b09d44064d8e",
+   "sha256": "da8cb443bca271cce3bc28258e6341d15007732a4d37294712919f3c4f74f661",
    "taille": 30
   },
   "app/waiting.ejs": {
