@@ -1,13 +1,9 @@
 {
- "numero": 182,
+ "numero": 183,
  "socle": 1,
  "notes": [
-  "Cinématiques (maître du jeu, F10) : montages plus rythmés, gestes du fermier et eau de l'arrosoir visibles dans les scènes",
-  "Jeu de cartes des loups-garous : une boîte à poser sur une table, seize cartes, un meneur, jusqu'à 18 joueurs",
-  "Nouvelle besace en cuir : 18 cases, portée à la hanche, posée au sol, ouverte avec la touche ²",
-  "Marchand de sirops : tout se fait à la main (verser, piler, remuer en rond, éventer le feu, remplir au robinet)",
-  "Tableau des métiers en deux catégories : accès libre et sur candidature",
-  "Bruitages du médecin refaits avec de vrais enregistrements : massage, souffle, toux, étoffe, bandage"
+  "Gens de la rue : des groupes de passants discutent, rient, se disputent et se promènent en ville",
+  "Maître du jeu : touche F4 pour les placer, choisir leurs skins et leurs phrases"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -562,6 +558,10 @@
    "sha256": "4b6ef8632bd6c4133b7e5598c716c1a4d9cc1b8a7584c889b7c93b12497b3572",
    "taille": 7141198
   },
+  "app/assets/mods/badauds-1.0.0.jar": {
+   "sha256": "2dfa3fa82db1009bb3c6560c0585e9d68eb7b26e15adfaf6c5b6e71c72d5b01e",
+   "taille": 151199
+  },
   "app/assets/mods/banque-2.5.1.jar": {
    "sha256": "a813d593458fcb8dcd0f1df085993be84d6a49a08311b79e801e19d7eb20ef2f",
    "taille": 1028871
@@ -799,7 +799,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "63a3fdd2db622e83e45ee65aca1740311876ec81f5790a6a8d4be7011cd8076d",
+   "sha256": "d9ef84fc2592dadb50b6b7c8178c49fa1f85b81103e3087b1cb53fef64e0f71a",
    "taille": 30
   },
   "app/waiting.ejs": {
