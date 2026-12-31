@@ -1,7 +1,8 @@
 {
- "numero": 186,
+ "numero": 187,
  "socle": 1,
  "notes": [
+  "Cuisine : nouvelles icônes pour le pain d'épices et le fromage",
   "Cuisinier : postule à l'auberge ou à la cour du roi, chacune a sa lettre et son équipe",
   "À la cour, on écrit à l'intendant du roi"
  ],
@@ -606,9 +607,9 @@
    "sha256": "597851c2ed957f856d74416e181af1f3450b18cec8ca13a7b3f5555cb2fb6ab1",
    "taille": 5774526
   },
-  "app/assets/mods/cuisinier-1.2.3.jar": {
-   "sha256": "be804c5e62b27ad432b251ae74975086962160390335ddafc4346f81eda62829",
-   "taille": 501150
+  "app/assets/mods/cuisinier-1.2.4.jar": {
+   "sha256": "3c94d7d811b633e3c488f0e872b1e3bb51e68c507ae5d9dd87698bb3d0e4d03a",
+   "taille": 501462
   },
   "app/assets/mods/culte-1.1.1.jar": {
    "sha256": "f1f1f6d36e200f8a36837702fb4023b9b5da3e55089f7a436bbfce13379526f3",
@@ -799,7 +800,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "aa73f9b1eb8465fa51f3317cd2c4d1ff21ec7f97314197b81a94f09880c10223",
+   "sha256": "9d307bc1422964fa4dc05c027c4a0ac3c96b77bb3d6d2e1978531d5667ff6ec6",
    "taille": 30
   },
   "app/waiting.ejs": {
