@@ -1,11 +1,11 @@
 {
- "numero": 188,
+ "numero": 189,
  "socle": 1,
  "notes": [
-  "Tableau des métiers : nouvelles vidéos du pêcheur, du fermier et du briquetier",
-  "Cuisine : nouvelles icônes pour le pain d'épices et le fromage",
-  "Cuisinier : postule à l'auberge ou à la cour du roi, chacune a sa lettre et son équipe",
-  "À la cour, on écrit à l'intendant du roi"
+  "Pêcheur : une hotte à porter sur le dos pour vendre son poisson partout (touche Y)",
+  "Pêcheur : casiers et filets à poser sur l'eau",
+  "Crabes et écrevisses au bord de l'eau, à attraper et à cuisiner",
+  "Vieux Gaspard, le silure d'or : un poisson légendaire, écoute les rumeurs du vieux pêcheur"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -720,6 +720,10 @@
    "sha256": "b703bf3cd282ff0f8c52e423ff334726544bf5ac14aac8342ccae6357f05f28e",
    "taille": 1564797
   },
+  "app/assets/mods/rivage-1.0.0.jar": {
+   "sha256": "faa2f7054867bdcbd7bfd58b706a5b1f4216cd3b7490695aa69308d41d3ee0ee",
+   "taille": 963343
+  },
   "app/assets/mods/roue-1.4.0.jar": {
    "sha256": "9708d557a48fe1b8dfaea3169423a8e8736ef6740ee031ae444d10ba603ab08d",
    "taille": 105088
@@ -801,7 +805,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "de14c37c0526319d60f0013c38aea82707fcbafbf3de0e9d45598b077af1a76a",
+   "sha256": "d19fa63cf8cb0f218679f9d1398239aedc9e490e27ca2acff06d54ac53fa4d4f",
    "taille": 30
   },
   "app/waiting.ejs": {
