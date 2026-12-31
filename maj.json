@@ -1,9 +1,9 @@
 {
- "numero": 181,
+ "numero": 182,
  "socle": 1,
  "notes": [
+  "Cinématiques (maître du jeu, F10) : montages plus rythmés, gestes du fermier et eau de l'arrosoir visibles dans les scènes",
   "Jeu de cartes des loups-garous : une boîte à poser sur une table, seize cartes, un meneur, jusqu'à 18 joueurs",
-  "Cinématiques (maître du jeu, F10) : les scènes montrent aussi l'interface, les blocs qui changent et les bruits",
   "Nouvelle besace en cuir : 18 cases, portée à la hanche, posée au sol, ouverte avec la touche ²",
   "Marchand de sirops : tout se fait à la main (verser, piler, remuer en rond, éventer le feu, remplir au robinet)",
   "Tableau des métiers en deux catégories : accès libre et sur candidature",
@@ -590,9 +590,9 @@
    "sha256": "ff5bdf1d226b5d6840d5751407257a6ed467b5c916c6078f096b009ce8eaa981",
    "taille": 138066
   },
-  "app/assets/mods/cinematiques-1.6.0.jar": {
-   "sha256": "df97ba75711bac81478d4928eb6a48823a891768bc0c4469ab1ad53de516a30f",
-   "taille": 188945
+  "app/assets/mods/cinematiques-1.7.0.jar": {
+   "sha256": "ed8fb0031e82f7cb13f1dc3fa1d8162c6f79b81c9922794ebea63f58fbf03ce8",
+   "taille": 199386
   },
   "app/assets/mods/coloredcity-1.12.0.jar": {
    "sha256": "21bd2ede3efdb8921ee5c27f96e5a8842cc30d65a62f5d995c57a3a8e2d52429",
@@ -799,7 +799,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "010a3f089e1057d7b2ba715d46bc21a39231ad17a9e7f3a4e7e29899a1c7930a",
+   "sha256": "63a3fdd2db622e83e45ee65aca1740311876ec81f5790a6a8d4be7011cd8076d",
    "taille": 30
   },
   "app/waiting.ejs": {
