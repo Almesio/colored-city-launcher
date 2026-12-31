@@ -1,7 +1,8 @@
 {
- "numero": 176,
+ "numero": 177,
  "socle": 1,
  "notes": [
+  "Marchand de sirops : tout se fait à la main (verser, piler, remuer en rond, éventer le feu, remplir au robinet)",
   "Tableau des métiers en deux catégories : accès libre et sur candidature",
   "Bruitages du médecin refaits avec de vrais enregistrements : massage, souffle, toux, étoffe, bandage"
  ],
@@ -554,9 +555,9 @@
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
    "taille": 113445
   },
-  "app/assets/mods/ateliers-1.4.0.jar": {
-   "sha256": "5c52d73732e93f9b6b432b98b996e9db6f057d8facda4712ef3787eaa04b2b2e",
-   "taille": 7041345
+  "app/assets/mods/ateliers-1.5.0.jar": {
+   "sha256": "4b6ef8632bd6c4133b7e5598c716c1a4d9cc1b8a7584c889b7c93b12497b3572",
+   "taille": 7141198
   },
   "app/assets/mods/banque-2.5.1.jar": {
    "sha256": "a813d593458fcb8dcd0f1df085993be84d6a49a08311b79e801e19d7eb20ef2f",
@@ -682,9 +683,9 @@
    "sha256": "19124c743ad23abe4c9c3310437c09107a88735412b12ae0a70bfd724cda2d82",
    "taille": 39163
   },
-  "app/assets/mods/oasis-1.0.0.jar": {
-   "sha256": "094d4f6e540e9d65f0e68e1aaa36a0b9b578471ad1f61d838586aa754ab275fb",
-   "taille": 349735
+  "app/assets/mods/oasis-1.1.0.jar": {
+   "sha256": "e88d49297a31b5bc992f2457a427ab6f49b9a0f442b76837c2710016606b663f",
+   "taille": 382872
   },
   "app/assets/mods/objets-1.12.2.jar": {
    "sha256": "8157a2bdec07b46596bad9fbb44c2f7fdfce323d2d92d8ae7b7509e7ceefccda",
@@ -787,7 +788,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "06127880b7216def97f33258564142c8f094298d11ebd4d76658b50952a54bf7",
+   "sha256": "3e01a608426252efa954c5a6de162d603d765083b8b04e4e25d2e62f14cb08be",
    "taille": 30
   },
   "app/waiting.ejs": {
