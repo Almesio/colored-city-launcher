@@ -1,7 +1,8 @@
 {
- "numero": 190,
+ "numero": 191,
  "socle": 1,
  "notes": [
+  "Corrigé : le jeu plantait quelques secondes après être entré dans un monde",
   "Pêcheur : une hotte à porter sur le dos pour vendre son poisson partout (touche H)",
   "Pêcheur : casiers et filets à poser sur l'eau",
   "Crabes et écrevisses au bord de l'eau, à attraper et à cuisiner",
@@ -720,9 +721,9 @@
    "sha256": "b703bf3cd282ff0f8c52e423ff334726544bf5ac14aac8342ccae6357f05f28e",
    "taille": 1564797
   },
-  "app/assets/mods/rivage-1.0.1.jar": {
-   "sha256": "f3193fb7b35a9b639a9131d934de057f4d995ad0000f137e7619ce3f8108bbf4",
-   "taille": 964415
+  "app/assets/mods/rivage-1.0.2.jar": {
+   "sha256": "763430fa3bd321abc674b235aba29dfcaf02eded0c0d0dc4851e145ac3ec94aa",
+   "taille": 963077
   },
   "app/assets/mods/roue-1.4.0.jar": {
    "sha256": "9708d557a48fe1b8dfaea3169423a8e8736ef6740ee031ae444d10ba603ab08d",
@@ -805,7 +806,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "52d0f40b773d3458bb777ec9de7a31340a85cf0df412a3a87a08f6d65efc7113",
+   "sha256": "bfb6fe02905c4a4707d608feed037bb124890ef9f0d3d5406be23675a5955aef",
    "taille": 30
   },
   "app/waiting.ejs": {
