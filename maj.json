@@ -1,7 +1,8 @@
 {
- "numero": 177,
+ "numero": 178,
  "socle": 1,
  "notes": [
+  "Cinématiques (maître du jeu, F10) : un plan peut montrer la vue du personnage, avec sa main et son outil",
   "Marchand de sirops : tout se fait à la main (verser, piler, remuer en rond, éventer le feu, remplir au robinet)",
   "Tableau des métiers en deux catégories : accès libre et sur candidature",
   "Bruitages du médecin refaits avec de vrais enregistrements : massage, souffle, toux, étoffe, bandage"
@@ -583,9 +584,9 @@
    "sha256": "ff5bdf1d226b5d6840d5751407257a6ed467b5c916c6078f096b009ce8eaa981",
    "taille": 138066
   },
-  "app/assets/mods/cinematiques-1.4.0.jar": {
-   "sha256": "0639ccb117f3a8acc47aed17bb3e3d024f69f1e376c9a6f0d3fa43b911fe5e64",
-   "taille": 160172
+  "app/assets/mods/cinematiques-1.5.0.jar": {
+   "sha256": "328936dbc04e40582b363c7bf4e730231735f15c7ae7aa2e7d4a2ef9411bf4a2",
+   "taille": 167878
   },
   "app/assets/mods/coloredcity-1.12.0.jar": {
    "sha256": "21bd2ede3efdb8921ee5c27f96e5a8842cc30d65a62f5d995c57a3a8e2d52429",
@@ -788,7 +789,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "3e01a608426252efa954c5a6de162d603d765083b8b04e4e25d2e62f14cb08be",
+   "sha256": "91c15527bebbecb9be2a879b1f24eef46a7d24e7b8fb03633a71b09d44064d8e",
    "taille": 30
   },
   "app/waiting.ejs": {
