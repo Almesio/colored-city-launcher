@@ -1,11 +1,12 @@
 {
- "numero": 184,
+ "numero": 185,
  "socle": 1,
  "notes": [
-  "Tableau des métiers : petites vidéos en boucle pour le fermier et le briquetier",
-  "La grande cinématique se lance seulement quand on prend le métier",
-  "Gens de la rue : des groupes de passants discutent, rient, se disputent et se promènent en ville",
-  "Maître du jeu : touche F4 pour les placer, choisir leurs skins et leurs phrases"
+  "Le fermier a un vrai étal : il vend couteau en fer, faux, arrosoir et graines",
+  "Nouveau fermier : 5 graines de 5 cultures au choix, offertes une seule fois",
+  "Un seul métier à la fois. Fermier et pêcheur se quittent au tableau des métiers",
+  "Au tableau, le patron embauche et renvoie son équipe",
+  "Un seul couteau de cuisine : celui en fer"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -640,9 +641,9 @@
    "sha256": "0ced4cbdc5b05ee36e3fde5b673b88f34e2a0febca09ee0fb1521534c1415e79",
    "taille": 2068515
   },
-  "app/assets/mods/fermage-1.1.1.jar": {
-   "sha256": "9aa4dd0d771a6255813ca8ccf9c80e7ff289abafa6cb5085cdcd3eed40809715",
-   "taille": 105433
+  "app/assets/mods/fermage-1.2.0.jar": {
+   "sha256": "1d36df94ee80264e804d7f779f6a52d97b6a61af75aa55a82b7cd919c5f83633",
+   "taille": 121479
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -740,9 +741,9 @@
    "sha256": "2db79eb1391531954a35dd691bd94739d3c8c8087e167e8a482e928297056ae0",
    "taille": 590621
   },
-  "app/assets/mods/tableau-1.2.0.jar": {
-   "sha256": "9912c83675c2a4380ae285397d029e75fee3cc77bc0389e71dbdff058024ed14",
-   "taille": 6363240
+  "app/assets/mods/tableau-1.3.0.jar": {
+   "sha256": "acb38525a1c482052713f0b75ef5ee4361adb99ce42cdd863a3635f0dcb7b625",
+   "taille": 6384425
   },
   "app/assets/mods/telescope-1.0.1.jar": {
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
@@ -801,7 +802,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "7fea7123c06c3da925c17738ea4a1190d6cbeadb450ba8f28f610659e9a0c400",
+   "sha256": "682736b5dd465729a09712c83ad40c761386f305ca3bd2538d5a057affb6d1fa",
    "taille": 30
   },
   "app/waiting.ejs": {
