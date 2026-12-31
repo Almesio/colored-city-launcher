@@ -1,7 +1,8 @@
 {
- "numero": 174,
+ "numero": 175,
  "socle": 1,
  "notes": [
+  "Cinématiques (maître du jeu, F10) : on te voit pêcher et ramer dans tes scènes, et le décor lointain se charge toujours",
   "Tableau des métiers refait : chaque métier est expliqué, avec un aperçu de sa vidéo",
   "Pêcheur et fermier : plus besoin de patron",
   "Devenir pêcheur lance la cinématique, puis un chemin GPS vers le lieu de travail",
@@ -585,9 +586,9 @@
    "sha256": "ff5bdf1d226b5d6840d5751407257a6ed467b5c916c6078f096b009ce8eaa981",
    "taille": 138066
   },
-  "app/assets/mods/cinematiques-1.2.0.jar": {
-   "sha256": "6b3a0305612d1f9787f38aeb470478c9343a2c6f7d0a1da1040c6759d63792e7",
-   "taille": 138835
+  "app/assets/mods/cinematiques-1.4.0.jar": {
+   "sha256": "0639ccb117f3a8acc47aed17bb3e3d024f69f1e376c9a6f0d3fa43b911fe5e64",
+   "taille": 160172
   },
   "app/assets/mods/coloredcity-1.12.0.jar": {
    "sha256": "21bd2ede3efdb8921ee5c27f96e5a8842cc30d65a62f5d995c57a3a8e2d52429",
@@ -790,7 +791,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "da3398624c27221651242e4a5c814791c91dd94d03936a73e0513c8983f4ea10",
+   "sha256": "c97d9ddd08dae5948467c7c6cfeea255787895e593f7344dba38c6b20246993b",
    "taille": 30
   },
   "app/waiting.ejs": {
