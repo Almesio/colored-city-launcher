@@ -1,7 +1,8 @@
 {
- "numero": 180,
+ "numero": 181,
  "socle": 1,
  "notes": [
+  "Jeu de cartes des loups-garous : une boîte à poser sur une table, seize cartes, un meneur, jusqu'à 18 joueurs",
   "Cinématiques (maître du jeu, F10) : les scènes montrent aussi l'interface, les blocs qui changent et les bruits",
   "Nouvelle besace en cuir : 18 cases, portée à la hanche, posée au sol, ouverte avec la touche ²",
   "Marchand de sirops : tout se fait à la main (verser, piler, remuer en rond, éventer le feu, remplir au robinet)",
@@ -665,6 +666,10 @@
    "sha256": "e33f7fd971e84bcb9b6302d0661437ebbf6394ae47c469f6ebb1775a65e01fbd",
    "taille": 239621
   },
+  "app/assets/mods/loupgarou-1.0.0.jar": {
+   "sha256": "195a661bc8ce6b5f78974c4877e0d56839a24c3efd94e9e6130b2897031cf385",
+   "taille": 1570216
+  },
   "app/assets/mods/magie-1.1.0.jar": {
    "sha256": "8127114b8e9439b8ae524a9ffcc556da4774acd42e6aa5a34fb7f141346a976d",
    "taille": 470671
@@ -794,7 +799,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "6728281d61ab52bcadbbdc71dcfd3b9a202969978cdbd7f2428a39202faac932",
+   "sha256": "010a3f089e1057d7b2ba715d46bc21a39231ad17a9e7f3a4e7e29899a1c7930a",
    "taille": 30
   },
   "app/waiting.ejs": {
