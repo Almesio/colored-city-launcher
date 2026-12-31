@@ -1,8 +1,8 @@
 {
- "numero": 189,
+ "numero": 190,
  "socle": 1,
  "notes": [
-  "Pêcheur : une hotte à porter sur le dos pour vendre son poisson partout (touche Y)",
+  "Pêcheur : une hotte à porter sur le dos pour vendre son poisson partout (touche H)",
   "Pêcheur : casiers et filets à poser sur l'eau",
   "Crabes et écrevisses au bord de l'eau, à attraper et à cuisiner",
   "Vieux Gaspard, le silure d'or : un poisson légendaire, écoute les rumeurs du vieux pêcheur"
@@ -720,9 +720,9 @@
    "sha256": "b703bf3cd282ff0f8c52e423ff334726544bf5ac14aac8342ccae6357f05f28e",
    "taille": 1564797
   },
-  "app/assets/mods/rivage-1.0.0.jar": {
-   "sha256": "faa2f7054867bdcbd7bfd58b706a5b1f4216cd3b7490695aa69308d41d3ee0ee",
-   "taille": 963343
+  "app/assets/mods/rivage-1.0.1.jar": {
+   "sha256": "f3193fb7b35a9b639a9131d934de057f4d995ad0000f137e7619ce3f8108bbf4",
+   "taille": 964415
   },
   "app/assets/mods/roue-1.4.0.jar": {
    "sha256": "9708d557a48fe1b8dfaea3169423a8e8736ef6740ee031ae444d10ba603ab08d",
@@ -805,7 +805,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "d19fa63cf8cb0f218679f9d1398239aedc9e490e27ca2acff06d54ac53fa4d4f",
+   "sha256": "52d0f40b773d3458bb777ec9de7a31340a85cf0df412a3a87a08f6d65efc7113",
    "taille": 30
   },
   "app/waiting.ejs": {
