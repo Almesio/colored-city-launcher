@@ -1,14 +1,14 @@
 {
- "numero": 222,
+ "numero": 223,
  "socle": 1,
  "notes": [
+  "Icône du houblon redessinée",
   "Nouvelle icône du houblon",
   "Terrains : dessine la forme toi-même sur un plan vu d'en haut. Elle vaut du fond du monde jusqu'au ciel",
   "Mère Reinette achète tes pommes et tes baies, et vend le cueilloir. Elle remplace Monsieur Baie",
   "Pommes : quelques-unes seulement dans les arbres, et pas tous les jours au même endroit",
   "Vigne : le piquet est plus haut, et on cueille six grappes, une par une",
-  "Éleveur : la bête achetée va dans ton sac, et tu la poses où tu veux",
-  "Houblon : il grimpe sur une grande perche de trois blocs, le long de ses cordes"
+  "Éleveur : la bête achetée va dans ton sac, et tu la poses où tu veux"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -703,8 +703,8 @@
    "sha256": "2ed1d1a26f7a4a8155c27185749f252dfc9833d840a17a0b2d52178afb2212b1",
    "taille": 245715
   },
-  "app/assets/mods/metiers-1.5.1.jar": {
-   "sha256": "b539101243b2e6917ae0212c164d5be161a10588434a9a033dc109231137224e",
+  "app/assets/mods/metiers-1.5.2.jar": {
+   "sha256": "0f5cbf36d17b9111bd1182f8f53506ed785c5417f638c976ed089c551234f99a",
    "taille": 648414
   },
   "app/assets/mods/nouveautes-1.0.0.jar": {
@@ -824,7 +824,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "0a1b8dce148af412da612befd4ad9bbb707886980df96bf1439f55609e825775",
+   "sha256": "efea0f8d9e6c0638a66666791a9239aac1358f3744dc5347c1528591da03333b",
    "taille": 30
   },
   "app/waiting.ejs": {
