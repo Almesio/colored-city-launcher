@@ -1,12 +1,12 @@
 {
- "numero": 203,
+ "numero": 204,
  "socle": 1,
  "notes": [
-  "Éleveur : le collègue que tu ajoutes devient éleveur automatiquement",
+  "Corrigé : /metiers retirer enlève vraiment le métier, même donné par /metier donner",
+  "Maîtres du jeu : /metier retirer <joueur> lui enlève son métier, quel qu'il soit",
+  "Éleveur : ton collègue devient éleveur avec toi, et perd le métier quand tu le retires",
   "Éleveur : achète ou loue un pré à son panneau, et prends jusqu'à 4 collègues avec toi",
   "Fermier : plus besoin d'avoir ton propre terrain",
-  "Fermier : 50 plants en terre au plus, et un message dit pourquoi une plante ne se récolte pas",
-  "Arrosoir : il se remplit en plongeant dans l'eau, et verse de vrais filets d'eau",
   "Cuisinier : soupe de crabe, crabe farci et écrevisses au beurre, lui seul les cuisine"
  ],
  "fichiers": {
@@ -750,17 +750,17 @@
    "sha256": "2db79eb1391531954a35dd691bd94739d3c8c8087e167e8a482e928297056ae0",
    "taille": 590621
   },
-  "app/assets/mods/tableau-1.4.1.jar": {
-   "sha256": "039098c6ce351e79153d2cffe9d1838deb6e3f8c6baae0699153b7f3f96ca90a",
-   "taille": 7297277
+  "app/assets/mods/tableau-1.4.2.jar": {
+   "sha256": "98ea5a26b615d196508b05bf4d6862b933ad5bc3d4105d29f7b109195b171273",
+   "taille": 7314094
   },
   "app/assets/mods/telescope-1.0.1.jar": {
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
    "taille": 749582
   },
-  "app/assets/mods/terrains-1.1.1.jar": {
-   "sha256": "76966d88b2b2216f4c51b24f5dd48271dfe7ff622f8d2393070fc0719c70f61b",
-   "taille": 274589
+  "app/assets/mods/terrains-1.1.2.jar": {
+   "sha256": "d62ca6c810b8e9ffafb5f848b6e6ccaa18ccfa6cc6ff56a2599f7b824556fe3f",
+   "taille": 275535
   },
   "app/assets/mods/zonesmobs-1.0.0.jar": {
    "sha256": "d4a6969db540b4758494d4aec59e936c93b2760273a575fa38462eec53e7a155",
@@ -815,7 +815,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "64415539a515f04b8a815e7954d57000f4d35c105b8b4d4e078130dccfd03c1c",
+   "sha256": "ac5284c881be73aaa2d620e042326e9b96dfe9cb97ecf013cc813a67d4fa1b03",
    "taille": 30
   },
   "app/waiting.ejs": {
