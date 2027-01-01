@@ -1,14 +1,13 @@
 {
- "numero": 227,
+ "numero": 228,
  "socle": 1,
  "notes": [
-  "Casier du garde : trois tenues, un râtelier, et ton personnage habillé à l'écran",
-  "Sept nouveaux vendeurs de métier : bûcheron, briquetier, boucher, éleveur, cuisinière, tavernière, médecin",
-  "Champignons à cueillir à la main, et rayon du cuisinier chez Mère Reinette",
-  "Enclume : onglet Métiers, avec les outils de tous les métiers",
-  "Bûcheron : que du bois. Le métier de chasseur est mis de côté",
-  "Éleveur : des ruches de paille, chez le marchand de bestiaux. Pose-les près des fleurs",
-  "Miel : clic droit avec une fiole vide, quatre fioles par ruche pleine. Il sert à l'hydromel"
+  "Médecin : la table d'apothicaire. Pile, roule, lime et remplis tes fioles à la souris",
+  "Six remèdes à préparer, et seul un médecin sait le faire",
+  "Nouveau vendeur : le médecin. Il vend tes remèdes quand tu n'es pas là",
+  "Casiers redessinés, et un nouveau casier pour le brasseur",
+  "Casiers : le patron ne demande plus que des objets de son métier",
+  "Le remède des bêtes se prend chez le médecin. Mère Reinette n'achète plus les baies lumineuses"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -599,10 +598,6 @@
    "sha256": "ff5bdf1d226b5d6840d5751407257a6ed467b5c916c6078f096b009ce8eaa981",
    "taille": 138066
   },
-  "app/assets/mods/casiers-1.0.0.jar": {
-   "sha256": "240974b5a181dd7988ed663b6f415d8a3554fbaf744bba199a49527ce37bc773",
-   "taille": 128752
-  },
   "app/assets/mods/cinematiques-1.7.0.jar": {
    "sha256": "ed8fb0031e82f7cb13f1dc3fa1d8162c6f79b81c9922794ebea63f58fbf03ce8",
    "taille": 199386
@@ -659,10 +654,6 @@
    "sha256": "0ced4cbdc5b05ee36e3fde5b673b88f34e2a0febca09ee0fb1521534c1415e79",
    "taille": 2068515
   },
-  "app/assets/mods/fermage-1.9.0.jar": {
-   "sha256": "52d00935972f4d2a3a1177d741461a4a8fba8e7b816ecda769528d65ca0d0520",
-   "taille": 336287
-  },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
    "taille": 577935
@@ -698,10 +689,6 @@
   "app/assets/mods/maitre-1.12.0.jar": {
    "sha256": "e8de6a329207b376091001848a307c466bd8cc6456534e108235b54495f6fedd",
    "taille": 77543
-  },
-  "app/assets/mods/medecine-1.2.3.jar": {
-   "sha256": "ba535150cfdfa432da245d114c44378a1eefb64b35b35e90c1eec987ec679471",
-   "taille": 425902
   },
   "app/assets/mods/messe-1.2.0.jar": {
    "sha256": "2ed1d1a26f7a4a8155c27185749f252dfc9833d840a17a0b2d52178afb2212b1",
@@ -754,10 +741,6 @@
   "app/assets/mods/rpa-1.6.1.jar": {
    "sha256": "c7b1c0485ea4067d55c7001ad729a0570d627dac303aab770b0e03ebff8f2d88",
    "taille": 2438059
-  },
-  "app/assets/mods/ruches-1.0.0.jar": {
-   "sha256": "faf21f013942ff1a753c2f29d425f3acf48128cfe4ee409d7bffd7bdc0a411f4",
-   "taille": 28603
   },
   "app/assets/mods/souk-1.2.0.jar": {
    "sha256": "75768f8a057c8c880c4f3a894a9fcf9e5f5eaf695a32e82894e04fcd79204082",
@@ -836,7 +819,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "7c1362512cc97a02629b2544063e1de607660acd2a1b1f8c43e77c1bc3931a7c",
+   "sha256": "bf4fb1f2d7cd1dcd567e7b8c2df5af6609d570cb965d816a820d85d1d4addfe4",
    "taille": 30
   },
   "app/waiting.ejs": {
