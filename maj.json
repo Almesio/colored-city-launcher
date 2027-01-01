@@ -1,13 +1,13 @@
 {
- "numero": 224,
+ "numero": 225,
  "socle": 1,
  "notes": [
-  "Nouvelle interface du fermier : tout ce que tu peux vendre est déjà sur la balance",
-  "Retire ce que tu veux garder avec − et +, puis un seul bouton pour vendre",
-  "Le fermier te parle et explique chaque graine",
-  "Les pièces tombent dans ta bourse quand tu vends",
-  "Brasseur : on ne voit plus le bras pendant le travail",
-  "Créatif : un onglet Brasseur avec ses outils, ses ingrédients et ses boissons"
+  "Nouveau meuble : le casier, pour le médecin, l'éleveur, le forgeron et le briquetier",
+  "Porte du haut : ton coffre à toi. Porte du bas : le coffre de ton entreprise",
+  "Le patron y met les ingrédients, ses employés se servent",
+  "Le patron choisit ce qu'il demande ; les employés déposent leurs fabrications et ne peuvent plus les reprendre",
+  "Journal du coffre, pour le patron : qui a pris, qui a déposé",
+  "Brasseur recruté : il reçoit son carnet et sa tenue"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -598,6 +598,10 @@
    "sha256": "ff5bdf1d226b5d6840d5751407257a6ed467b5c916c6078f096b009ce8eaa981",
    "taille": 138066
   },
+  "app/assets/mods/casiers-1.0.0.jar": {
+   "sha256": "240974b5a181dd7988ed663b6f415d8a3554fbaf744bba199a49527ce37bc773",
+   "taille": 128752
+  },
   "app/assets/mods/cinematiques-1.7.0.jar": {
    "sha256": "ed8fb0031e82f7cb13f1dc3fa1d8162c6f79b81c9922794ebea63f58fbf03ce8",
    "taille": 199386
@@ -758,9 +762,9 @@
    "sha256": "2db79eb1391531954a35dd691bd94739d3c8c8087e167e8a482e928297056ae0",
    "taille": 590621
   },
-  "app/assets/mods/tableau-1.5.1.jar": {
-   "sha256": "9300b4b13a8dbb6212f5afb8485b60e00d3520aaf9d748367b9b8f606e659273",
-   "taille": 7319727
+  "app/assets/mods/tableau-1.5.2.jar": {
+   "sha256": "d35675270a4dc4cace3ae743b8bf3b4b3d73f1ffa8ec0cbdb706371520eaf9b8",
+   "taille": 7320362
   },
   "app/assets/mods/telescope-1.0.1.jar": {
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
@@ -823,7 +827,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "7b0f74177c393c1efdea044213fb8f4ba0e9d3dfaaccfd3dd8b72ed6bd17a49f",
+   "sha256": "b3737284a0b0b59882c945f018794a56fb143f03d40a5c07c1eda5b57762252e",
    "taille": 30
   },
   "app/waiting.ejs": {
