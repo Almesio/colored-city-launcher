@@ -1,7 +1,8 @@
 {
- "numero": 197,
+ "numero": 198,
  "socle": 1,
  "notes": [
+  "Boissons : nouvelles icônes pour la cervoise, l'hydromel, le cidre, le vin et l'eau-de-vie",
   "Jambe cassée : un signal à l'écran dit pourquoi tu marches moins vite",
   "Maîtres du jeu : /medecine soigner <joueur> guérit tout"
  ],
@@ -690,9 +691,9 @@
    "sha256": "2ed1d1a26f7a4a8155c27185749f252dfc9833d840a17a0b2d52178afb2212b1",
    "taille": 245715
   },
-  "app/assets/mods/metiers-1.4.3.jar": {
-   "sha256": "ca851c60a3a3352146939cc6613ea9363f6cacb1e348359d44f8c5aba009aa42",
-   "taille": 674901
+  "app/assets/mods/metiers-1.4.4.jar": {
+   "sha256": "398cba377713befebf714e42710f620b237ff72e6f87ae269f973d7d6fbbc39f",
+   "taille": 676403
   },
   "app/assets/mods/nouveautes-1.0.0.jar": {
    "sha256": "19124c743ad23abe4c9c3310437c09107a88735412b12ae0a70bfd724cda2d82",
@@ -807,7 +808,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "4958011d6c2c35732889e02038084e5c239b355ef4d391f81498a09d7d35ef2e",
+   "sha256": "644f6a332552f79ee2c638fff66203f655d7166ae1913798377448800a21fa07",
    "taille": 30
   },
   "app/waiting.ejs": {
