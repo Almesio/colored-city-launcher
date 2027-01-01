@@ -1,14 +1,14 @@
 {
- "numero": 218,
+ "numero": 219,
  "socle": 1,
  "notes": [
+  "Pommes des arbres : une grosse pomme simple en 3D, avec sa queue et sa feuille",
   "Pommes des arbres en vraie 3D quand on tient le cueilloir",
   "Éleveur : la bête achetée va dans ton sac, et tu la poses où tu veux",
   "Terrains : suivre la clôture ou tracer la forme à la main, même si le champ n'est pas carré",
   "Raisin et houblon : on tire chaque fruit à la main et on le pose dans son panier",
   "Houblon : il grimpe sur une grande perche de trois blocs, le long de ses cordes",
-  "Piquet et vigne redessinés, avec un vrai feuillage",
-  "Brasseur : on travaille de ses mains, comme le marchand de sirops : moulin, pressoir, cuve, alambic et grand fût"
+  "Piquet et vigne redessinés, avec un vrai feuillage"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -559,9 +559,9 @@
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
    "taille": 113445
   },
-  "app/assets/mods/ateliers-1.7.1.jar": {
-   "sha256": "e60d5ef7b6b689b2a4d2675fcfdba3e040e225e864a1cb034ef12c517a8ea300",
-   "taille": 7320142
+  "app/assets/mods/ateliers-1.7.2.jar": {
+   "sha256": "75150a8e2cb4961507742602656aaa8ca391a70d7d1c26fbd510d0d5434675de",
+   "taille": 7313816
   },
   "app/assets/mods/badauds-1.0.0.jar": {
    "sha256": "2dfa3fa82db1009bb3c6560c0585e9d68eb7b26e15adfaf6c5b6e71c72d5b01e",
@@ -824,7 +824,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "88444502af13569e3ca52ab93c07a835c3c2675b4539a527d1c2f3563c01cb46",
+   "sha256": "1e1be29db90c7e03a7ee28ecd1b7c7b962f5781cc8ed18e7dfcd7c5c8374f09a",
    "taille": 30
   },
   "app/waiting.ejs": {
