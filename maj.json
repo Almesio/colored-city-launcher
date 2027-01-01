@@ -1,14 +1,13 @@
 {
- "numero": 201,
+ "numero": 202,
  "socle": 1,
  "notes": [
-  "Marchand de bestiaux redessiné : chapeau de paille, peau de mouton et tablier de cuir",
-  "Mineur : gisement de pierre à miner, il donne des pierres et repousse tout seul",
-  "Terrains à vendre : le roi trace une parcelle et plante son panneau, un joueur l'achète ou la reçoit",
-  "Fermier : il te faut maintenant ton propre terrain, tu travailles à ton compte",
-  "Boissons : nouvelles icônes pour la cervoise, l'hydromel, le cidre, le vin et l'eau-de-vie",
-  "Jambe cassée : un signal à l'écran dit pourquoi tu marches moins vite",
-  "Maîtres du jeu : /medecine soigner <joueur> guérit tout"
+  "Éleveur : achète ou loue un pré à son panneau, et prends jusqu'à 4 collègues avec toi",
+  "Fermier : plus besoin d'avoir ton propre terrain",
+  "Fermier : 50 plants en terre au plus, et un message dit pourquoi une plante ne se récolte pas",
+  "Arrosoir : il se remplit en plongeant dans l'eau, et verse de vrais filets d'eau",
+  "Cuisinier : soupe de crabe, crabe farci et écrevisses au beurre, lui seul les cuisine",
+  "Vendre sa récolte : le hibou ne propose que les cuisiniers en ligne"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -611,9 +610,9 @@
    "sha256": "597851c2ed957f856d74416e181af1f3450b18cec8ca13a7b3f5555cb2fb6ab1",
    "taille": 5774526
   },
-  "app/assets/mods/cuisinier-1.2.4.jar": {
-   "sha256": "3c94d7d811b633e3c488f0e872b1e3bb51e68c507ae5d9dd87698bb3d0e4d03a",
-   "taille": 501462
+  "app/assets/mods/cuisinier-1.3.0.jar": {
+   "sha256": "f9f4f8212d2833274b9c229c5a3dd1871bd41373fd59608d5c34e8e9208f6c26",
+   "taille": 509068
   },
   "app/assets/mods/culte-1.1.1.jar": {
    "sha256": "f1f1f6d36e200f8a36837702fb4023b9b5da3e55089f7a436bbfce13379526f3",
@@ -647,9 +646,9 @@
    "sha256": "0ced4cbdc5b05ee36e3fde5b673b88f34e2a0febca09ee0fb1521534c1415e79",
    "taille": 2068515
   },
-  "app/assets/mods/fermage-1.3.0.jar": {
-   "sha256": "c91cc86398c8e61471b553564ed4d66e20eb1435d5cdf389775df6b1a1e34fad",
-   "taille": 122503
+  "app/assets/mods/fermage-1.4.0.jar": {
+   "sha256": "ddc7c1d1b2b2ba9cac58558f8b5bc88e06944d8e6af05461f999ab6de527f981",
+   "taille": 153030
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -707,17 +706,17 @@
    "sha256": "e88d49297a31b5bc992f2457a427ab6f49b9a0f442b76837c2710016606b663f",
    "taille": 382872
   },
-  "app/assets/mods/objets-1.12.2.jar": {
-   "sha256": "8157a2bdec07b46596bad9fbb44c2f7fdfce323d2d92d8ae7b7509e7ceefccda",
-   "taille": 9879171
+  "app/assets/mods/objets-1.12.3.jar": {
+   "sha256": "c916c49073a4db965ead53afaaa900628f3ab171b788ff5e1a02166e452a44e6",
+   "taille": 9879187
   },
   "app/assets/mods/paysage-1.0.0.jar": {
    "sha256": "b8f8e7adec42efd3f22830e08bee579aaffacf52160e73acd79ec31502bd0d31",
    "taille": 2246589
   },
-  "app/assets/mods/pecherie-1.2.2.jar": {
-   "sha256": "8f75a7ebefa747aa82284abf14b30479f515c896634f7fe4917cec89e0bb3394",
-   "taille": 99342
+  "app/assets/mods/pecherie-1.2.3.jar": {
+   "sha256": "38ea26b322c75bd9c45415af87ef01d5a74b258af335e3a6445d2b3f22594203",
+   "taille": 99408
   },
   "app/assets/mods/pecheur-1.0.0.jar": {
    "sha256": "4c47753360c4e096fa8c20b13aa315cbc5b3c63ffbf1558871be1c13ea711fa0",
@@ -727,9 +726,9 @@
    "sha256": "b703bf3cd282ff0f8c52e423ff334726544bf5ac14aac8342ccae6357f05f28e",
    "taille": 1564797
   },
-  "app/assets/mods/rivage-1.0.3.jar": {
-   "sha256": "3145c1349f0f3553ae347cbf247b23b10fbb0231e40fc14a4f179e3152abac08",
-   "taille": 965052
+  "app/assets/mods/rivage-1.0.4.jar": {
+   "sha256": "5dd12b7a62e95ea6c2a88ee51e77a83303021ce3471e859de6a4f34df5be2266",
+   "taille": 963130
   },
   "app/assets/mods/roue-1.4.0.jar": {
    "sha256": "9708d557a48fe1b8dfaea3169423a8e8736ef6740ee031ae444d10ba603ab08d",
@@ -759,9 +758,9 @@
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
    "taille": 749582
   },
-  "app/assets/mods/terrains-1.0.0.jar": {
-   "sha256": "603e47f1c0aaa1dc21e41d72d6f92cb47d12eccaac17f7c92beb582dd99e6b69",
-   "taille": 249802
+  "app/assets/mods/terrains-1.1.0.jar": {
+   "sha256": "d3f8fea844c43b30e7e09b7b98ae38a87788e9dfc8d60c24358bb9b0b81d868a",
+   "taille": 274252
   },
   "app/assets/mods/zonesmobs-1.0.0.jar": {
    "sha256": "d4a6969db540b4758494d4aec59e936c93b2760273a575fa38462eec53e7a155",
@@ -816,7 +815,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "c3ec8663390fafded8038745abfd631c0b4a6f8585f74329c9312532f16c885d",
+   "sha256": "6ec113c44b504bbab58d6995d33c17ff87b9da1cb13885120f915df973baeccf",
    "taille": 30
   },
   "app/waiting.ejs": {
