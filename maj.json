@@ -1,12 +1,12 @@
 {
- "numero": 220,
+ "numero": 221,
  "socle": 1,
  "notes": [
+  "Terrains : dessine la forme toi-même sur un plan vu d'en haut. Elle vaut du fond du monde jusqu'au ciel",
   "Mère Reinette achète tes pommes et tes baies, et vend le cueilloir. Elle remplace Monsieur Baie",
   "Pommes : quelques-unes seulement dans les arbres, et pas tous les jours au même endroit",
   "Vigne : le piquet est plus haut, et on cueille six grappes, une par une",
   "Éleveur : la bête achetée va dans ton sac, et tu la poses où tu veux",
-  "Terrains : suivre la clôture ou tracer la forme à la main, même si le champ n'est pas carré",
   "Houblon : il grimpe sur une grande perche de trois blocs, le long de ses cordes"
  ],
  "fichiers": {
@@ -766,9 +766,9 @@
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
    "taille": 749582
   },
-  "app/assets/mods/terrains-1.2.0.jar": {
-   "sha256": "1b10662f395f3d9b9f96e0bd01f2d73149dae35d828bf83b4dfbb15c8bb1ace5",
-   "taille": 289757
+  "app/assets/mods/terrains-1.3.0.jar": {
+   "sha256": "1adf70d5e9deda02b4df2ac8643086f38fb4fac348e7b15edf871a2f059b9c1a",
+   "taille": 296840
   },
   "app/assets/mods/zonesmobs-1.0.0.jar": {
    "sha256": "d4a6969db540b4758494d4aec59e936c93b2760273a575fa38462eec53e7a155",
@@ -823,7 +823,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "709567e5af696b94ce31ab387fa919b53a48ad5b916db9fed3b9e079f6f7dec6",
+   "sha256": "2fec56b2bb259a40ccae69196e7a1a56cee9eaeb421b455fcdedc0b6598d0e26",
    "taille": 30
   },
   "app/waiting.ejs": {
