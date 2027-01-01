@@ -1,7 +1,8 @@
 {
- "numero": 195,
+ "numero": 196,
  "socle": 1,
  "notes": [
+  "Éleveur : une tenue complète offerte par le marchand, et une bête à gagner à la loterie",
   "Créatif : nouveau rayon « Élevage », avec le marchand de bestiaux et tout son matériel",
   "Récoltes : les gestes à deux mains sont refaits, les bras ne s'étirent plus",
   "Fermier : la faucille remplace le couteau, en vente chez le fermier",
@@ -626,9 +627,9 @@
    "sha256": "60bea894759f64f5545ea7065018f5ba48f121cfd2a1cd453f46802a2b827c26",
    "taille": 246540
   },
-  "app/assets/mods/elevage-1.0.2.jar": {
-   "sha256": "3f4f68e817ff3ad1b0ddaf6b272ed447ad924e8379423409fadf277959560501",
-   "taille": 1021202
+  "app/assets/mods/elevage-1.0.3.jar": {
+   "sha256": "ac15a0c6ba31addfbf47b7cf41c3b14a744b2021a360153e506e3c2e3024b57a",
+   "taille": 1380976
   },
   "app/assets/mods/entreprise-1.5.0.jar": {
    "sha256": "abb7bf333bda3d919e093261c2342103a95b790350ffcc66e2b3af1e7c4d5a84",
@@ -811,7 +812,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "7a0b762c678d73206673de7ae6d7b532648833be8285ae6d5991ea41dad7a198",
+   "sha256": "823f78496e052925f92300402e29354abb5c0be645a9d10d870949e183cc33af",
    "taille": 30
   },
   "app/waiting.ejs": {
