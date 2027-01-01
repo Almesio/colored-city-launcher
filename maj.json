@@ -1,13 +1,13 @@
 {
- "numero": 210,
+ "numero": 211,
  "socle": 1,
  "notes": [
+  "Tableau des métiers : la fiche de l'éleveur explique le métier et comment le devenir",
   "Patrons : recruter dans le livre de comptes donne le métier, renvoyer le retire",
   "Tableau des métiers : il présente le métier et permet d'écrire au patron, plus d'embauche dessus",
   "Employés : quitter l'entreprise, c'est quitter le métier",
   "Brasseur : icônes des moûts et des jus redessinées",
-  "Carnet du fermier redessiné, dans le même style que celui du pêcheur",
-  "Fermier : une plante donne 1 ou 2 récoltes, parfois 3, mais plus de graines, et il faut ressemer"
+  "Carnet du fermier redessiné, dans le même style que celui du pêcheur"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -754,9 +754,9 @@
    "sha256": "2db79eb1391531954a35dd691bd94739d3c8c8087e167e8a482e928297056ae0",
    "taille": 590621
   },
-  "app/assets/mods/tableau-1.5.0.jar": {
-   "sha256": "50cf555062c25534401fd133092f6bc70f4d32ddff6434067563d4ca64bfbafe",
-   "taille": 7318670
+  "app/assets/mods/tableau-1.5.1.jar": {
+   "sha256": "9300b4b13a8dbb6212f5afb8485b60e00d3520aaf9d748367b9b8f606e659273",
+   "taille": 7319727
   },
   "app/assets/mods/telescope-1.0.1.jar": {
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
@@ -819,7 +819,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "3fa46297c2efed0b3be8ea657655839720b43f58e9203d25a7077c3352d2bb9d",
+   "sha256": "0026ed8e0671dcffe0c61bcf203741fa7f2d76a2190f9513124cde1b9a8497f4",
    "taille": 30
   },
   "app/waiting.ejs": {
