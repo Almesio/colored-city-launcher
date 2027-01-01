@@ -1,7 +1,8 @@
 {
- "numero": 214,
+ "numero": 215,
  "socle": 1,
  "notes": [
+  "Cueilloir à pommes : sous un chêne, vise une pomme mûre et clic droit pour la cueillir",
   "Raisin et houblon : on tire chaque fruit à la main et on le pose dans son panier",
   "Houblon : il grimpe sur une grande perche de trois blocs, le long de ses cordes",
   "Piquet et vigne redessinés, avec un vrai feuillage",
@@ -558,9 +559,9 @@
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
    "taille": 113445
   },
-  "app/assets/mods/ateliers-1.6.0.jar": {
-   "sha256": "0fcfa77e40fdb30aafd472afe31949918708f7b8cd90cac26b2e09dcaacfc302",
-   "taille": 7180545
+  "app/assets/mods/ateliers-1.7.0.jar": {
+   "sha256": "cd9d7c6d1581ad7ea58f08f1f9e5eb68f86859b0b4fef69cbfc900737f7af82d",
+   "taille": 7313485
   },
   "app/assets/mods/badauds-1.0.0.jar": {
    "sha256": "2dfa3fa82db1009bb3c6560c0585e9d68eb7b26e15adfaf6c5b6e71c72d5b01e",
@@ -823,7 +824,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "d2a8790e279a5fbdcca17ccbc75482fc99858338e690d94d97d9df733730d72b",
+   "sha256": "3845f80da508422a6c96904657abf62c570dc15801a122ee88cecbf4e30b66c9",
    "taille": 30
   },
   "app/waiting.ejs": {
