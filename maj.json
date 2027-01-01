@@ -1,14 +1,13 @@
 {
- "numero": 205,
+ "numero": 206,
  "socle": 1,
  "notes": [
+  "Arrosoir : une barre montre où en est le remplissage",
   "Forgeron et brasseur : un vendeur tient leur comptoir quand ils ne sont pas là, et l'argent va à leur entreprise",
   "Corrigé : /metiers retirer enlève vraiment le métier, même donné par /metier donner",
   "Maîtres du jeu : /metier retirer <joueur> lui enlève son métier, quel qu'il soit",
   "Éleveur : ton collègue devient éleveur avec toi, et perd le métier quand tu le retires",
-  "Éleveur : achète ou loue un pré à son panneau, et prends jusqu'à 4 collègues avec toi",
-  "Fermier : plus besoin d'avoir ton propre terrain",
-  "Cuisinier : soupe de crabe, crabe farci et écrevisses au beurre, lui seul les cuisine"
+  "Éleveur : achète ou loue un pré à son panneau, et prends jusqu'à 4 collègues avec toi"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -651,9 +650,9 @@
    "sha256": "0ced4cbdc5b05ee36e3fde5b673b88f34e2a0febca09ee0fb1521534c1415e79",
    "taille": 2068515
   },
-  "app/assets/mods/fermage-1.4.0.jar": {
-   "sha256": "ddc7c1d1b2b2ba9cac58558f8b5bc88e06944d8e6af05461f999ab6de527f981",
-   "taille": 153030
+  "app/assets/mods/fermage-1.4.1.jar": {
+   "sha256": "5b5ef64a54a1289740828610ee896e73e4968b3423a5e2a8db4a8e3c4a7b60b4",
+   "taille": 156297
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -820,7 +819,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "1f3190b5e9f2fb8365641da43f0177a70d15da7333eca9bf4a68a92397c72fd9",
+   "sha256": "d1ed9ab5828f85734f008040bc75fb253692213dd1c597d3131ad2f64a6d373e",
    "taille": 30
   },
   "app/waiting.ejs": {
