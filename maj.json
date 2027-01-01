@@ -1,7 +1,8 @@
 {
- "numero": 212,
+ "numero": 213,
  "socle": 1,
  "notes": [
+  "Brasseur : on travaille de ses mains, comme le marchand de sirops : moulin, pressoir, cuve, alambic et grand fût",
   "Vigne : le fermier plante son raisin sur des piquets, attend, et cueille les grappes",
   "Cuisinier : tarte aux raisins et poulet aux raisins",
   "Tableau des métiers : la fiche de l'éleveur explique le métier et comment le devenir",
@@ -558,9 +559,9 @@
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
    "taille": 113445
   },
-  "app/assets/mods/ateliers-1.5.1.jar": {
-   "sha256": "370361b0e714737a6567a14f0942757ea863495e214a2f582885d6574321ca57",
-   "taille": 7136425
+  "app/assets/mods/ateliers-1.6.0.jar": {
+   "sha256": "0fcfa77e40fdb30aafd472afe31949918708f7b8cd90cac26b2e09dcaacfc302",
+   "taille": 7180545
   },
   "app/assets/mods/badauds-1.0.0.jar": {
    "sha256": "2dfa3fa82db1009bb3c6560c0585e9d68eb7b26e15adfaf6c5b6e71c72d5b01e",
@@ -581,6 +582,10 @@
   "app/assets/mods/bouquets-1.2.0.jar": {
    "sha256": "232c4f24e6c22076bd53a86eb22c1d50111f720554ab8321da1840e5f089277d",
    "taille": 43038
+  },
+  "app/assets/mods/brassage-1.0.0.jar": {
+   "sha256": "5632f83fa1a04757f5d89654306c109ec5e1ff2425185af8387a891e2c0e4757",
+   "taille": 81891
   },
   "app/assets/mods/briquetier-1.2.3.jar": {
    "sha256": "c1f96c7a0f9ebc4a641c79300e21108eadc8fc3970e63ae9aebf2ae53419cc26",
@@ -819,7 +824,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "b8de34849d9814826f26efcb02263e6a6e56d2bdd4fa54625db7b1dcd1184e24",
+   "sha256": "42ccaa1bc90cea719b747621c210b6d3c527201ccdc1146ba0a3ababede525d8",
    "taille": 30
   },
   "app/waiting.ejs": {
