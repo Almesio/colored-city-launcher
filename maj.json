@@ -1,7 +1,8 @@
 {
- "numero": 192,
+ "numero": 193,
  "socle": 1,
  "notes": [
+  "Éleveur : toutes les bêtes sont redessinées, avec de vrais poussins et de nouveaux gestes",
   "Nouveau métier : éleveur, sur embauche au tableau des métiers",
   "Vaches, moutons, cochons, chèvres et poules ont un nouveau look, avec 3 races chacun",
   "Traire, tondre, brosser, nourrir et faire naître des petits",
@@ -624,9 +625,9 @@
    "sha256": "60bea894759f64f5545ea7065018f5ba48f121cfd2a1cd453f46802a2b827c26",
    "taille": 246540
   },
-  "app/assets/mods/elevage-1.0.0.jar": {
-   "sha256": "3ac35b259241852368aeafea0c2f1c50131490c68c9890b45411de0262154a24",
-   "taille": 1104384
+  "app/assets/mods/elevage-1.0.1.jar": {
+   "sha256": "37e7f59896379dd75becf899b389b8d0496f3c7e2f4a35659021f4cf325ec74b",
+   "taille": 1019293
   },
   "app/assets/mods/entreprise-1.5.0.jar": {
    "sha256": "abb7bf333bda3d919e093261c2342103a95b790350ffcc66e2b3af1e7c4d5a84",
@@ -809,7 +810,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "d55dab64d2bc2e315abbab8a05623618577dcb68e3bfb38066cd5a170d825e68",
+   "sha256": "3181ccc6393c39ef8616592a87e01352c7f1e4094fbd48c38392eb98a2e282fc",
    "taille": 30
   },
   "app/waiting.ejs": {
