@@ -1,14 +1,13 @@
 {
- "numero": 219,
+ "numero": 220,
  "socle": 1,
  "notes": [
-  "Pommes des arbres : une grosse pomme simple en 3D, avec sa queue et sa feuille",
-  "Pommes des arbres en vraie 3D quand on tient le cueilloir",
+  "Mère Reinette achète tes pommes et tes baies, et vend le cueilloir. Elle remplace Monsieur Baie",
+  "Pommes : quelques-unes seulement dans les arbres, et pas tous les jours au même endroit",
+  "Vigne : le piquet est plus haut, et on cueille six grappes, une par une",
   "Éleveur : la bête achetée va dans ton sac, et tu la poses où tu veux",
   "Terrains : suivre la clôture ou tracer la forme à la main, même si le champ n'est pas carré",
-  "Raisin et houblon : on tire chaque fruit à la main et on le pose dans son panier",
-  "Houblon : il grimpe sur une grande perche de trois blocs, le long de ses cordes",
-  "Piquet et vigne redessinés, avec un vrai feuillage"
+  "Houblon : il grimpe sur une grande perche de trois blocs, le long de ses cordes"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -655,9 +654,9 @@
    "sha256": "0ced4cbdc5b05ee36e3fde5b673b88f34e2a0febca09ee0fb1521534c1415e79",
    "taille": 2068515
   },
-  "app/assets/mods/fermage-1.6.0.jar": {
-   "sha256": "3374dd040626d2cc77890f466b96d103bc1690cb758648cd2ba4b133085d1ff9",
-   "taille": 250740
+  "app/assets/mods/fermage-1.7.0.jar": {
+   "sha256": "5bf5b9e16f41e629dd09aac51efb7e57c801dd9cf7f10b5576e6ab083f27ab44",
+   "taille": 316396
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -703,9 +702,9 @@
    "sha256": "2ed1d1a26f7a4a8155c27185749f252dfc9833d840a17a0b2d52178afb2212b1",
    "taille": 245715
   },
-  "app/assets/mods/metiers-1.4.10.jar": {
-   "sha256": "f503791c183fb02f81c55380bc710b033088bc2c2c97fc4978f1147790a21d2b",
-   "taille": 652765
+  "app/assets/mods/metiers-1.5.0.jar": {
+   "sha256": "b46d135d06e203e529a39575c68106f48e9edf468a456c501ccdcfd047697bed",
+   "taille": 648310
   },
   "app/assets/mods/nouveautes-1.0.0.jar": {
    "sha256": "19124c743ad23abe4c9c3310437c09107a88735412b12ae0a70bfd724cda2d82",
@@ -824,7 +823,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "1e1be29db90c7e03a7ee28ecd1b7c7b962f5781cc8ed18e7dfcd7c5c8374f09a",
+   "sha256": "709567e5af696b94ce31ab387fa919b53a48ad5b916db9fed3b9e079f6f7dec6",
    "taille": 30
   },
   "app/waiting.ejs": {
