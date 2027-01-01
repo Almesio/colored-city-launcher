@@ -1,7 +1,8 @@
 {
- "numero": 199,
+ "numero": 200,
  "socle": 1,
  "notes": [
+  "Mineur : gisement de pierre à miner, il donne des pierres et repousse tout seul",
   "Terrains à vendre : le roi trace une parcelle et plante son panneau, un joueur l'achète ou la reçoit",
   "Fermier : il te faut maintenant ton propre terrain, tu travailles à ton compte",
   "Boissons : nouvelles icônes pour la cervoise, l'hydromel, le cidre, le vin et l'eau-de-vie",
@@ -693,9 +694,9 @@
    "sha256": "2ed1d1a26f7a4a8155c27185749f252dfc9833d840a17a0b2d52178afb2212b1",
    "taille": 245715
   },
-  "app/assets/mods/metiers-1.4.4.jar": {
-   "sha256": "398cba377713befebf714e42710f620b237ff72e6f87ae269f973d7d6fbbc39f",
-   "taille": 676403
+  "app/assets/mods/metiers-1.4.5.jar": {
+   "sha256": "f5e4bed2834a9c55116cf4f9ca6baf9b45e899403e1da00dc8c135bdde0493b0",
+   "taille": 675066
   },
   "app/assets/mods/nouveautes-1.0.0.jar": {
    "sha256": "19124c743ad23abe4c9c3310437c09107a88735412b12ae0a70bfd724cda2d82",
@@ -814,7 +815,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "6dba7f894e43380594a34a290e1aaa4996687e1eee5adfd8ade9f85b98bdcafd",
+   "sha256": "627a9a80387331047c5b040220795e8f77c595749c334093c414920b28dc477c",
    "taille": 30
   },
   "app/waiting.ejs": {
