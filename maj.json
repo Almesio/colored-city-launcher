@@ -1,13 +1,13 @@
 {
- "numero": 202,
+ "numero": 203,
  "socle": 1,
  "notes": [
+  "Éleveur : le collègue que tu ajoutes devient éleveur automatiquement",
   "Éleveur : achète ou loue un pré à son panneau, et prends jusqu'à 4 collègues avec toi",
   "Fermier : plus besoin d'avoir ton propre terrain",
   "Fermier : 50 plants en terre au plus, et un message dit pourquoi une plante ne se récolte pas",
   "Arrosoir : il se remplit en plongeant dans l'eau, et verse de vrais filets d'eau",
-  "Cuisinier : soupe de crabe, crabe farci et écrevisses au beurre, lui seul les cuisine",
-  "Vendre sa récolte : le hibou ne propose que les cuisiniers en ligne"
+  "Cuisinier : soupe de crabe, crabe farci et écrevisses au beurre, lui seul les cuisine"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -758,9 +758,9 @@
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
    "taille": 749582
   },
-  "app/assets/mods/terrains-1.1.0.jar": {
-   "sha256": "d3f8fea844c43b30e7e09b7b98ae38a87788e9dfc8d60c24358bb9b0b81d868a",
-   "taille": 274252
+  "app/assets/mods/terrains-1.1.1.jar": {
+   "sha256": "76966d88b2b2216f4c51b24f5dd48271dfe7ff622f8d2393070fc0719c70f61b",
+   "taille": 274589
   },
   "app/assets/mods/zonesmobs-1.0.0.jar": {
    "sha256": "d4a6969db540b4758494d4aec59e936c93b2760273a575fa38462eec53e7a155",
@@ -815,7 +815,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "6ec113c44b504bbab58d6995d33c17ff87b9da1cb13885120f915df973baeccf",
+   "sha256": "64415539a515f04b8a815e7954d57000f4d35c105b8b4d4e078130dccfd03c1c",
    "taille": 30
   },
   "app/waiting.ejs": {
