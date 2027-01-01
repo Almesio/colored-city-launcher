@@ -1,7 +1,8 @@
 {
- "numero": 200,
+ "numero": 201,
  "socle": 1,
  "notes": [
+  "Marchand de bestiaux redessiné : chapeau de paille, peau de mouton et tablier de cuir",
   "Mineur : gisement de pierre à miner, il donne des pierres et repousse tout seul",
   "Terrains à vendre : le roi trace une parcelle et plante son panneau, un joueur l'achète ou la reçoit",
   "Fermier : il te faut maintenant ton propre terrain, tu travailles à ton compte",
@@ -626,9 +627,9 @@
    "sha256": "60bea894759f64f5545ea7065018f5ba48f121cfd2a1cd453f46802a2b827c26",
    "taille": 246540
   },
-  "app/assets/mods/elevage-1.0.3.jar": {
-   "sha256": "ac15a0c6ba31addfbf47b7cf41c3b14a744b2021a360153e506e3c2e3024b57a",
-   "taille": 1380976
+  "app/assets/mods/elevage-1.0.4.jar": {
+   "sha256": "49bb0ae4ab440c817caea77fdbf40c4140959216746302aa6452cfd3822da899",
+   "taille": 1387074
   },
   "app/assets/mods/entreprise-1.5.0.jar": {
    "sha256": "abb7bf333bda3d919e093261c2342103a95b790350ffcc66e2b3af1e7c4d5a84",
@@ -815,7 +816,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "627a9a80387331047c5b040220795e8f77c595749c334093c414920b28dc477c",
+   "sha256": "c3ec8663390fafded8038745abfd631c0b4a6f8585f74329c9312532f16c885d",
    "taille": 30
   },
   "app/waiting.ejs": {
