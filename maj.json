@@ -1,14 +1,13 @@
 {
- "numero": 213,
+ "numero": 214,
  "socle": 1,
  "notes": [
+  "Raisin et houblon : on tire chaque fruit à la main et on le pose dans son panier",
+  "Houblon : il grimpe sur une grande perche de trois blocs, le long de ses cordes",
+  "Piquet et vigne redessinés, avec un vrai feuillage",
   "Brasseur : on travaille de ses mains, comme le marchand de sirops : moulin, pressoir, cuve, alambic et grand fût",
-  "Vigne : le fermier plante son raisin sur des piquets, attend, et cueille les grappes",
   "Cuisinier : tarte aux raisins et poulet aux raisins",
-  "Tableau des métiers : la fiche de l'éleveur explique le métier et comment le devenir",
-  "Patrons : recruter dans le livre de comptes donne le métier, renvoyer le retire",
-  "Tableau des métiers : il présente le métier et permet d'écrire au patron, plus d'embauche dessus",
-  "Employés : quitter l'entreprise, c'est quitter le métier"
+  "Tableau des métiers : il présente le métier et permet d'écrire au patron"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -655,9 +654,9 @@
    "sha256": "0ced4cbdc5b05ee36e3fde5b673b88f34e2a0febca09ee0fb1521534c1415e79",
    "taille": 2068515
   },
-  "app/assets/mods/fermage-1.5.0.jar": {
-   "sha256": "ef4edcfb87e2884327ed19b36cf9370a1216128a08d89b5fdf1c27df3f18e964",
-   "taille": 171469
+  "app/assets/mods/fermage-1.6.0.jar": {
+   "sha256": "3374dd040626d2cc77890f466b96d103bc1690cb758648cd2ba4b133085d1ff9",
+   "taille": 250740
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -703,9 +702,9 @@
    "sha256": "2ed1d1a26f7a4a8155c27185749f252dfc9833d840a17a0b2d52178afb2212b1",
    "taille": 245715
   },
-  "app/assets/mods/metiers-1.4.8.jar": {
-   "sha256": "c62794bd612eb3de2f6f40245c7cfc9075f9fdc223af1a209dc7a6f04ccba58f",
-   "taille": 642500
+  "app/assets/mods/metiers-1.4.9.jar": {
+   "sha256": "628fbdc60294bcf2a1948119a188ceeea18d96525531261df330d03d62d260af",
+   "taille": 652204
   },
   "app/assets/mods/nouveautes-1.0.0.jar": {
    "sha256": "19124c743ad23abe4c9c3310437c09107a88735412b12ae0a70bfd724cda2d82",
@@ -824,7 +823,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "42ccaa1bc90cea719b747621c210b6d3c527201ccdc1146ba0a3ababede525d8",
+   "sha256": "d2a8790e279a5fbdcca17ccbc75482fc99858338e690d94d97d9df733730d72b",
    "taille": 30
   },
   "app/waiting.ejs": {
