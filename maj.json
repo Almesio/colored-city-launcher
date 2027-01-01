@@ -1,7 +1,8 @@
 {
- "numero": 204,
+ "numero": 205,
  "socle": 1,
  "notes": [
+  "Forgeron et brasseur : un vendeur tient leur comptoir quand ils ne sont pas là, et l'argent va à leur entreprise",
   "Corrigé : /metiers retirer enlève vraiment le métier, même donné par /metier donner",
   "Maîtres du jeu : /metier retirer <joueur> lui enlève son métier, quel qu'il soit",
   "Éleveur : ton collègue devient éleveur avec toi, et perd le métier quand tu le retires",
@@ -602,6 +603,10 @@
    "sha256": "21bd2ede3efdb8921ee5c27f96e5a8842cc30d65a62f5d995c57a3a8e2d52429",
    "taille": 6488022
   },
+  "app/assets/mods/comptoirs-1.0.0.jar": {
+   "sha256": "7aea93c998eef3c6fd6231d99d0692f7d944b12f30ac9f5fef758f82dc2cb14d",
+   "taille": 90667
+  },
   "app/assets/mods/cosmtericx-1.0.0.jar": {
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
    "taille": 46682
@@ -815,7 +820,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "ac5284c881be73aaa2d620e042326e9b96dfe9cb97ecf013cc813a67d4fa1b03",
+   "sha256": "1f3190b5e9f2fb8365641da43f0177a70d15da7333eca9bf4a68a92397c72fd9",
    "taille": 30
   },
   "app/waiting.ejs": {
