@@ -1,11 +1,14 @@
 {
- "numero": 230,
+ "numero": 231,
  "socle": 1,
  "notes": [
+  "Écureuils : ils courent, grignotent et grimpent aux arbres du royaume",
+  "Casiers : une note à droite montre ce que le patron demande et ce qui est déjà déposé",
+  "Casier du garde refait dans le style des nouveaux casiers d'entreprise",
+  "Maître du jeu : /patron pour devenir patron de n'importe quelle entreprise",
   "Mère Reinette n'achète et ne vend plus de baies, seulement pommes et champignons",
   "Pince de barbier : c'est le forgeron qui la fabrique, à l'enclume",
-  "Médecin : cinq remèdes à sa table d'apothicaire",
-  "Casier du forgeron : le patron peut demander des pinces"
+  "Médecin : cinq remèdes à sa table d'apothicaire"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -640,6 +643,10 @@
    "sha256": "60bea894759f64f5545ea7065018f5ba48f121cfd2a1cd453f46802a2b827c26",
    "taille": 246540
   },
+  "app/assets/mods/ecureuil-1.0.0.jar": {
+   "sha256": "467ee31cd0da53a2fb5d7cd2227e5f9b4f016f1245e5216a91723cd8b0e9d812",
+   "taille": 88411
+  },
   "app/assets/mods/elevage-1.1.0.jar": {
    "sha256": "7837de1fb1afcb55799d278507021b0a9dd77523cb15e5bfaf2d806b233d90aa",
    "taille": 1400270
@@ -780,9 +787,9 @@
    "sha256": "1adf70d5e9deda02b4df2ac8643086f38fb4fac348e7b15edf871a2f059b9c1a",
    "taille": 296840
   },
-  "app/assets/mods/travaux-1.0.1.jar": {
-   "sha256": "1dd70a494a7684e4958d7c8828c7089fe2c4f9a7b36bafe57c7696f98037d922",
-   "taille": 97604
+  "app/assets/mods/travaux-1.1.0.jar": {
+   "sha256": "a48c513ff98eaaff3df4a75038bdfa6806327a6ad3703df20b07d73f9d598f98",
+   "taille": 441466
   },
   "app/assets/mods/zonesmobs-1.0.0.jar": {
    "sha256": "d4a6969db540b4758494d4aec59e936c93b2760273a575fa38462eec53e7a155",
@@ -837,7 +844,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "d3e367c2d5c72f10ec8c44b1b8a541ea2ee2c3e678e0aca2a9d6963080133ffc",
+   "sha256": "4dd80c7a5d302f2c29280e92dd622fa89952c9d894f0cd6950e0e5d7387133d4",
    "taille": 30
   },
   "app/waiting.ejs": {
