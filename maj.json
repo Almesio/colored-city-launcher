@@ -1,13 +1,13 @@
 {
- "numero": 228,
+ "numero": 229,
  "socle": 1,
  "notes": [
   "Médecin : la table d'apothicaire. Pile, roule, lime et remplis tes fioles à la souris",
-  "Six remèdes à préparer, et seul un médecin sait le faire",
-  "Nouveau vendeur : le médecin. Il vend tes remèdes quand tu n'es pas là",
+  "Bandage, baume, antidote, attelle, pince et remède des bêtes : chacun sa recette",
   "Casiers redessinés, et un nouveau casier pour le brasseur",
   "Casiers : le patron ne demande plus que des objets de son métier",
-  "Le remède des bêtes se prend chez le médecin. Mère Reinette n'achète plus les baies lumineuses"
+  "Le remède des bêtes se prépare chez le médecin, le marchand de bestiaux ne le vend plus",
+  "Corrigé : des mods manquaient dans la version 228"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -558,6 +558,10 @@
    "sha256": "e6847b55ef22d214ce72a32b7f6268a0c02b118f53cb00246c3014b6debb1548",
    "taille": 113445
   },
+  "app/assets/mods/apothicaire-1.0.0.jar": {
+   "sha256": "ba887307448c034855ef958f8d5203138405006489f86f806115e1aac9a12e36",
+   "taille": 268958
+  },
   "app/assets/mods/ateliers-1.7.2.jar": {
    "sha256": "75150a8e2cb4961507742602656aaa8ca391a70d7d1c26fbd510d0d5434675de",
    "taille": 7313816
@@ -597,6 +601,10 @@
   "app/assets/mods/cadran-1.0.0.jar": {
    "sha256": "ff5bdf1d226b5d6840d5751407257a6ed467b5c916c6078f096b009ce8eaa981",
    "taille": 138066
+  },
+  "app/assets/mods/casiers-1.1.0.jar": {
+   "sha256": "5f9198e1cfb52589dda469aac726fbcbd2fd76f0f2f03e6d02a70b90eff67899",
+   "taille": 865989
   },
   "app/assets/mods/cinematiques-1.7.0.jar": {
    "sha256": "ed8fb0031e82f7cb13f1dc3fa1d8162c6f79b81c9922794ebea63f58fbf03ce8",
@@ -654,6 +662,10 @@
    "sha256": "0ced4cbdc5b05ee36e3fde5b673b88f34e2a0febca09ee0fb1521534c1415e79",
    "taille": 2068515
   },
+  "app/assets/mods/fermage-1.9.1.jar": {
+   "sha256": "554d55af6575df66250a747930cf14c4888a2126e34bb338d82578dc0d4d6ed6",
+   "taille": 336233
+  },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
    "taille": 577935
@@ -689,6 +701,10 @@
   "app/assets/mods/maitre-1.12.0.jar": {
    "sha256": "e8de6a329207b376091001848a307c466bd8cc6456534e108235b54495f6fedd",
    "taille": 77543
+  },
+  "app/assets/mods/medecine-1.2.4.jar": {
+   "sha256": "0ff498f45721e6f6e11afebb600501108d404396294e3b796cc984e66d3f9b25",
+   "taille": 425912
   },
   "app/assets/mods/messe-1.2.0.jar": {
    "sha256": "2ed1d1a26f7a4a8155c27185749f252dfc9833d840a17a0b2d52178afb2212b1",
@@ -741,6 +757,10 @@
   "app/assets/mods/rpa-1.6.1.jar": {
    "sha256": "c7b1c0485ea4067d55c7001ad729a0570d627dac303aab770b0e03ebff8f2d88",
    "taille": 2438059
+  },
+  "app/assets/mods/ruches-1.1.0.jar": {
+   "sha256": "7c5770c3b760d37af4d900571bc610a7bc00edabf4f6acaaf6cbb2e995e3e843",
+   "taille": 28529
   },
   "app/assets/mods/souk-1.2.0.jar": {
    "sha256": "75768f8a057c8c880c4f3a894a9fcf9e5f5eaf695a32e82894e04fcd79204082",
@@ -819,7 +839,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "bf4fb1f2d7cd1dcd567e7b8c2df5af6609d570cb965d816a820d85d1d4addfe4",
+   "sha256": "3223a70113bedd5d56bcbcc6d6f38490f489b05bb0436316dcb241d24588d1e2",
    "taille": 30
   },
   "app/waiting.ejs": {
