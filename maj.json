@@ -1,14 +1,13 @@
 {
- "numero": 223,
+ "numero": 224,
  "socle": 1,
  "notes": [
-  "Icône du houblon redessinée",
-  "Nouvelle icône du houblon",
-  "Terrains : dessine la forme toi-même sur un plan vu d'en haut. Elle vaut du fond du monde jusqu'au ciel",
-  "Mère Reinette achète tes pommes et tes baies, et vend le cueilloir. Elle remplace Monsieur Baie",
-  "Pommes : quelques-unes seulement dans les arbres, et pas tous les jours au même endroit",
-  "Vigne : le piquet est plus haut, et on cueille six grappes, une par une",
-  "Éleveur : la bête achetée va dans ton sac, et tu la poses où tu veux"
+  "Nouvelle interface du fermier : tout ce que tu peux vendre est déjà sur la balance",
+  "Retire ce que tu veux garder avec − et +, puis un seul bouton pour vendre",
+  "Le fermier te parle et explique chaque graine",
+  "Les pièces tombent dans ta bourse quand tu vends",
+  "Brasseur : on ne voit plus le bras pendant le travail",
+  "Créatif : un onglet Brasseur avec ses outils, ses ingrédients et ses boissons"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -655,9 +654,9 @@
    "sha256": "0ced4cbdc5b05ee36e3fde5b673b88f34e2a0febca09ee0fb1521534c1415e79",
    "taille": 2068515
   },
-  "app/assets/mods/fermage-1.7.0.jar": {
-   "sha256": "5bf5b9e16f41e629dd09aac51efb7e57c801dd9cf7f10b5576e6ab083f27ab44",
-   "taille": 316396
+  "app/assets/mods/fermage-1.8.0.jar": {
+   "sha256": "02f687107eb9eea607cf06acc243c46b71ea1f77db1df1313b3c03d6a86f742f",
+   "taille": 331608
   },
   "app/assets/mods/feux-1.1.1.jar": {
    "sha256": "2727bfa4a68c289c9417198187450e343cfb38204b54c2e5cd31c98f77af89fd",
@@ -824,7 +823,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "efea0f8d9e6c0638a66666791a9239aac1358f3744dc5347c1528591da03333b",
+   "sha256": "7b0f74177c393c1efdea044213fb8f4ba0e9d3dfaaccfd3dd8b72ed6bd17a49f",
    "taille": 30
   },
   "app/waiting.ejs": {
