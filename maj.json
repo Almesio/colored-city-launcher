@@ -1,14 +1,9 @@
 {
- "numero": 196,
+ "numero": 197,
  "socle": 1,
  "notes": [
-  "Éleveur : une tenue complète offerte par le marchand, et une bête à gagner à la loterie",
-  "Créatif : nouveau rayon « Élevage », avec le marchand de bestiaux et tout son matériel",
-  "Récoltes : les gestes à deux mains sont refaits, les bras ne s'étirent plus",
-  "Fermier : la faucille remplace le couteau, en vente chez le fermier",
-  "Un cuisinier est en ville ? Envoie-lui un hibou depuis l'étal du fermier ou du pêcheur",
-  "Pêcheur : la hotte, les casiers et les filets sont dans sa boutique, bouton Voir",
-  "Créatif : les objets du rivage sont rangés avec les autres"
+  "Jambe cassée : un signal à l'écran dit pourquoi tu marches moins vite",
+  "Maîtres du jeu : /medecine soigner <joueur> guérit tout"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -687,9 +682,9 @@
    "sha256": "e8de6a329207b376091001848a307c466bd8cc6456534e108235b54495f6fedd",
    "taille": 77543
   },
-  "app/assets/mods/medecine-1.2.2.jar": {
-   "sha256": "37a036d784d9680935e9401c0089caffbda1aeddf1b0d3fe5006b8235499f0ef",
-   "taille": 423468
+  "app/assets/mods/medecine-1.2.3.jar": {
+   "sha256": "ba535150cfdfa432da245d114c44378a1eefb64b35b35e90c1eec987ec679471",
+   "taille": 425902
   },
   "app/assets/mods/messe-1.2.0.jar": {
    "sha256": "2ed1d1a26f7a4a8155c27185749f252dfc9833d840a17a0b2d52178afb2212b1",
@@ -812,7 +807,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "823f78496e052925f92300402e29354abb5c0be645a9d10d870949e183cc33af",
+   "sha256": "4958011d6c2c35732889e02038084e5c239b355ef4d391f81498a09d7d35ef2e",
    "taille": 30
   },
   "app/waiting.ejs": {
