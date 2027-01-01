@@ -1,14 +1,13 @@
 {
- "numero": 209,
+ "numero": 210,
  "socle": 1,
  "notes": [
+  "Patrons : recruter dans le livre de comptes donne le métier, renvoyer le retire",
+  "Tableau des métiers : il présente le métier et permet d'écrire au patron, plus d'embauche dessus",
+  "Employés : quitter l'entreprise, c'est quitter le métier",
   "Brasseur : icônes des moûts et des jus redessinées",
   "Carnet du fermier redessiné, dans le même style que celui du pêcheur",
-  "Fermier : une plante donne 1 ou 2 récoltes, parfois 3, mais plus de graines, et il faut ressemer",
-  "Fermier : les graines à racheter coûtent moins cher, et le carnet n'a plus la baie sucrée",
-  "Pêcheur : le crabe et l'écrevisse se vendent avec les poissons",
-  "Arrosoir : une barre montre où en est le remplissage",
-  "Forgeron et brasseur : un vendeur tient leur comptoir quand ils ne sont pas là, et l'argent va à leur entreprise"
+  "Fermier : une plante donne 1 ou 2 récoltes, parfois 3, mais plus de graines, et il faut ressemer"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -635,9 +634,9 @@
    "sha256": "49bb0ae4ab440c817caea77fdbf40c4140959216746302aa6452cfd3822da899",
    "taille": 1387074
   },
-  "app/assets/mods/entreprise-1.5.0.jar": {
-   "sha256": "abb7bf333bda3d919e093261c2342103a95b790350ffcc66e2b3af1e7c4d5a84",
-   "taille": 1398019
+  "app/assets/mods/entreprise-1.6.0.jar": {
+   "sha256": "dab4f850aed21b72a43fd27b37432b1da27171799c2156c3670abcaa140c8212",
+   "taille": 1399377
   },
   "app/assets/mods/essai-1.0.0.jar": {
    "sha256": "6bc5916b787b3de7baf70305aca7c10d1b8d2ce97bab3b06507368fd4e3566b8",
@@ -755,9 +754,9 @@
    "sha256": "2db79eb1391531954a35dd691bd94739d3c8c8087e167e8a482e928297056ae0",
    "taille": 590621
   },
-  "app/assets/mods/tableau-1.4.2.jar": {
-   "sha256": "98ea5a26b615d196508b05bf4d6862b933ad5bc3d4105d29f7b109195b171273",
-   "taille": 7314094
+  "app/assets/mods/tableau-1.5.0.jar": {
+   "sha256": "50cf555062c25534401fd133092f6bc70f4d32ddff6434067563d4ca64bfbafe",
+   "taille": 7318670
   },
   "app/assets/mods/telescope-1.0.1.jar": {
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
@@ -820,7 +819,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "8bc4bb13c9ecc602ac829a5cc4af3b9945afe2c067a5a7904fe363f338e53ce6",
+   "sha256": "3fa46297c2efed0b3be8ea657655839720b43f58e9203d25a7077c3352d2bb9d",
    "taille": 30
   },
   "app/waiting.ejs": {
