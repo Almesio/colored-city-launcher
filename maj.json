@@ -1,14 +1,13 @@
 {
- "numero": 216,
+ "numero": 217,
  "socle": 1,
  "notes": [
-  "Nouvelles icônes : raisin, pied de vigne et pied de houblon",
-  "Cueilloir à pommes : sous un chêne, vise une pomme mûre et clic droit pour la cueillir",
+  "Éleveur : la bête achetée va dans ton sac, et tu la poses où tu veux",
+  "Terrains : suivre la clôture ou tracer la forme à la main, même si le champ n'est pas carré",
   "Raisin et houblon : on tire chaque fruit à la main et on le pose dans son panier",
   "Houblon : il grimpe sur une grande perche de trois blocs, le long de ses cordes",
   "Piquet et vigne redessinés, avec un vrai feuillage",
-  "Brasseur : on travaille de ses mains, comme le marchand de sirops : moulin, pressoir, cuve, alambic et grand fût",
-  "Cuisinier : tarte aux raisins et poulet aux raisins"
+  "Brasseur : on travaille de ses mains, comme le marchand de sirops : moulin, pressoir, cuve, alambic et grand fût"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -635,9 +634,9 @@
    "sha256": "60bea894759f64f5545ea7065018f5ba48f121cfd2a1cd453f46802a2b827c26",
    "taille": 246540
   },
-  "app/assets/mods/elevage-1.0.4.jar": {
-   "sha256": "49bb0ae4ab440c817caea77fdbf40c4140959216746302aa6452cfd3822da899",
-   "taille": 1387074
+  "app/assets/mods/elevage-1.1.0.jar": {
+   "sha256": "7837de1fb1afcb55799d278507021b0a9dd77523cb15e5bfaf2d806b233d90aa",
+   "taille": 1400270
   },
   "app/assets/mods/entreprise-1.6.0.jar": {
    "sha256": "dab4f850aed21b72a43fd27b37432b1da27171799c2156c3670abcaa140c8212",
@@ -767,9 +766,9 @@
    "sha256": "415b6c486d6181f5cde7cfb613b42215b138e2775ac63ffa9cc90a999dfff48c",
    "taille": 749582
   },
-  "app/assets/mods/terrains-1.1.2.jar": {
-   "sha256": "d62ca6c810b8e9ffafb5f848b6e6ccaa18ccfa6cc6ff56a2599f7b824556fe3f",
-   "taille": 275535
+  "app/assets/mods/terrains-1.2.0.jar": {
+   "sha256": "1b10662f395f3d9b9f96e0bd01f2d73149dae35d828bf83b4dfbb15c8bb1ace5",
+   "taille": 289757
   },
   "app/assets/mods/zonesmobs-1.0.0.jar": {
    "sha256": "d4a6969db540b4758494d4aec59e936c93b2760273a575fa38462eec53e7a155",
@@ -824,7 +823,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "4fb926c918d99e74149063c3c0c3841bdf4ca4da38b4f0f4cec9839eb4326e3e",
+   "sha256": "07b2b3dd2f8f7a6a3cfa88befac32c59a4a6d380954ee8fcd2126cb5a5914f44",
    "taille": 30
   },
   "app/waiting.ejs": {
