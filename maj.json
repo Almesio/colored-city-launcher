@@ -1,13 +1,14 @@
 {
- "numero": 226,
+ "numero": 227,
  "socle": 1,
  "notes": [
+  "Casier du garde : trois tenues, un râtelier, et ton personnage habillé à l'écran",
+  "Sept nouveaux vendeurs de métier : bûcheron, briquetier, boucher, éleveur, cuisinière, tavernière, médecin",
+  "Champignons à cueillir à la main, et rayon du cuisinier chez Mère Reinette",
+  "Enclume : onglet Métiers, avec les outils de tous les métiers",
+  "Bûcheron : que du bois. Le métier de chasseur est mis de côté",
   "Éleveur : des ruches de paille, chez le marchand de bestiaux. Pose-les près des fleurs",
-  "Miel : clic droit avec une fiole vide, quatre fioles par ruche pleine. Il sert à l'hydromel",
-  "Nouveau vendeur : le mineur. Il vend ce que ton entreprise a miné",
-  "L'argent du mineur va droit sur le compte de l'entreprise",
-  "Brasseur : sans fermier en ville, achète grain, houblon et raisin au PNJ fermier",
-  "Si un fermier est là, le PNJ te propose de lui écrire"
+  "Miel : clic droit avec une fiole vide, quatre fioles par ruche pleine. Il sert à l'hydromel"
  ],
  "fichiers": {
   "app/app.ejs": {
@@ -610,9 +611,9 @@
    "sha256": "21bd2ede3efdb8921ee5c27f96e5a8842cc30d65a62f5d995c57a3a8e2d52429",
    "taille": 6488022
   },
-  "app/assets/mods/comptoirs-1.1.0.jar": {
-   "sha256": "09e81c302eee530fda94f2c2cb69cc03a11f063cb82eaec5ca9bd4d786ba0c3c",
-   "taille": 107043
+  "app/assets/mods/comptoirs-1.2.0.jar": {
+   "sha256": "0f2ac3b959b22053228d1f337c92d543aac7fce73647e8556cf3b3b46c341086",
+   "taille": 181170
   },
   "app/assets/mods/cosmtericx-1.0.0.jar": {
    "sha256": "d0c30ab71a55b639dc058d5e1d73492abdbd9cecac1daae30365aa62438480a1",
@@ -778,6 +779,10 @@
    "sha256": "1adf70d5e9deda02b4df2ac8643086f38fb4fac348e7b15edf871a2f059b9c1a",
    "taille": 296840
   },
+  "app/assets/mods/travaux-1.0.0.jar": {
+   "sha256": "b2268603bcf2f834a4bcd39bf72bebe0dc02e87ff62a27e2aa13bd2abe30ac2b",
+   "taille": 100475
+  },
   "app/assets/mods/zonesmobs-1.0.0.jar": {
    "sha256": "d4a6969db540b4758494d4aec59e936c93b2760273a575fa38462eec53e7a155",
    "taille": 82448
@@ -831,7 +836,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "4cab411555a3f07364bf48c33a424c0c9c5e8cf40201e51fb27bb10d0bc29978",
+   "sha256": "7c1362512cc97a02629b2544063e1de607660acd2a1b1f8c43e77c1bc3931a7c",
    "taille": 30
   },
   "app/waiting.ejs": {
