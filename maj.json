@@ -1,7 +1,8 @@
 {
- "numero": 207,
+ "numero": 208,
  "socle": 1,
  "notes": [
+  "Carnet du fermier redessiné, dans le même style que celui du pêcheur",
   "Fermier : une plante donne 1 ou 2 récoltes, parfois 3, mais plus de graines, et il faut ressemer",
   "Fermier : les graines à racheter coûtent moins cher, et le carnet n'a plus la baie sucrée",
   "Pêcheur : le crabe et l'écrevisse se vendent avec les poissons",
@@ -698,9 +699,9 @@
    "sha256": "2ed1d1a26f7a4a8155c27185749f252dfc9833d840a17a0b2d52178afb2212b1",
    "taille": 245715
   },
-  "app/assets/mods/metiers-1.4.5.jar": {
-   "sha256": "f5e4bed2834a9c55116cf4f9ca6baf9b45e899403e1da00dc8c135bdde0493b0",
-   "taille": 675066
+  "app/assets/mods/metiers-1.4.6.jar": {
+   "sha256": "eafc04fba2903ff708d4d3aac2a331b69b4f09a1f49435d1c36030122cc05231",
+   "taille": 637060
   },
   "app/assets/mods/nouveautes-1.0.0.jar": {
    "sha256": "19124c743ad23abe4c9c3310437c09107a88735412b12ae0a70bfd724cda2d82",
@@ -819,7 +820,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "7092dafa553e27222a53e75613eb46feca3bfcc8acece42f8f6a84e435153009",
+   "sha256": "35440ebe96eac9a591d981a732730bb11b40765491dcf8f7bb6a14a94fb1dcd8",
    "taille": 30
   },
   "app/waiting.ejs": {
