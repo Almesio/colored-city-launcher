@@ -1,7 +1,8 @@
 {
- "numero": 194,
+ "numero": 195,
  "socle": 1,
  "notes": [
+  "Créatif : nouveau rayon « Élevage », avec le marchand de bestiaux et tout son matériel",
   "Récoltes : les gestes à deux mains sont refaits, les bras ne s'étirent plus",
   "Fermier : la faucille remplace le couteau, en vente chez le fermier",
   "Un cuisinier est en ville ? Envoie-lui un hibou depuis l'étal du fermier ou du pêcheur",
@@ -625,9 +626,9 @@
    "sha256": "60bea894759f64f5545ea7065018f5ba48f121cfd2a1cd453f46802a2b827c26",
    "taille": 246540
   },
-  "app/assets/mods/elevage-1.0.1.jar": {
-   "sha256": "37e7f59896379dd75becf899b389b8d0496f3c7e2f4a35659021f4cf325ec74b",
-   "taille": 1019293
+  "app/assets/mods/elevage-1.0.2.jar": {
+   "sha256": "3f4f68e817ff3ad1b0ddaf6b272ed447ad924e8379423409fadf277959560501",
+   "taille": 1021202
   },
   "app/assets/mods/entreprise-1.5.0.jar": {
    "sha256": "abb7bf333bda3d919e093261c2342103a95b790350ffcc66e2b3af1e7c4d5a84",
@@ -810,7 +811,7 @@
    "taille": 33252
   },
   "app/version.json": {
-   "sha256": "966cde585ffb9ad764e15ff68611a5bab1aefdcf79bbb8052ffa7e240c8f9d59",
+   "sha256": "7a0b762c678d73206673de7ae6d7b532648833be8285ae6d5991ea41dad7a198",
    "taille": 30
   },
   "app/waiting.ejs": {
